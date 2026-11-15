@@ -1,0 +1,7 @@
+# ARGUS API — replaces the Netlify functions (config / proxy / vessels) after the
+# Netlify team was cancelled (2026-11-15). Static site lives on GitHub Pages.
+# Secrets: MAPTILER_API_KEY, CARTO_API_KEY, AISSTREAM_API_KEY (wrangler secret put).
+name = "argus-api"
+account_id = "c42c0d83d41c616c94836a83d0e05778"
+main = "src/index.js"
+compatibility_date = "2025-06-01"

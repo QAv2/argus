@@ -59,7 +59,7 @@ const Globe = (() => {
 
   async function loadConfig() {
     try {
-      const resp = await fetch('/.netlify/functions/config');
+      const resp = await fetch('https://argus-api.qav2.workers.dev/config');
       if (resp.ok) {
         const cfg = await resp.json();
         MAPTILER_API_KEY = cfg.maptilerApiKey || '';

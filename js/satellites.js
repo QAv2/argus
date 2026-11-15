@@ -34,7 +34,7 @@ const Satellites = (() => {
         resp = await fetch(TLE_URL);
         if (!resp.ok) throw new Error('Direct fetch failed');
       } catch {
-        resp = await fetch(`/.netlify/functions/proxy?url=${encodeURIComponent(TLE_URL)}`);
+        resp = await fetch(`https://argus-api.qav2.workers.dev/proxy?url=${encodeURIComponent(TLE_URL)}`);
         if (!resp.ok) throw new Error(`proxy ${resp.status}`);
       }
 

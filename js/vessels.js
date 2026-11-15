@@ -1,6 +1,6 @@
 // vessels.js — Naval vessel tracking via server-side proxy to aisstream.io
 // Browser WebSocket connections are rejected by aisstream.io (Origin header check).
-// The Netlify Function at /.netlify/functions/vessels connects server-side,
+// The argus-api Cloudflare Worker (worker/, /vessels) connects server-side,
 // collects ~4 seconds of AIS data, filters for military vessels, returns JSON.
 // This client polls the function every 30 seconds.
 //
@@ -24,7 +24,7 @@ const Vessels = (() => {
   let pruneTimer = null;
   let fetchInFlight = false;
 
-  const POLL_URL = '/.netlify/functions/vessels';
+  const POLL_URL = 'https://argus-api.qav2.workers.dev/vessels';
   const POLL_INTERVAL = 30000;  // 30s between polls
   const FETCH_TIMEOUT_MS = 25000;
   const STALE_MS = 10 * 60 * 1000; // 10 min

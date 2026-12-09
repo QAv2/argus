@@ -76,9 +76,10 @@
     ],
     "target": "US-brokered bilateral peace framework tying investment to security",
     "casualties": "N/A",
-    "description": "President Trump brokered the Washington Accords between DRC and Rwanda, tying US investment to security stabilization and incentivizing alignment of national interests.",
+    "description": "President Trump brokered the Washington Accords between DRC and Rwanda, tying US investment to security stabilization and incentivizing alignment of national interests. Update (Dec 2026): By the accords' first anniversary in December, implementation remained deadlocked after 19 November Geneva talks stalled, and the US sanctioned Rwanda's Ministry of Defence and Zigama CSS on 28 October over continued M23 support.",
     "sources": [
-      "US State Department — https://www.state.gov/releases/office-of-the-spokesperson/2026/03/sanctioning-rwandan-violators-of-the-washington-accords-for-peace-and-prosperity/"
+      "US State Department — https://www.state.gov/releases/office-of-the-spokesperson/2026/03/sanctioning-rwandan-violators-of-the-washington-accords-for-peace-and-prosperity/",
+      "US Treasury — https://home.treasury.gov/news/press-releases/sb0668"
     ],
     "theater": "drc-great-lakes",
     "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/P202512004DT-0905_President_Donald_Trump%2C_President_Paul_Kagame_of_the_Republic_of_Rwanda%2C_and_President_Felix_Tshisekedi_of_the_Democratic_Republic_of_the_Congo%2C_sign_Washington_Accords_for_Peace.jpg/960px-thumbnail.jpg"
@@ -98,10 +99,11 @@
     ],
     "target": "City of Uvira, strategic Lake Tanganyika port",
     "casualties": "Post-withdrawal killings, looting, and sexual violence reported",
-    "description": "M23 completed withdrawal from Uvira, placing the city under international community responsibility. FARDC reestablished control January 18-19, but a security vacuum caused immediate violence against civilians including killings, looting, and sexual assault.",
+    "description": "M23 completed withdrawal from Uvira, placing the city under international community responsibility. FARDC reestablished control January 18-19, but a security vacuum caused immediate violence against civilians including killings, looting, and sexual assault. Update (Dec 2026): Uvira came under renewed rebel threat in early December after FRN/M23 seized Luvungi, Bwegera, and Luberizi in the Ruzizi Plain and clashed near Sange, sending thousands of refugees into Burundi.",
     "sources": [
       "France 24 — https://www.france24.com/en/africa/20260120-congolese-army-retakes-strategic-city-of-uvira-after-m23-withdrawal",
-      "SOS Medias Burundi — https://www.sosmediasburundi.org/en/2026/01/21/drc-uvira-killings-looting-and-violence-increase-after-m23-withdrawal/"
+      "SOS Medias Burundi — https://www.sosmediasburundi.org/en/2026/01/21/drc-uvira-killings-looting-and-violence-increase-after-m23-withdrawal/",
+      "Al Jazeera — https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira"
     ],
     "theater": "drc-great-lakes"
   },
@@ -290,12 +292,13 @@
     ],
     "target": "Structured roadmap for Doha Framework negotiations",
     "casualties": "N/A",
-    "description": "After talks August 17-21, DRC and M23 agreed to a structured roadmap defining stages and timetable for negotiations under the Doha Framework. Ceasefire verification mechanisms were standardized and EJVM+ deployed its first reconnaissance mission to Minembwe. Update: the ceasefire is not holding — the FARDC accused M23 and Rwanda of violations in Masisi and Walikale on 22 Sep, and the AU panel called on all sides to respect it on 7 Oct.",
+    "description": "After talks August 17-21, DRC and M23 agreed to a structured roadmap defining stages and timetable for negotiations under the Doha Framework. Ceasefire verification mechanisms were standardized and EJVM+ deployed its first reconnaissance mission to Minembwe. Update: the ceasefire is not holding — the FARDC accused M23 and Rwanda of violations in Masisi and Walikale on 22 Sep, and the AU panel called on all sides to respect it on 7 Oct. Update (Dec 2026): The ceasefire collapsed completely after former President Joseph Kabila absorbed AFC/M23 into the FRN on 12 October and launched major South Kivu offensives in Bunyakiri (6 November) and the Ruzizi Plain (30 November).",
     "sources": [
       "Africanews — https://www.africanews.com/2026/08/24/drc-m23-agree-peace-roadmap-as-doha-talks-seek-to-regain-momentum/",
       "Voice of Emirates — https://www.voiceofemirates.com/en/news/2026/08/24/ceasefire-monitors-deploy-to-eastern-congo-under-qatar-mediated-peace-accord/",
       "Critical Threats — https://www.criticalthreats.org/briefs/congo-war-security-review/september-25-2026",
-      "Critical Threats — https://www.criticalthreats.org/briefs/congo-war-security-review/october-7-2026"
+      "Critical Threats — https://www.criticalthreats.org/briefs/congo-war-security-review/october-7-2026",
+      "US State Department (ICG) — https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-from-the-international-contact-group-for-the-great-lakes-region"
     ],
     "theater": "drc-great-lakes"
   },
@@ -557,6 +560,313 @@
     "description": "AU facilitators Uhuru Kenyatta, Mokgweetsi Masisi and Sahle-Work Zewde met AFC/M23 leadership in Goma on Oct 5, then MONUSCO, OCHA, ICRC and the EJVM+. Kenyatta met Rwanda's foreign minister on Oct 6. On Oct 7 the panel met Kagame and urged all sides to respect the ceasefire and resume the Doha process, while fighting continued in Masisi and Kalehe.",
     "sources": [
       "CTP Congo War Security Review, Oct 7 2026 — https://www.criticalthreats.org/briefs/congo-war-security-review/october-7-2026"
+    ],
+    "theater": "drc-great-lakes"
+  },
+  {
+    "id": "kabila-launches-frn-goma-oct2026",
+    "name": "Joseph Kabila Launches FRN Coalition in Goma, Absorbing AFC/M23",
+    "lat": -1.6785,
+    "lon": 29.2312,
+    "type": "political",
+    "date": "2026-10-12T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Front for the Refoundation of the Nation (FRN)",
+      "Joseph Kabila",
+      "AFC/M23",
+      "DRC Government"
+    ],
+    "target": "Recomposition of eastern DRC rebel coalition into national opposition front",
+    "casualties": "None reported",
+    "description": "Former DRC President Joseph Kabila launched the Front pour la Refondation de la Nation (FRN) at his residence in rebel-held Goma on October 12, dissolving and absorbing the AFC/M23 coalition with Corneille Nangaa, Bertrand Bisimwa, and Maj. Gen. Sultani Makenga as vice-presidents. Invoking Article 64 of the constitution to end President Felix Tshisekedi's rule by any means including force, the launch escalated the eastern war into a direct regime-change bid and drew sharp condemnation from Kinshasa.",
+    "sources": [
+      "Associated Press — https://apnews.com/article/congo-m23-rebels-kabila-tshisekedi-goma-f17c608d521bae51e1d0b811a33f1f61",
+      "Center for Conflict and Humanitarian Studies — https://chs-doha.org/en/Publications/Pages/Kabila-s-FRN-and-the-Future-of-the-DRC-Peace-Process.aspx",
+      "Critical Threats Project — https://www.criticalthreats.org/briefs/congo-war-security-review/october-21-2026",
+      "MediaCongo — https://www.mediacongo.net/publireportage-reportage-168292_joseph_kabila_prend_la_tete_du_front_pour_la_refondation_de_la_nation_nouveau_mouvement_politico_militaire.html"
+    ],
+    "theater": "drc-great-lakes"
+  },
+  {
+    "id": "us-sanctions-rwanda-mod-zigama-oct2026",
+    "name": "US Sanctions Rwanda Defense Ministry and Military Bank Over M23",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "type": "economic",
+    "date": "2026-10-28T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "Rwanda Ministry of Defence",
+      "Zigama Credit and Savings Society"
+    ],
+    "target": "Rwandan defense ministry and military financial institution",
+    "casualties": "None reported",
+    "description": "US Treasury OFAC and the State Department designated the Rwandan Ministry of Defence and the military-linked Zigama Credit and Savings Society under Executive Order 13413 on October 28 for materially backing M23 in eastern DRC. Washington cited deployments of thousands of RDF troops, surface-to-air missiles, and jamming systems in violation of the December 2025 Washington Accords; Kigali rejected the allegations.",
+    "sources": [
+      "US Department of the Treasury — https://home.treasury.gov/news/press-releases/sb0668",
+      "US Department of State — https://www.state.gov/releases/office-of-the-spokesman/2026/10/the-united-states-announces-sanctions-in-response-to-rwandas-destabilizing-activities-in-eastern-democratic-republic-of-the-congo"
+    ],
+    "theater": "drc-great-lakes"
+  },
+  {
+    "id": "drc-state-council-dissolves-pprd-oct2026",
+    "name": "DRC State Council Dissolves Joseph Kabila's PPRD Party",
+    "lat": -4.3276,
+    "lon": 15.3136,
+    "type": "political",
+    "date": "2026-10-30T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DRC Government",
+      "DRC State Council",
+      "PPRD"
+    ],
+    "target": "People's Party for Reconstruction and Democracy (PPRD)",
+    "casualties": "None reported",
+    "description": "Two weeks after Interior Minister Jacquemain Shabani suspended 13 opposition parties over alleged ties to Joseph Kabila's newly launched FRN rebellion, the DRC's State Council ordered the complete and final legal dissolution of Kabila's former ruling PPRD on October 30. PPRD leaders denounced the move as an arbitrary crackdown on political pluralism.",
+    "sources": [
+      "Channel Africa — https://www.channelafrica.co.za/channelafrica/news/drc-suspends-activities-of-opposition-party-12-other-political-groups/",
+      "Conseil d'Etat (DRC) — https://conseildetat.cd/news/45",
+      "Afrik.com — https://www.afrik.com/rdc-le-bureau-politique-du-pprd-denonce-le-recul-des-libertes-sous-tshisekedi"
+    ],
+    "theater": "drc-great-lakes"
+  },
+  {
+    "id": "adf-cantine-aloya-massacre-beni-nov2026",
+    "name": "ADF Nighttime Raid on Cantine-Aloya Kills Dozens, Disrupts Ebola Aid",
+    "lat": 0.55,
+    "lon": 29.15,
+    "type": "ground",
+    "date": "2026-11-05T20:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Allied Democratic Forces (ADF / ISCAP)",
+      "Civilians",
+      "WHO / Africa CDC"
+    ],
+    "target": "Villages and health facilities in Cantine-Aloya, Beni territory",
+    "casualties": "30 to 66 civilians killed (provisional tolls), including health workers",
+    "description": "Overnight November 5-6, Islamic State-linked Allied Democratic Forces militants raided Cantine-Aloya west of Beni in North Kivu, slaughtering dozens of civilians—with provisional estimates ranging from over 30 to 66 dead—and burning homes and health centers. The assault struck an epicenter of eastern DRC's Bundibugyo Ebola outbreak, causing more than 1,000 tracked disease contacts to be temporarily lost.",
+    "sources": [
+      "Human Rights Watch — https://www.hrw.org/news/2026/12/02/dr-congo-islamist-armed-groups-wave-of-killings",
+      "Xinhua — https://english.news.cn/20261106/5a69344764e94e5fbf3b1aa3c9ceed5a/c.html",
+      "Africa CDC — https://africacdc.org/news-item/africa-cdc-statement-on-the-attack-in-north-kivu-drc/"
+    ],
+    "theater": "drc-great-lakes"
+  },
+  {
+    "id": "frn-captures-bunyakiri-south-kivu-nov2026",
+    "name": "FRN Captures Bunyakiri in South Kivu, Displacing Over 320,000",
+    "lat": -2.0833,
+    "lon": 28.5667,
+    "type": "ground",
+    "date": "2026-11-06T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Front for the Refoundation of the Nation (FRN / M23)",
+      "FARDC",
+      "Wazalendo"
+    ],
+    "target": "Bunyakiri, Bulambika, and Bitale along RN3 corridor, Kalehe territory",
+    "casualties": "Unknown; over 323,000 displaced",
+    "description": "FRN fighters pushed along the Miti-Kalonge-Bunyakiri axis on November 6-7, capturing Bunyakiri, Bulambika, and Bitale and depriving FARDC of a major logistics hub along the RN3 highway in Kalehe territory. OCHA recorded over 323,000 people displaced across Kalehe and Kabare within days, while a November 13 drone strike near the MSF-supported Bunyakiri referral hospital forced staff and patients to evacuate.",
+    "sources": [
+      "Critical Threats Project — https://www.criticalthreats.org/analysis/rsf-saf-sudan-frn-fardc-drc",
+      "MSF UK — https://prezly.msf.org.uk/msf-drc-civilians-and-healthcare-facilities-must-be-protected-amid-escalating-insecurity-in-bunyakiri-health-zone-south-kivu",
+      "Security Council Report — https://www.securitycouncilreport.org/whatsinblue/2026/12/democratic-republic-of-the-congo-briefing-and-consultations-23.php"
+    ],
+    "theater": "drc-great-lakes"
+  },
+  {
+    "id": "un-sanctions-adds-frn-alias-nov2026",
+    "name": "UN Security Council Committee Adds FRN Alias to DRC Sanctions List",
+    "lat": 40.7489,
+    "lon": -73.968,
+    "type": "political",
+    "date": "2026-11-11T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "UN Security Council",
+      "European Union",
+      "United Kingdom",
+      "Front for the Refoundation of the Nation (FRN)"
+    ],
+    "target": "UN DRC sanctions designation CDe.010 (AFC/FRN)",
+    "casualties": "None reported",
+    "description": "The UN Security Council 1533 Sanctions Committee formally amended its DRC sanctions list on November 11 to add the Front pour la Refondation de la Nation (FRN) as an alias for the sanctioned Alliance Fleuve Congo (AFC). The UK FCDO and the European Union enacted parallel updates tightening arms embargoes and asset freezes over the rebranded coalition's offensive.",
+    "sources": [
+      "United Nations — https://press.un.org/en/2026/sc16506.doc.htm",
+      "UK FCDO — https://assets.publishing.service.gov.uk/media/6af5cc51e47a75456b03b663/Sanctions_Notice__Democratic_Republic_of_Congo__12_November_2026.pdf",
+      "The European Post — https://theeuropeanpost.eu/external-relations/drc-sanctions-regime-gains-arms-ban-and-peacekeeper-protection/"
+    ],
+    "theater": "drc-great-lakes"
+  },
+  {
+    "id": "drc-rwanda-geneva-talks-stall-nov2026",
+    "name": "DRC-Rwanda Geneva Talks Fail to Break Washington Accords Impasse",
+    "lat": 46.2044,
+    "lon": 6.1432,
+    "type": "political",
+    "date": "2026-11-19T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DRC Government",
+      "Rwanda",
+      "United States"
+    ],
+    "target": "Washington Accords implementation and Joint Security Coordination Mechanism",
+    "casualties": "None reported",
+    "description": "DRC and Rwandan delegations met in Geneva on November 19 under the Joint Security Coordination Mechanism to rescue the stalled December 2025 Washington Accords ahead of their first anniversary. Negotiations remained deadlocked over compliance standards, with Kigali demanding full dismantling of the FDLR and Kinshasa insisting on verifiable Rwandan disengagement and an end to FRN/M23 support.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/11/18/rwanda-and-drc-what-is-holding-up-the-washington-peace-process",
+      "Doha News — https://dohanews.co/drc-rwanda-agree-on-new-steps-to-monitor-peace-deal/",
+      "IntoRwanda — https://intorwanda.com/article/rwanda-drc-talks-resumes-in-geneva/"
+    ],
+    "theater": "drc-great-lakes"
+  },
+  {
+    "id": "frn-downs-fardc-cessna-minembwe-nov2026",
+    "name": "FRN Claims Shootdown of FARDC Cessna AC-208 Near Minembwe",
+    "lat": -3.545,
+    "lon": 28.895,
+    "type": "ground",
+    "date": "2026-11-22T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Front for the Refoundation of the Nation (FRN / M23)",
+      "FARDC",
+      "Uganda"
+    ],
+    "target": "Modified Cessna 208 / AC-208 military aircraft over Kalongi, Minembwe",
+    "casualties": "2 killed, 2 captured (South African pilot and Ugandan national)",
+    "description": "A Congolese military Cessna 208—identified by rebels and analysts as a modified AC-208 reconnaissance and light-strike aircraft—went down near Kalongi in South Kivu's Minembwe highlands on November 22. Two people aboard died while FRN captured two survivors, a South African pilot and a Ugandan national. FARDC blamed poor weather while FRN claimed a shootdown; Uganda's army chief Gen. Muhoozi Kainerugaba denied UPDF involvement and banned the private contractor linked to the flight.",
+    "sources": [
+      "Xinhua — https://english.news.cn/20261124/597f40cab4e34cff8a20de3b1cee4179/c.html",
+      "Anadolu Agency — https://www.aa.com.tr/en/africa/dr-congo-air-force-cargo-plane-missing-army/4135678",
+      "Daily News Egypt — https://africa.dailynewsegypt.com/minembwe-plane-drc/",
+      "Critical Threats Project — https://www.criticalthreats.org/briefs/congo-war-security-review"
+    ],
+    "theater": "drc-great-lakes"
+  },
+  {
+    "id": "uganda-updf-lubero-withdrawal-nov2026",
+    "name": "Uganda Announces UPDF Withdrawal from Lubero Amid DRC Rift",
+    "lat": -0.1578,
+    "lon": 29.2219,
+    "type": "political",
+    "date": "2026-11-27T00:00:00Z",
+    "operation": "Operation Shujaa",
+    "parties": [
+      "Uganda Peoples' Defence Forces (UPDF)",
+      "DRC Government",
+      "FARDC"
+    ],
+    "target": "UPDF garrison and security handover in Lubero, North Kivu",
+    "casualties": "None reported",
+    "description": "Amid a sharp diplomatic rift with Kinshasa—which summoned Uganda's envoy on November 24 over Ugandan army chief Gen. Muhoozi Kainerugaba's social media remarks about eastern DRC—the UPDF announced on November 27 that it would pull out of Lubero within two weeks and hand security back to FARDC. Ugandan troops had been deployed in Lubero since January 2025 under joint anti-ADF operations.",
+    "sources": [
+      "Xinhua — https://english.news.cn/20261127/7f522dcc095743c0a60649dba7db09fc/c.html",
+      "AllAfrica — https://allafrica.com/stories/202611270293.html",
+      "Critical Threats Project — https://www.criticalthreats.org/briefs/congo-war-security-review"
+    ],
+    "theater": "drc-great-lakes"
+  },
+  {
+    "id": "fardc-retakes-bunyakiri-nov2026",
+    "name": "FARDC Retakes Bunyakiri; Retreating FRN Accused of Looting Hospital",
+    "lat": -2.0833,
+    "lon": 28.5667,
+    "type": "ground",
+    "date": "2026-11-28T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "FARDC",
+      "Wazalendo",
+      "Front for the Refoundation of the Nation (FRN / M23)"
+    ],
+    "target": "Bunyakiri and Bulambika, Kalehe territory, South Kivu",
+    "casualties": "Unknown",
+    "description": "Congolese government forces and allied Wazalendo militias recaptured Bunyakiri and Bulambika on November 28-29, reversing the FRN's early-November advance along Kalehe's RN3 corridor. Government spokesperson Patrick Muyaya and local officials accused withdrawing FRN fighters of systematically ransacking and looting the Bunyakiri General Referral Hospital and administrative offices.",
+    "sources": [
+      "Asante Times — https://www.asantetimes.com/read-post.php?id=558",
+      "Democrata — https://www.democrata.es/en/international/the-dr-congo-accuses-rwanda-of-a-new-offensive-in-south-kivu-one-year-after-the-washington-accords/",
+      "Congo Virtuel — https://english.congovirtuel.com/frn-m23-rdf-withdrawal-in-bunyakiri-general-hospital-and-public-offices-ransacked/"
+    ],
+    "theater": "drc-great-lakes"
+  },
+  {
+    "id": "frn-ruzizi-plain-luvungi-offensive-nov2026",
+    "name": "FRN Seizes Luvungi in Ruzizi Plain Offensive Threatening Uvira",
+    "lat": -2.8639,
+    "lon": 29.0269,
+    "type": "ground",
+    "date": "2026-11-30T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Front for the Refoundation of the Nation (FRN / M23)",
+      "FARDC",
+      "Wazalendo",
+      "Burundi National Defence Force (FDNB)"
+    ],
+    "target": "Luvungi, Bwegera, Luberizi, and RN5 corridor toward Sange and Uvira",
+    "casualties": "Unknown; ~860,000 civilians affected by eastern DRC displacement",
+    "description": "FRN fighters launched a major southward offensive down South Kivu's Ruzizi Plain beginning November 30, capturing Luvungi, Bwegera, and Luberizi and clashing near Sange against FARDC, Wazalendo, and Burundian troops defending the approach to Uvira. OCHA reported renewed hostilities had affected an estimated 860,000 civilians—nearly 600,000 in South Kivu alone—with thousands fleeing across the Gatumba border into Burundi.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
+      "Associated Press — https://apnews.com/article/congo-m23-kabila-luvungi-south-kivu-738449e8ff9db1deac9edf910e26e348",
+      "The Defense Post — https://thedefensepost.com/2026/12/06/western-contact-group-tells-congo-rebels-to-halt-advance-on-uvira/",
+      "Xinhua — https://english.news.cn/20261209/4b0e2260c329498aa6cc96e9ed714c96/c.html"
+    ],
+    "theater": "drc-great-lakes"
+  },
+  {
+    "id": "adf-mambasa-lukaya-makumo-attacks-dec2026",
+    "name": "ADF Raids in Mambasa Territory Kill Over 20 Civilians",
+    "lat": 0.853,
+    "lon": 29.2583,
+    "type": "ground",
+    "date": "2026-12-05T19:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Allied Democratic Forces (ADF / ISCAP)",
+      "FARDC",
+      "Civilians"
+    ],
+    "target": "Villages of Makumo and Lukaya near Biakato, Mambasa territory, Ituri",
+    "casualties": "At least 22 civilians killed; 5 suspected ADF fighters killed in pursuit",
+    "description": "Suspected ADF militants staged a wave of early-December raids across villages in Ituri's Mambasa territory, including Makumo and a nighttime December 5 assault on Lukaya near Biakato, killing at least 22 civilians—among them medical logistics drivers—and burning homes and motorcycles. FARDC and local residents reportedly killed five assailants during pursuit as the violence further disrupted Ebola containment operations.",
+    "sources": [
+      "Anadolu Agency — https://www.aa.com.tr/en/africa/22-people-killed-by-rebels-in-eastern-democratic-republic-of-congo/4146043",
+      "Radio Okapi — https://www.radiookapi.net/2026/12/06/actualite/securite/les-fardc-neutralisent-5-combattants-adf-apres-une-attaque-meurtriere",
+      "Actualite.cd — https://actualite.cd/2026/12/06/ituri-neuf-civils-tues-dans-une-attaque-attribuee-aux-adf-lukaya-cinq-assaillants",
+      "Daily News Egypt — https://africa.dailynewsegypt.com/ituri-adf-lukaya-attack/"
+    ],
+    "theater": "drc-great-lakes"
+  },
+  {
+    "id": "icg-condemns-frn-uvira-advance-dec2026",
+    "name": "International Contact Group Condemns FRN Advance Toward Uvira",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "type": "political",
+    "date": "2026-12-06T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "International Contact Group for the Great Lakes",
+      "Rwanda",
+      "DRC Government",
+      "Front for the Refoundation of the Nation (FRN)"
+    ],
+    "target": "Diplomatic demand to halt South Kivu offensive and resume Doha talks",
+    "casualties": "None reported",
+    "description": "The International Contact Group for the Great Lakes—chaired by France and including the US, UK, EU, Canada, and European partners—issued a joint statement on December 6-7 condemning the FRN offensive toward Uvira ahead of a December 9 UN Security Council briefing. The coalition demanded Rwanda halt military support for the FRN and withdraw forces, pressed Kinshasa to sever ties with unauthorized armed groups, and urged an immediate humanitarian pause amid eastern DRC's active Ebola epidemic.",
+    "sources": [
+      "US Department of State — https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-from-the-international-contact-group-for-the-great-lakes-region",
+      "Agence Europe — https://agenceurope.eu/en/bulletin/article/13998/30/eu-and-its-partners-in-international-contact-group-condemn-front-for-the-refoundation-of-the-nation-offensive",
+      "Arab News — https://www.arabnews.com/world/western-powers-urge-halt-to-anti-govt-advance-in-east-drc-3015367",
+      "Security Council Report — https://www.securitycouncilreport.org/whatsinblue/2026/12/democratic-republic-of-the-congo-briefing-and-consultations-23.php"
     ],
     "theater": "drc-great-lakes"
   }

@@ -99,9 +99,10 @@
     ],
     "target": "Civilian governance of Gaza Strip",
     "casualties": "N/A",
-    "description": "Hamas announced via Cairo that it would hand over civilian governance in Gaza to the NCAG, but without a disarmament timeline. Israel rejected the move as insufficient for its security demands.",
+    "description": "Hamas announced via Cairo that it would hand over civilian governance in Gaza to the NCAG, but without a disarmament timeline. Israel rejected the move as insufficient for its security demands. Update (Dec 2026): Handover and demilitarization remained unimplemented as of 30 November, when Board of Peace envoy Nickolay Mladenov briefed the UNSC ahead of a projected International Stabilization Force entry within 30–60 days.",
     "sources": [
-      "J Street — https://jstreet.org/nine-months-in-assessing-the-status-of-the-gaza-ceasefire/"
+      "J Street — https://jstreet.org/nine-months-in-assessing-the-status-of-the-gaza-ceasefire/",
+      "UN Press — https://press.un.org/en/2026/sc16520.doc.htm"
     ],
     "theater": "israel-palestine"
   },
@@ -260,10 +261,11 @@
     ],
     "target": "Israeli parliament",
     "casualties": "N/A",
-    "description": "Israel's parliament voted to dissolve itself and set a general election for 27 October 2026, putting Netanyahu's handling of Gaza and the Iran war before voters.",
+    "description": "Israel's parliament voted to dissolve itself and set a general election for 27 October 2026, putting Netanyahu's handling of Gaza and the Iran war before voters. Update (Dec 2026): The 27 October election deadlocked (Netanyahu bloc 53, opposition 48, Arab parties 19); President Herzog tasked Gadi Eisenkot on 8 November, and Eisenkot announced a Change Bloc minority coalition on 6 December ahead of a 10 December confidence vote.",
     "sources": [
       "AP via Local10 — https://www.local10.com/news/world/2026/07/17/israels-parliament-dissolves-ahead-of-oct-27-elections/",
-      "Al Jazeera — https://aljazeera.com/news/2026/7/17/knesset-dissolves-how-will-israel-vote-in-octobers-general-election"
+      "Al Jazeera — https://aljazeera.com/news/2026/7/17/knesset-dissolves-how-will-israel-vote-in-octobers-general-election",
+      "CBS News — https://www.cbsnews.com/news/israel-gadi-eisenkot-what-to-know-possible-netanyahu-successor/"
     ],
     "theater": "israel-palestine"
   },
@@ -346,10 +348,11 @@
     ],
     "target": "About 100 unauthorized West Bank settler outposts (per Ynet)",
     "casualties": "None reported",
-    "description": "Under US pressure, Netanyahu ordered unauthorized settler outposts dismantled, two sources told Reuters; Ynet put the number at about 100. It followed US Ambassador Mike Huckabee calling violent settlers terrorists. Smotrich said the instruction covered places built in Areas A and B. No start date was given.",
+    "description": "Under US pressure, Netanyahu ordered unauthorized settler outposts dismantled, two sources told Reuters; Ynet put the number at about 100. It followed US Ambassador Mike Huckabee calling violent settlers terrorists. Smotrich said the instruction covered places built in Areas A and B. No start date was given. Update (Dec 2026): Settler violence escalated through the olive harvest and 1 December Christian-site arsons; IDF Operation Milestone dismantled 6–8 Shiloh Valley outposts on 1–2 December, which monitors reported settlers quickly returned to rebuild.",
     "sources": [
       "GV Wire (Reuters) — https://gvwire.com/2026/09/06/israels-netanyahu-orders-west-bank-settler-outposts-to-be-removed-sources-say/",
-      "L'Orient Today (Reuters) — https://today.lorientlejour.com/article/1546711/netanyahu-orders-west-bank-settler-outposts-to-be-removed-sources-say.html"
+      "L'Orient Today (Reuters) — https://today.lorientlejour.com/article/1546711/netanyahu-orders-west-bank-settler-outposts-to-be-removed-sources-say.html",
+      "Al-Monitor — https://www.al-monitor.com/originals/2026/12/settlers-return-west-bank-outposts-after-israeli-raid"
     ],
     "theater": "israel-palestine"
   },
@@ -590,6 +593,292 @@
     "description": "Abbas formally cancelled the 28 November 2026 legislative election, WAFA said, and set combined presidential and legislative elections for 11 September 2027, citing Israeli restrictions and attacks in Gaza, the West Bank and East Jerusalem. He had committed to the vote under donor pressure as the PA sought a governing role in Gaza.",
     "sources": [
       "Times of Israel (WAFA) — https://www.timesofisrael.com/liveblog_entry/abbas-scraps-legislative-election-sets-nov-2027-for-palestinians-to-elect-president-and-legislature/"
+    ],
+    "theater": "israel-palestine"
+  },
+  {
+    "id": "taybeh-settlers-attack-eu-diplomats-oct17",
+    "name": "Settlers Assault EU Diplomats and Harvesters Near Taybeh",
+    "lat": 31.9539,
+    "lon": 35.3008,
+    "type": "ground",
+    "date": "2026-10-17T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Israeli settlers",
+      "European Union diplomats",
+      "Palestinians"
+    ],
+    "target": "European diplomatic delegation, foreign journalists, and Palestinian olive harvesters near Taybeh",
+    "casualties": "None reported",
+    "description": "Israeli settlers assaulted a visiting delegation of European diplomats, international monitors, foreign journalists, and Palestinian farmers during the olive harvest near the Christian West Bank village of Taybeh. The attack drew sharp condemnation from the European Union and underscored a sharp surge in settler violence across the West Bank during the 2026 olive harvest.",
+    "sources": [
+      "Commonweal — https://www.commonwealmagazine.org/settler-violence-taybeh",
+      "UN News — https://news.un.org/en/story/2026/11/1168849"
+    ],
+    "theater": "israel-palestine"
+  },
+  {
+    "id": "israel-lebanon-tampa-military-talks-oct20",
+    "name": "Israel and Lebanon Hold US-Mediated Military Talks at CENTCOM",
+    "lat": 27.8492,
+    "lon": -82.5212,
+    "type": "political",
+    "date": "2026-10-20T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Israel",
+      "Lebanon",
+      "United States"
+    ],
+    "target": "Israel-Lebanon security framework and southern Lebanon pilot zones",
+    "casualties": "None reported",
+    "description": "Working-level Israeli and Lebanese military delegations held two days of US-mediated indirect trilateral talks on October 20–21 at US Central Command headquarters in Tampa, Florida. Discussions focused on solidifying the fragile ceasefire, southern Lebanon pilot zones, and implementing the June 2026 framework linking an Israeli withdrawal to Lebanese Armed Forces deployment and Hezbollah disarmament; talks paused afterward until scheduled virtual resumption on December 10.",
+    "sources": [
+      "Times of Israel — https://www.timesofisrael.com/liveblog_entry/israel-and-lebanon-to-hold-working-level-talks-in-florida-today-us-official-says/",
+      "Jerusalem Post — https://www.jpost.com/israel-news/article-916919"
+    ],
+    "theater": "israel-palestine"
+  },
+  {
+    "id": "hebron-yehuda-junction-shooting-lockdown-oct23",
+    "name": "Hebron Checkpoint Shooting Kills 2 IDF Soldiers; 10-Day Raid",
+    "lat": 31.5453,
+    "lon": 35.1097,
+    "type": "ground",
+    "date": "2026-10-23T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Palestinian gunmen",
+      "IDF"
+    ],
+    "target": "IDF checkpoint at Yehuda Junction on Route 35 near Hebron",
+    "casualties": "2 IDF soldiers killed, 3 wounded; 2 Palestinian attackers killed",
+    "description": "Two Palestinian gunmen opened fire on Israeli soldiers at a military checkpoint near Yehuda Junction in Hebron, killing Staff Sgt. Ron Yonatan Roytman and Sgt. Yuval Shai Svilem and wounding three others before troops shot both attackers dead. Prime Minister Benjamin Netanyahu ordered a West Bank lockdown and the IDF launched a 10-day counterterrorism sweep across the Hebron Governorate through November 2 that saw over 110 arrests and temporarily displaced 3,300 to 5,000 Palestinians.",
+    "sources": [
+      "PBS NewsHour — https://www.pbs.org/newshour/world/israeli-military-says-2-soldiers-were-killed-in-the-west-bank-attack-that-also-left-2-gunmen-dead",
+      "Middle East Eye — https://www.middleeasteye.net/news/israel-prepares-full-west-bank-lockdown-after-hebron-shooting"
+    ],
+    "theater": "israel-palestine"
+  },
+  {
+    "id": "israel-26th-knesset-election-deadlock-oct27",
+    "name": "Israel's 26th Knesset Election Ends in Deadlock; Likud Bloc at 53",
+    "lat": 31.7767,
+    "lon": 35.2053,
+    "type": "political",
+    "date": "2026-10-27T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Likud",
+      "Yashar",
+      "Israeli electorate"
+    ],
+    "target": "26th Knesset (120 seats)",
+    "casualties": "None reported",
+    "description": "Israel's legislative election on October 27 drew roughly 77.9% turnout and left no bloc with a 61-seat majority in the 120-seat Knesset. Prime Minister Benjamin Netanyahu's right-wing and religious bloc fell to 53 seats (Likud 27, UTJ 7, Otzma Yehudit 7, Shas 6, Religious Zionism 6), while the opposition bloc led by Gadi Eisenkot's Yashar (21 seats) and Naftali Bennett's B'Yachad (12) won 48 seats alongside 19 seats for Arab parties (Joint List 11, Ra'am 8).",
+    "sources": [
+      "CBS News — https://www.cbsnews.com/news/israel-gadi-eisenkot-what-to-know-possible-netanyahu-successor/",
+      "AIPAC — https://www.aipac.org/memos/israel-election-update"
+    ],
+    "theater": "israel-palestine"
+  },
+  {
+    "id": "herzog-tasks-eisenkot-form-government-nov8",
+    "name": "President Herzog Tasks Gadi Eisenkot With Forming Government",
+    "lat": 31.7697,
+    "lon": 35.214,
+    "type": "political",
+    "date": "2026-11-08T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Isaac Herzog",
+      "Gadi Eisenkot",
+      "Yashar"
+    ],
+    "target": "38th Government of Israel",
+    "casualties": "None reported",
+    "description": "Following consultations with party leaders after the deadlocked October 27 election, Israeli President Isaac Herzog officially granted Yashar leader and former IDF Chief of Staff Gadi Eisenkot the mandate to form Israel's 38th government. The mandate opened a 28-day window for Eisenkot to assemble a parliamentary majority capable of ending Benjamin Netanyahu's premiership.",
+    "sources": [
+      "PBS NewsHour — https://www.pbs.org/newshour/amp/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval",
+      "JNS — https://www.jns.org/news/israel-news/eisenkot-announces-he-has-formed-government"
+    ],
+    "theater": "israel-palestine"
+  },
+  {
+    "id": "israel-strikes-nasser-hospital-khan-younis-nov12",
+    "name": "Israeli Airstrike Hits Nasser Medical Complex, Killing 6",
+    "lat": 31.3471,
+    "lon": 34.2914,
+    "type": "airstrike",
+    "date": "2026-11-12T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Israel",
+      "Hamas",
+      "Palestinian civilians"
+    ],
+    "target": "Surgical department, Nasser Medical Complex, Khan Younis",
+    "casualties": "6 killed (incl. surgeon Dr. Rizk Abu Shaira and a child), nearly 30 wounded",
+    "description": "An Israeli airstrike hit the second-floor surgical wing of Nasser Medical Complex in Khan Younis, killing six people including general surgeon Dr. Rizk Abu Shaira and a child awaiting surgery, and wounding nearly 30. The strike forced the temporary shutdown of radiology, laboratory, and inpatient surgical wards at one of southern Gaza's last functioning hospitals; Israel said it targeted a Hamas command center inside the complex, while the WHO and UN condemned the strike.",
+    "sources": [
+      "CBS News — https://www.cbsnews.com/news/israel-strike-gaza-hospital-kills-several/",
+      "The Guardian — https://www.theguardian.com/world/2026/nov/12/israeli-airstrike-nasser-hospital-gaza-kills-surgeon"
+    ],
+    "theater": "israel-palestine"
+  },
+  {
+    "id": "israel-kills-rafah-brigade-chief-abu-younis-nov15",
+    "name": "Israeli Strike Kills Hamas Rafah Brigade Chief Abu Younis",
+    "lat": 31.3667,
+    "lon": 34.2667,
+    "type": "airstrike",
+    "date": "2026-11-15T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Israel",
+      "Hamas"
+    ],
+    "target": "Hamas Rafah Brigade commander Samir Mahmoud Abu Younis, Al-Mawasi, Khan Younis",
+    "casualties": "1 senior Hamas commander confirmed killed (Samir Mahmoud Abu Younis)",
+    "description": "An overnight Israeli airstrike on November 14–15 in the Al-Mawasi area of Khan Younis killed Samir Mahmoud Abu Younis, commander of Hamas's Rafah Brigade. Both the IDF and Hamas confirmed his death on November 15; Israel accused him of directing attacks on troops and rebuilding capabilities under the ceasefire, while Hamas acknowledged him as a key planner of the October 7, 2023 attacks.",
+    "sources": [
+      "Times of Israel — https://www.timesofisrael.com/chief-of-hamass-rafah-brigade-killed-in-israeli-strike-2-months-after-predecessor/",
+      "Anadolu Agency — https://m.aa.com.tr/en/middle-east/hamas-military-wing-says-rafah-brigade-commander-killed-in-israeli-strike-on-southern-gaza/4125463"
+    ],
+    "theater": "israel-palestine"
+  },
+  {
+    "id": "mladenov-warns-unsc-gaza-ceasefire-isf-nov30",
+    "name": "Board of Peace Envoy Warns UNSC on Gaza Strikes, Sets ISF Window",
+    "lat": 40.7489,
+    "lon": -73.968,
+    "type": "political",
+    "date": "2026-11-30T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Board of Peace",
+      "UN Security Council",
+      "Israel",
+      "Hamas"
+    ],
+    "target": "October 2025 Gaza ceasefire and International Stabilization Force deployment",
+    "casualties": "None reported",
+    "description": "Briefing the UN Security Council in New York, Nickolay Mladenov, High Representative for Gaza under the US-backed Board of Peace, warned that \"a ceasefire in which civilians continue to be killed is not a ceasefire,\" faulting Israel for ongoing strikes and Hamas for stalling demilitarization. He projected an International Stabilization Force could enter Gaza within 30 to 60 days alongside Egyptian-based training for a vetted Palestinian police force to support a technocratic handover.",
+    "sources": [
+      "UN Press — https://press.un.org/en/2026/sc16520.doc.htm",
+      "Times of Israel — https://www.timesofisrael.com/liveblog_entry/board-of-peace-envoy-knocks-israeli-weekend-strikes-in-gaza-that-killed-civilians/"
+    ],
+    "theater": "israel-palestine"
+  },
+  {
+    "id": "west-bank-settler-arson-christian-sites-dec1",
+    "name": "Masked Settlers Torch Churches and Monastery Across West Bank",
+    "lat": 31.9539,
+    "lon": 35.3008,
+    "type": "ground",
+    "date": "2026-12-01T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Israeli settlers",
+      "Palestinian Christians"
+    ],
+    "target": "St. George Melkite Church (Taybeh), Latin Parish Church (Aboud), and Faran Monastery",
+    "casualties": "None reported",
+    "description": "Masked Israeli settlers carried out coordinated arson and vandalism attacks on Christian sites across the West Bank, torching the interior and nativity scene of St. George Melkite Greek Catholic Church in Taybeh, burning a priest's car outside the Latin Parish Church in Aboud, and vandalizing the Faran (St. Chariton) Monastery while spraying \"religious war\" graffiti. The attacks drew condemnation from Pope Leo XIV, US Ambassador Mike Huckabee (who called the perpetrators \"Israeli terrorists\"), the UN, and Israeli leaders across the political spectrum.",
+    "sources": [
+      "The Guardian — https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+      "PBS NewsHour — https://www.pbs.org/newshour/world/2-churches-and-a-monastery-attacked-in-the-west-bank-as-israeli-settler-violence-surges"
+    ],
+    "theater": "israel-palestine"
+  },
+  {
+    "id": "lebanon-refers-hezbollah-explosives-case-protests-dec1",
+    "name": "Lebanon Refers Hezbollah Explosives Case to Court; Protests Erupt",
+    "lat": 33.8938,
+    "lon": 35.5018,
+    "type": "political",
+    "date": "2026-12-01T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Government of Lebanon",
+      "Hezbollah",
+      "Lebanese Armed Forces"
+    ],
+    "target": "Hezbollah weapons authority and Judicial Council referral",
+    "casualties": "Multiple Lebanese security personnel injured in protest clashes (exact count not given)",
+    "description": "Lebanon's cabinet voted on December 1—with President Joseph Aoun signing the decree—to refer 13 suspects charged over an October 5 checkpoint seizure of roughly 780 kg of Hezbollah-claimed explosives at Dahr al-Baydar to the high Judicial Council. Hezbollah denounced the referral as foreign-backed pressure and mobilized \"days of rage\" protests, airport roadblocks, and clashes with security forces across Beirut, exposing sharpening friction over the state's push to enforce disarmament.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case",
+      "The Guardian — https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel"
+    ],
+    "theater": "israel-palestine"
+  },
+  {
+    "id": "idf-operation-milestone-outposts-dismantled-dec2",
+    "name": "Operation Milestone: IDF Dismantles Settler Outposts in Shiloh",
+    "lat": 32.0556,
+    "lon": 35.2903,
+    "type": "ground",
+    "date": "2026-12-02T00:00:00Z",
+    "operation": "Operation Milestone",
+    "parties": [
+      "IDF",
+      "Israel Border Police",
+      "Shin Bet",
+      "Israeli settlers"
+    ],
+    "target": "Six to eight unauthorized settler outposts in Area B of the Shiloh Valley",
+    "casualties": "None reported (12–13 suspects arrested)",
+    "description": "Overnight December 1–2, joint IDF, Border Police, Shin Bet, and Civil Administration units executed Operation Milestone, dismantling six to eight unauthorized settler outposts in Area B of the Shiloh Valley identified as launchpads for anti-Palestinian attacks, seizing vehicles and generators and arresting about a dozen suspects. Although officials said the raid had been planned for weeks and followed international outcry over the December 1 church arsons, rights groups and residents noted settlers quickly returned to rebuild structures.",
+    "sources": [
+      "Times of Israel — https://www.timesofisrael.com/in-crackdown-on-settler-violence-forces-raid-6-west-bank-outposts-arrest-13/",
+      "Al-Monitor — https://www.al-monitor.com/originals/2026/12/settlers-return-west-bank-outposts-after-israeli-raid"
+    ],
+    "theater": "israel-palestine"
+  },
+  {
+    "id": "israel-kills-hamas-military-chief-sobaih-dec6",
+    "name": "Israeli Airstrike Kills Hamas Military Chief Nafiz Sobaih in Gaza",
+    "lat": 31.5125,
+    "lon": 34.455,
+    "type": "airstrike",
+    "date": "2026-12-06T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Israel",
+      "Shin Bet",
+      "Hamas"
+    ],
+    "target": "Apartment building, Al-Sahaba area, central Gaza City",
+    "casualties": "6 killed (Hamas military chief Nafiz Sobaih, 3 senior commanders, and 2 children)",
+    "description": "A pre-dawn joint IDF–Shin Bet airstrike hit an apartment building in central Gaza City's Al-Sahaba area, killing Hamas military wing chief Nafiz Sobaih (Abu Jalal), three senior commanders (Malek Shubeir, Mustafa Ammar, and Mahmoud Motei Badawi al-Husari), and two children, according to Al-Shifa Hospital officials. Sobaih was the third al-Qassam Brigades chief killed since Yahya Sinwar's death in 2024; Gaza health officials said post-ceasefire fatalities since October 2025 have now surpassed 1,700.",
+    "sources": [
+      "PBS NewsHour — https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
+      "Japan Times — https://www.japantimes.co.jp/news/2026/12/07/world/politics/israeli-military-hamas-chief-gaza/"
+    ],
+    "theater": "israel-palestine"
+  },
+  {
+    "id": "eisenkot-announces-minority-government-dec6",
+    "name": "Eisenkot Announces Minority Coalition to Oust Netanyahu",
+    "lat": 31.7697,
+    "lon": 35.214,
+    "type": "political",
+    "date": "2026-12-06T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Gadi Eisenkot",
+      "Yashar",
+      "United Torah Judaism",
+      "Benjamin Netanyahu"
+    ],
+    "target": "Formation of Israel's 38th government",
+    "casualties": "None reported",
+    "description": "Hours before his midnight mandate deadline on December 6, Gadi Eisenkot informed President Isaac Herzog that he had assembled a minority coalition of Change Bloc parties (Yashar-Together, Yisrael Beiteinu, and The Democrats), reliant on outside support or abstentions from Arab parties, setting up a Knesset confidence vote for December 10. Through December 8, Eisenkot pursued down-to-the-wire talks with ultra-Orthodox United Torah Judaism over Haredi draft exemptions to secure a broader margin—pending rabbinical approval—while Yashar MK Hili Tropper resigned over the compromises and Netanyahu rallied opposition protests.",
+    "sources": [
+      "Time — https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/",
+      "The Guardian — https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
     ],
     "theater": "israel-palestine"
   }

@@ -245,9 +245,10 @@
     ],
     "target": "Fronts west of Taiz and along the Red Sea coast",
     "casualties": "Unknown",
-    "description": "The Houthis opened a large-scale offensive west of Taiz and along the West Coast and made early gains. Southern Giants and National Resistance forces counterattacked. The coordinates are approximate.",
+    "description": "The Houthis opened a large-scale offensive west of Taiz and along the West Coast and made early gains. Southern Giants and National Resistance forces counterattacked. The coordinates are approximate. Update (Dec 2026): Houthi advances through Al-Misrakh and southwestern Taiz tightened a full siege around Taiz City, cutting humanitarian truck access by 80% and prompting 42 nations to appeal to the UNSC on 2 December over 1.6 million trapped residents.",
     "sources": [
-      "South24 — https://south24.net/news/news.php?nid=5712"
+      "South24 — https://south24.net/news/news.php?nid=5712",
+      "France at the UN — https://onu.diplomatie.gouv.fr/en/yemen-urgent-call-lifting-houthi-siege-taiz"
     ],
     "theater": "yemen"
   },
@@ -286,9 +287,10 @@
     ],
     "target": "Port city of Mokha, Taiz governorate",
     "casualties": "Unknown",
-    "description": "Houthi forces took Mokha from government forces on Thursday 10 September and advanced south toward the Bab al-Mandab strait. The port had been under sustained missile attack since early August. A military source also said the Houthis seized Zuqar Island.",
+    "description": "Houthi forces took Mokha from government forces on Thursday 10 September and advanced south toward the Bab al-Mandab strait. The port had been under sustained missile attack since early August. A military source also said the Houthis seized Zuqar Island. Update (Dec 2026): The Saudi-backed counteroffensive (Operation Dawn of Yemen, launched 5 October) failed to retake the coast; on 15 November Southern Armed Forces withdrew from Dhubab and Bab al-Mandab toward Aden, leaving Houthi forces within 80 km of Aden.",
     "sources": [
-      "Euronews — https://euronews.com/2026/09/10/houthis-seize-red-sea-port-city-in-push-to-seize-bab-el-mandeb"
+      "Euronews — https://euronews.com/2026/09/10/houthis-seize-red-sea-port-city-in-push-to-seize-bab-el-mandeb",
+      "Long War Journal — https://www.longwarjournal.org/archives/2026/11/houthis-retake-bab-al-mandeb-and-move-toward-aden.php"
     ],
     "theater": "yemen"
   },
@@ -354,6 +356,328 @@
       "ITV News — https://www.itv.com/news/2026-10-11/at-least-12-killed-in-attack-on-saudi-arabias-riyadh-airport",
       "Boston Globe — https://www.bostonglobe.com/2026/10/10/world/houthi-attack-riyadh-airport/",
       "Canberra Times (AAP) — https://www.canberratimes.com.au/story/9366377/riyadh-airport-struck-again-day-after-12-killed/"
+    ],
+    "theater": "yemen"
+  },
+  {
+    "id": "houthi-missiles-maashiq-palace-aden-oct15",
+    "name": "Houthi Strikes on Aden's Ma'ashiq Presidential Palace Kill 5",
+    "lat": 12.7794,
+    "lon": 45.0504,
+    "type": "missile",
+    "date": "2026-10-15T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Houthis",
+      "Yemeni Government (PLC)",
+      "Saudi Arabia"
+    ],
+    "target": "Al-Maashiq Presidential Palace, Aden",
+    "casualties": "5 killed, 16 injured",
+    "description": "Houthi ballistic missiles and drones struck Al-Maashiq Presidential Palace in Yemen's interim capital Aden, killing five security personnel and civilian employees and wounding 16. Prime Minister Shaya al-Zindani and cabinet members inside the complex survived; the Houthis claimed they targeted a Saudi military operations center and weapons depots inside the compound.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/10/15/houthis-target-yemens-presidential-palace-in-aden-with-missiles",
+      "The Guardian — https://www.theguardian.com/world/2026/oct/15/houthi-missiles-strike-aden-yemen"
+    ],
+    "theater": "yemen"
+  },
+  {
+    "id": "houthi-missiles-aden-airport-oct28",
+    "name": "Houthi Missiles Strike Aden Airport Amid Wave of 7 Oct Attacks",
+    "lat": 12.8295,
+    "lon": 45.0288,
+    "type": "missile",
+    "date": "2026-10-28T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Houthis",
+      "Yemeni Government (PLC)"
+    ],
+    "target": "Aden International Airport",
+    "casualties": "None reported",
+    "description": "Following an evacuation warning by Houthi spokesperson Yahya Saree alleging a Saudi military cargo aircraft was present, two Houthi ballistic missiles struck Aden International Airport on 28 October, damaging facilities and temporarily halting flights until runway repairs finished the next day. A follow-on barrage on 30 October brought the monthly total to seven Houthi attacks on Aden's airport, per Yemeni government reporting to the UN.",
+    "sources": [
+      "Gulf News — https://gulfnews.com/world/gulf/yemen/2-houthi-missile-strikes-on-aden-airport-spark-aviation-safety-concerns-in-yemen-1.500727660",
+      "Security Council Report — https://www.securitycouncilreport.org/monthly-forecast/2026-12/yemen-93.php"
+    ],
+    "theater": "yemen"
+  },
+  {
+    "id": "houthi-strike-damages-aramco-kafd-riyadh-nov8",
+    "name": "Houthi Strike Damages Saudi Aramco Building in Riyadh's KAFD",
+    "lat": 24.7646,
+    "lon": 46.6406,
+    "type": "missile",
+    "date": "2026-11-08T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Houthis",
+      "Saudi Arabia"
+    ],
+    "target": "Saudi Aramco administrative building, King Abdullah Financial District, Riyadh",
+    "casualties": "None reported",
+    "description": "A Houthi strike and falling intercept debris damaged a Saudi Aramco administrative building inside Riyadh's King Abdullah Financial District (KAFD). The incident marked the start of an escalating Houthi campaign directly targeting flagship commercial and financial skyscrapers in the Saudi capital.",
+    "sources": [
+      "Alhurra — https://alhurra.com/en/56185",
+      "EnterpriseAM — https://enterpriseam.com/menaplus/2026/11/20/a-houthi-attack-damages-the-riyadh-tower-that-houses-pif-the-second-hit-on-the-capitals-financial-district-this-month/"
+    ],
+    "theater": "yemen"
+  },
+  {
+    "id": "southern-forces-withdraw-dhubab-bab-al-mandab-nov15",
+    "name": "Southern Forces Pull Back From Dhubab and Bab al-Mandab Toward Aden",
+    "lat": 12.9372,
+    "lon": 43.4115,
+    "type": "ground",
+    "date": "2026-11-15T00:00:00Z",
+    "operation": "Operation Dawn of Yemen",
+    "parties": [
+      "Houthis",
+      "Southern Armed Forces",
+      "Southern Giants Brigades",
+      "Yemeni Government (PLC)"
+    ],
+    "target": "Dhubab Airport and Bab al-Mandab coastal front",
+    "casualties": "Unknown",
+    "description": "Saudi-backed Southern Armed Forces, including the Southern Giants Brigades, announced a tactical withdrawal from Dhubab Airport and the Bab al-Mandab coastline to reinforce defenses around Aden amid Houthi advances into Lahj Governorate. The pull-back effectively ended the six-week Saudi-backed Operation Dawn of Yemen counteroffensive launched on 5 October and left Houthi units entrenched along the coast within 80 km of Aden.",
+    "sources": [
+      "FDD's Long War Journal — https://www.longwarjournal.org/archives/2026/11/houthis-retake-bab-al-mandeb-and-move-toward-aden.php",
+      "Al-Monitor — https://www.al-monitor.com/originals/2026/11/yemeni-government-force-retreats-strait-major-setback-war-against-houthis"
+    ],
+    "theater": "yemen"
+  },
+  {
+    "id": "houthi-strike-hits-pif-tower-riyadh-nov19",
+    "name": "Houthi Strike Hits 80-Story PIF Tower in Riyadh Financial District",
+    "lat": 24.7644,
+    "lon": 46.6416,
+    "type": "missile",
+    "date": "2026-11-19T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Houthis",
+      "Saudi Arabia"
+    ],
+    "target": "Public Investment Fund (PIF) Tower, KAFD, Riyadh",
+    "casualties": "None reported",
+    "description": "A Houthi missile and drone strike hit the 80-story Public Investment Fund (PIF) Tower—headquarters of Saudi Arabia's sovereign wealth fund in Riyadh's King Abdullah Financial District—shattering windows across multiple floors and damaging the exterior facade. Saudi authorities reported no injuries, but the strike directly targeted a flagship symbol of Vision 2030.",
+    "sources": [
+      "Alhurra — https://alhurra.com/en/56185",
+      "Quartz — https://qz.com/houthi-attack-damages-riyadh-pif-tower-no-injuries-112026"
+    ],
+    "theater": "yemen"
+  },
+  {
+    "id": "saudi-coalition-strikes-hodeidah-port-nov20",
+    "name": "Saudi-Led Coalition Strikes Hodeidah Port, Sanaa, and Saada",
+    "lat": 14.835,
+    "lon": 42.9325,
+    "type": "airstrike",
+    "date": "2026-11-20T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Saudi-led coalition",
+      "Houthis"
+    ],
+    "target": "Hodeidah Port and Houthi missile and drone sites in Sanaa, Saada, and Taiz",
+    "casualties": "Dozens reported by Houthi media (unverified)",
+    "description": "A day after the PIF Tower strike in Riyadh, the Saudi-led coalition issued evacuation warnings and carried out airstrikes on Hodeidah Port, stating the Houthis used the Red Sea facility to smuggle weapons and ballistic missile components. Parallel raids struck military tunnels, mountain weapons depots, and drone workshops in Sanaa, Saada, and Taiz.",
+    "sources": [
+      "The Washington Times — https://www.washingtontimes.com/news/2026/nov/18/saudi-coalition-forces-launch-air-campaign-houthis-withdrawal-yemen/",
+      "Defence Arabia — https://defencearabia.com/en/coalition-strikes-hodeidah-port-sanaa-saada-taiz-houthi-nov-20-2026-en/"
+    ],
+    "theater": "yemen"
+  },
+  {
+    "id": "houthi-strike-aramco-jazan-refinery-nov26",
+    "name": "Houthi Strike Hits Saudi Aramco Jazan Refinery, Killing 1 Worker",
+    "lat": 17.2833,
+    "lon": 42.3333,
+    "type": "missile",
+    "date": "2026-11-26T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Houthis",
+      "Saudi Arabia"
+    ],
+    "target": "Saudi Aramco 400,000-bpd Jazan refinery complex",
+    "casualties": "1 killed (Nepalese worker), several injured",
+    "description": "An aerial projectile struck Saudi Aramco's 400,000-barrel-per-day Jazan refinery complex in southwestern Saudi Arabia, sparking a fire, halting some operations, killing one Nepalese worker, and injuring several others. The strike underscored renewed vulnerability of Saudi energy infrastructure along the Red Sea coast.",
+    "sources": [
+      "Rigzone — https://www.rigzone.com/news/wire/deadly_houthi_strike_at_jazan_refinery_halts_some_operations-27-nov-2026-185180-article/",
+      "Jerusalem Post — https://www.jpost.com/middle-east/article-916252"
+    ],
+    "theater": "yemen"
+  },
+  {
+    "id": "un-42-nations-warn-taiz-siege-crisis-dec2",
+    "name": "42 Nations Warn UNSC Over Houthi Siege Trapping 1.6M in Taiz",
+    "lat": 13.5789,
+    "lon": 44.0219,
+    "type": "political",
+    "date": "2026-12-02T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United Nations",
+      "Yemeni Government (PLC)",
+      "Houthis"
+    ],
+    "target": "Houthi blockade of Taiz City and Al-Misrakh supply corridors",
+    "casualties": "None reported (1.6 million civilians at humanitarian risk)",
+    "description": "A coalition of 42 countries and international organizations issued a joint press statement at UN headquarters urging the Security Council to demand the unconditional lifting of the tightened Houthi siege on Taiz. OCHA reported an 80% drop in humanitarian truck entries and a halving of municipal water output as fighting raged along the Al-Misrakh front, leaving 1.6 million residents facing acute shortages.",
+    "sources": [
+      "France Diplomacy — https://onu.diplomatie.gouv.fr/en/yemen-urgent-call-lifting-houthi-siege-taiz",
+      "UN News — https://news.un.org/en/story/2026/10/1168654"
+    ],
+    "theater": "yemen"
+  },
+  {
+    "id": "houthi-missile-debris-hits-taawanyah-tower-riyadh-dec3",
+    "name": "Intercepted Houthi Missile Debris Hits Riyadh's Taawanyah Tower",
+    "lat": 24.6968,
+    "lon": 46.6836,
+    "type": "missile",
+    "date": "2026-12-03T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Houthis",
+      "Saudi Arabia"
+    ],
+    "target": "Taawanyah Tower, Al-Olaya district, Riyadh",
+    "casualties": "4 injured (2 Saudi citizens, 2 Egyptian residents)",
+    "description": "Saudi air defenses intercepted a Houthi cruise missile aimed at Riyadh, sending shrapnel and falling debris into the Taawanyah office tower in central Riyadh's Al-Olaya district. Four people—two Saudi citizens and two Egyptian residents—were injured in the blast.",
+    "sources": [
+      "Al-Monitor — https://www.al-monitor.com/originals/2026/12/attack-hits-centre-saudi-capital-first-time-houthi-war",
+      "Al-Monitor — https://www.al-monitor.com/originals/2026/12/four-injured-houthi-missile-debris-hits-riyadh-tower"
+    ],
+    "theater": "yemen"
+  },
+  {
+    "id": "syrian-navy-chief-killed-saudi-base-dec3",
+    "name": "Syria's Navy Chief and 3 Officers Killed at Saudi Base; Houthis Claim",
+    "lat": 16.8894,
+    "lon": 42.5511,
+    "type": "missile",
+    "date": "2026-12-03T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Houthis",
+      "Syria",
+      "Saudi Arabia"
+    ],
+    "target": "Unnamed Saudi military/naval facility hosting Syrian officers",
+    "casualties": "4 Syrian military officers killed (incl. Naval Forces commander Maj. Gen. Mohammed al-Saud)",
+    "description": "Four senior Syrian military officers, including Naval Forces commander Major General Mohammed al-Saud, were killed at an unnamed military facility in Saudi Arabia during a bilateral deployment. While Riyadh and Damascus attributed the deaths to an accidental training error, Syrian, regional, and Western officials told Reuters and AP the officers died in a Houthi drone or missile strike on a southern Saudi installation, which the Houthis claimed (coordinates approximate, Jazan region).",
+    "sources": [
+      "The Washington Post — https://www.washingtonpost.com/world/2026/12/03/saudi-arabia-syrians-killed-houthi/258c42ec-ef14-11f1-9a60-dca748881cec_story.html",
+      "Al Jazeera — https://www.aljazeera.com/news/2026/12/3/several-syrian-soldiers-killed-in-military-exercise-in-saudi-arabia"
+    ],
+    "theater": "yemen"
+  },
+  {
+    "id": "houthi-strikes-farasan-port-power-plant-dec5",
+    "name": "Houthi Missile and Drones Strike Farasan Island Port and Power Plant",
+    "lat": 16.7022,
+    "lon": 42.1183,
+    "type": "missile",
+    "date": "2026-12-05T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Houthis",
+      "Saudi Arabia"
+    ],
+    "target": "Farasan Port maritime pier and Farasan Island power plant, Red Sea",
+    "casualties": "None reported",
+    "description": "A Houthi ballistic missile struck a maritime pier at Farasan Port off Saudi Arabia's Jazan coast on 5 December, causing limited damage, followed by drone and missile strikes hitting the island's power generation plant on 6 December. No casualties were reported, but the strikes triggered the Saudi-led coalition's 'Decisive Response' air campaign against Sanaa.",
+    "sources": [
+      "Middle East Eye — https://www.middleeasteye.net/news/Houthis-strike-Saudi-Red-Sea-port-attacks-kingdom-infrastructure-escalate",
+      "Times of Israel — https://www.timesofisrael.com/houthis-threaten-to-hit-riyadh-towers-after-saudis-urge-evacuation-of-sanaa-fuel-depot/"
+    ],
+    "theater": "yemen"
+  },
+  {
+    "id": "saudi-coalition-decisive-response-sanaa-dec5",
+    "name": "Saudi Coalition Launches 'Decisive Response' Strikes on Sanaa Depot",
+    "lat": 15.3565,
+    "lon": 44.115,
+    "type": "retaliation",
+    "date": "2026-12-05T00:00:00Z",
+    "operation": "Operation Decisive Response",
+    "parties": [
+      "Saudi-led coalition",
+      "Houthis"
+    ],
+    "target": "Yemen Petroleum Company Al-Sabahah Central Station in Sanaa and sites in Dhamar, Taiz, Saada",
+    "casualties": "Unknown",
+    "description": "In retaliation for the Farasan Island attacks, the Saudi-led coalition launched a 'Decisive Response' air campaign, issuing civilian evacuation warnings before striking the Yemen Petroleum Company's Al-Sabahah Central Station fuel depot and missile sites on the western outskirts of Sanaa. Houthi media also reported coalition airstrikes across Dhamar, Taiz, Hajjah, Saada, and Al Bayda, prompting Houthi threats against Riyadh skyscrapers.",
+    "sources": [
+      "Anadolu Agency — https://www.aa.com.tr/en/middle-east/saudi-led-coalition-launches-decisive-military-response-against-houthis/4148970",
+      "Times of Israel — https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-in-yemen-announces-decisive-military-response-to-houthi-attacks/"
+    ],
+    "theater": "yemen"
+  },
+  {
+    "id": "houthi-drone-strikes-al-faisaliah-tower-riyadh-dec6",
+    "name": "Houthi Drone Strikes Riyadh's Al Faisaliah Tower After Sanaa Raids",
+    "lat": 24.6905,
+    "lon": 46.6853,
+    "type": "retaliation",
+    "date": "2026-12-06T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Houthis",
+      "Saudi Arabia"
+    ],
+    "target": "Al Faisaliah Tower, central Riyadh",
+    "casualties": "None reported",
+    "description": "A Houthi attack drone struck Riyadh's landmark Al Faisaliah Tower on Sunday 6 December, triggering a loud blast and causing limited exterior material damage with no reported injuries. The Houthis claimed the strike as direct retaliation for the previous day's Saudi-led coalition airstrikes on Sanaa.",
+    "sources": [
+      "The Guardian — https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "Times of Israel — https://www.timesofisrael.com/houthis-strike-skyscraper-in-central-riyadh-with-drone-after-threatening-attack/"
+    ],
+    "theater": "yemen"
+  },
+  {
+    "id": "houthi-drone-hits-khamis-mushait-lpg-station-dec8",
+    "name": "Houthi Drone Hits Khamis Mushait LPG Station, Injuring 4 Workers",
+    "lat": 18.3,
+    "lon": 42.7333,
+    "type": "missile",
+    "date": "2026-12-08T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Houthis",
+      "Saudi Arabia",
+      "Saudi-led coalition"
+    ],
+    "target": "Al-Ahliya LPG gas station, Khamis Mushait, Asir",
+    "casualties": "4 workers injured",
+    "description": "A Houthi drone struck the Al-Ahliya liquefied petroleum gas station in Khamis Mushait in southern Saudi Arabia's Asir province, igniting a fire, halting operations, and injuring four workers. The Saudi-led coalition reported intercepting additional missiles and drones aimed at Jazan and the south and destroying a ballistic missile launcher across the border in Yemen's Saada province.",
+    "sources": [
+      "Anadolu Agency — https://www.aa.com.tr/en/middle-east/saudi-air-defenses-intercept-2-houthi-cruise-missiles-fired-toward-riyadh-region/4152491",
+      "Shafaq News — https://shafaq.com/en/Middle-East/Saudi-coalition-hits-Houthi-rocket-launcher"
+    ],
+    "theater": "yemen"
+  },
+  {
+    "id": "houthi-projectile-strikes-kingdom-tower-riyadh-dec8",
+    "name": "Houthi Projectile Strikes Riyadh's Kingdom Tower, Injuring 13",
+    "lat": 24.7113,
+    "lon": 46.6744,
+    "type": "missile",
+    "date": "2026-12-08T22:20:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Houthis",
+      "Saudi Arabia"
+    ],
+    "target": "Kingdom Centre (Kingdom Tower), Al-Olaya district, Riyadh",
+    "casualties": "13 injured (7 Saudi citizens, 6 foreign nationals)",
+    "description": "At approximately 01:20 local time on 9 December (22:20 UTC on 8 December), a Houthi projectile struck the lower section of Riyadh's iconic 99-story Kingdom Tower, sending up a plume of smoke, shattering nearby shopfronts, and injuring 13 people. The strike followed an explicit Tuesday evacuation warning by Houthi spokesperson Yahya Saree designating the tower a 'legitimate target' and came three days after the strike on Al Faisaliah Tower.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+      "CNN — https://www.cnn.com/2026/12/08/middleeast/saudi-arabia-kingdom-tower-houthi-attack-intl-hnk",
+      "Al-Monitor — https://www.al-monitor.com/originals/2026/12/houthis-hit-saudi-landmark-after-warning"
     ],
     "theater": "yemen"
   }

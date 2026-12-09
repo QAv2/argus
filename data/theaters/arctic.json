@@ -753,10 +753,11 @@
     ],
     "target": "Northern Sea Route commercial shipping",
     "casualties": "N/A",
-    "description": "Sealegend Shipping launched the first scheduled weekly container service via the Northern Sea Route, with eight sailings from Ningbo-Zhoushan to Felixstowe, Rotterdam, Wilhelmshaven, and Gdynia using seven vessels. Transit time of 20-22 days is roughly half the Suez Canal route.",
+    "description": "Sealegend Shipping launched the first scheduled weekly container service via the Northern Sea Route, with eight sailings from Ningbo-Zhoushan to Felixstowe, Rotterdam, Wilhelmshaven, and Gdynia using seven vessels. Transit time of 20-22 days is roughly half the Suez Canal route. Update (Dec 2026): Deteriorating autumn ice conditions forced operators to bring forward and wrap up commercial NSR container sailings as the seasonal window closed in October.",
     "sources": [
       "gCaptain — https://gcaptain.com/china-launches-first-scheduled-weekly-arctic-container-service-to-europe/",
-      "CNN — https://www.cnn.com/2026/08/14/china/china-arctic-northern-sea-route-russia-intl-hnk-vis-dst"
+      "CNN — https://www.cnn.com/2026/08/14/china/china-arctic-northern-sea-route-russia-intl-hnk-vis-dst",
+      "Bellona — https://bellona.org/news/arctic/2026-11-arctic-shipping-expands-as-chinese-and-korean-transit-ambitions-collide-with-chilly-realities"
     ],
     "theater": "arctic"
   },
@@ -775,11 +776,12 @@
     ],
     "target": "Russian passenger vessel Professor Molchanov (Murmansk-Barentsburg liner)",
     "casualties": "None",
-    "description": "Acting on a 31 August order of the Nord-Troms and Senja District Court, the Governor of Svalbard seized the vessel at Barentsburg to enforce Naftogaz's ~$4.22bn arbitral award against Russia over Crimea assets. Moscow called it piracy and summoned Norway's ambassador. It is the first seizure of a Russian state-linked asset on Svalbard.",
+    "description": "Acting on a 31 August order of the Nord-Troms and Senja District Court, the Governor of Svalbard seized the vessel at Barentsburg to enforce Naftogaz's ~$4.22bn arbitral award against Russia over Crimea assets. Moscow called it piracy and summoned Norway's ambassador. It is the first seizure of a Russian state-linked asset on Svalbard. Update (Dec 2026): On 28 October the Nord-Troms and Senja District Court upheld the seizure and dismissed Arktikugol's appeal; 69 Russian nationals were repatriated and Moscow summoned Norway's chargé d'affaires in November.",
     "sources": [
       "The Barents Observer — https://www.thebarentsobserver.com/news/norway-seizes-russias-svalbard-liner/457215",
       "Kyiv Independent — https://kyivindependent.com/norway-seizes-russian-ship-on-behalf-of-ukraines-naftogaz/",
-      "Maritime Executive — https://maritime-executive.com/index.php/article/norway-seizes-russian-research-vessel-as-ukraine-pursues-crimea-claims"
+      "Maritime Executive — https://maritime-executive.com/index.php/article/norway-seizes-russian-research-vessel-as-ukraine-pursues-crimea-claims",
+      "Energynews.pro — https://energynews.pro/en/norwegian-court-upholds-seizure-of-the-professor-molchanov-sought-by-naftogaz"
     ],
     "theater": "arctic"
   },
@@ -909,11 +911,12 @@
     ],
     "target": "1951 US-Denmark defence agreement on Greenland — new defence areas at Narsarsuaq and Mestersvig, Pituffik expansion",
     "casualties": "None",
-    "description": "Signed in New York on the sidelines of the UN General Assembly after an agreement in principle reported around 19 September, the deal amends the 1951 pact: the US may open defence areas at Narsarsuaq and Mestersvig, expand Pituffik Space Base and move forces more freely, while no territory is transferred. Non-NATO states are barred from military installations in Greenland without all three governments' consent; 'Golden Dome' missile defence is referenced (reportedly in the preamble). It eases the Greenland dispute that had split NATO for months; no troop numbers or timeline are set.",
+    "description": "Signed in New York on the sidelines of the UN General Assembly after an agreement in principle reported around 19 September, the deal amends the 1951 pact: the US may open defence areas at Narsarsuaq and Mestersvig, expand Pituffik Space Base and move forces more freely, while no territory is transferred. Non-NATO states are barred from military installations in Greenland without all three governments' consent; 'Golden Dome' missile defence is referenced (reportedly in the preamble). It eases the Greenland dispute that had split NATO for months; no troop numbers or timeline are set. Update (Dec 2026): Greenland's Inatsisartut approved the pact on 3 November and Denmark's Folketing ratified it unanimously on 19 November, bringing the agreement into force in late November.",
     "sources": [
       "The Defense Post — https://thedefensepost.com/2026/09/23/us-military-greenland-deal-denmark/",
       "South China Morning Post — https://www.scmp.com/news/world/united-states-canada/article/3368427/us-greenland-denmark-sign-deal-new-york-bid-end-arctic-stand",
-      "CSIS — https://www.csis.org/analysis/what-does-greenland-deal-mean-north-american-security"
+      "CSIS — https://www.csis.org/analysis/what-does-greenland-deal-mean-north-american-security",
+      "Nordic Defence Sector — https://nordicdefencesector.com/en/article/the-folketing-approves-greenland-agreement-with-the-us"
     ],
     "theater": "arctic"
   },
@@ -1036,6 +1039,258 @@
     "description": "The EU's 12 October package listed the yards that build and repair Russia's Northern Fleet nuclear submarines: Sevmash (Yasen-M, Borei-A, Admiral Nakhimov), Zvezdochka, and Shipyard No. 82 near Murmansk, plus the Rubin and Malakhit design bureaus. It also sanctioned developer Samolet over North Korean workers building the Kolskie Ogni complex near Murmansk.",
     "sources": [
       "The Barents Observer — https://www.thebarentsobserver.com/news/eu-sanctions-shipyards-and-design-bureaus-key-to-russias-nuclear-submarine-fleet/459664"
+    ],
+    "theater": "arctic"
+  },
+  {
+    "id": "eu-new-arctic-strategy-subsea-cable-oct-2026",
+    "name": "EU Adopts Arctic Strategy With Pan-Arctic Subsea Cable Plan",
+    "lat": 50.8503,
+    "lon": 4.3517,
+    "type": "political",
+    "date": "2026-10-20T00:00:00Z",
+    "operation": "Pan-Arctic Subsea Cable",
+    "parties": [
+      "European Union",
+      "Greenland",
+      "Denmark",
+      "Norway"
+    ],
+    "target": "Arctic telecommunications resilience, subsea cable security, and icebreaker capacity",
+    "casualties": "None",
+    "description": "On 20 October, the European Commission and High Representative adopted 'Europe's Northern Neighbourhood: A New Strategy for the Arctic', pivoting EU polar policy toward hard security and digital sovereignty. The centerpiece is a Pan-Arctic Subsea Cable linking Greenland directly to mainland Europe—with long-term plans to extend via Canada to Japan and South Korea—backed by a proposed Arctic Cable Hub and Maritime Security Hub to monitor and protect undersea infrastructure.",
+    "sources": [
+      "European Commission — https://digital-strategy.ec.europa.eu/en/news/eu-sets-out-new-strategy-arctic",
+      "Submarine Cable Networks — https://www.submarinenetworks.com/en/nv/insights/eu-arctic-strategy",
+      "ArcticToday — https://www.arctictoday.com/eus-new-arctic-strategy-declares-the-region-a-front-line-eyes-shared-icebreakers-and-military-rail/"
+    ],
+    "theater": "arctic"
+  },
+  {
+    "id": "nordic-council-78th-session-helsinki-oct-2026",
+    "name": "Nordic Council in Helsinki Focuses on Comprehensive Security",
+    "lat": 60.1726,
+    "lon": 24.9333,
+    "type": "political",
+    "date": "2026-10-26T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Finland",
+      "Sweden",
+      "Norway",
+      "Denmark",
+      "Iceland"
+    ],
+    "target": "Nordic cross-border crisis preparedness, Ukraine support, and High North security",
+    "casualties": "None",
+    "description": "Nordic prime ministers, foreign ministers, and parliamentarians convened in Helsinki on 26–29 October for the 78th Session of the Nordic Council under the theme 'Nordic comprehensive security'. Talks centered on synchronizing civil-military preparedness, backing Ukraine, and countering a militarized Russian Arctic posture across all five Nordic NATO allies.",
+    "sources": [
+      "Nordic Cooperation — https://www.norden.org/en/information/practical-information-session-nordic-council-2026",
+      "Nordic Cooperation — https://www.norden.org/en/nordic-council-theme-session-2026",
+      "High North News — https://en.highnorthnews.com/notice/1127237"
+    ],
+    "theater": "arctic"
+  },
+  {
+    "id": "norway-court-upholds-molchanov-seizure-oct-2026",
+    "name": "Norwegian Court Upholds Seizure of Russian Ship in Svalbard",
+    "lat": 69.6492,
+    "lon": 18.9553,
+    "type": "economic",
+    "date": "2026-10-28T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Norway",
+      "Russia",
+      "Ukraine (Naftogaz)"
+    ],
+    "target": "Russian state-owned vessel Professor Molchanov impounded at Barentsburg",
+    "casualties": "None",
+    "description": "On 28 October, Norway's Nord-Troms and Senja District Court upheld the 2 September seizure of the Russian research-and-passenger ship Professor Molchanov at Barentsburg, dismissing a challenge by Russian state trust Arktikugol. The vessel remains held to enforce Ukraine's Naftogaz $4.22 billion Hague arbitration award over seized Crimea assets; Moscow summoned Norwegian diplomatic representatives in November to condemn the detention as 'piracy' and warn of winter safety risks.",
+    "sources": [
+      "EnergyNews.pro — https://energynews.pro/en/norwegian-court-upholds-seizure-of-the-professor-molchanov-sought-by-naftogaz",
+      "Anadolu Agency — https://www.aa.com.tr/en/eurasia/russia-summons-norwegian-charge-daffaires-for-seizure-of-professor-molchanov-vessel/4110454"
+    ],
+    "theater": "arctic"
+  },
+  {
+    "id": "nordefco-oslo-defence-pact-nov-2026",
+    "name": "NORDEFCO Ministers Launch Joint Nordic Defence Pact in Oslo",
+    "lat": 59.9139,
+    "lon": 10.7522,
+    "type": "political",
+    "date": "2026-11-11T00:00:00Z",
+    "operation": "NORDEFCO",
+    "parties": [
+      "Norway",
+      "Sweden",
+      "Finland",
+      "Denmark",
+      "Iceland"
+    ],
+    "target": "Nordic Defence Cooperation Agreement (NDCA) cross-border military integration",
+    "casualties": "None",
+    "description": "At the NORDEFCO ministerial meeting in Oslo on 11–12 November, defense ministers from Norway, Sweden, Finland, Denmark, and Iceland agreed to draft a binding Nordic Defence Cooperation Agreement (NDCA). Norwegian Defence Minister Tore O. Sandvik said the framework aims to integrate cross-border operations, logistics, and total defense across a combined Nordic force of roughly 250 modern combat aircraft, 145 surface vessels, and 100,000 personnel inside NATO.",
+    "sources": [
+      "The Barents Observer — https://www.thebarentsobserver.com/security/russian-aggression-strengthens-nordic-defence-ties/461867",
+      "High North News — https://en.highnorthnews.com/politics/the-nordics-to-prepare-a-joint-defence-cooperation-agreement/1125077",
+      "Defence24 — https://defence24.com/defence-policy/five-nordic-nations-250-jets-and-a-new-defence-pact-strengthen-natos-northern-flank"
+    ],
+    "theater": "arctic"
+  },
+  {
+    "id": "shadow-tanker-midag-arctic-escape-nov-2026",
+    "name": "Boarded Shadow Tanker Midag Makes Arctic Escape to Murmansk",
+    "lat": 68.9585,
+    "lon": 33.0827,
+    "type": "naval",
+    "date": "2026-11-13T00:00:00Z",
+    "operation": "Operation Irini",
+    "parties": [
+      "Russia",
+      "European Union",
+      "Norway"
+    ],
+    "target": "US-sanctioned shadow fleet oil tanker Midag (IMO 9266841)",
+    "casualties": "None",
+    "description": "On 13 November, the EU naval mission Operation Irini intercepted and boarded the 23-year-old US-sanctioned shadow-fleet tanker Midag (IMO 9266841) in the Mediterranean, uncovering a false Zimbabwean flag. Released because the inspection mandate lacked seizure authority, the vessel executed a sudden North Sea U-turn and transited north along Norway's coast toward Murmansk by late November, spotlighting gaps in Western shadow-fleet enforcement.",
+    "sources": [
+      "ArcticToday — https://www.arctictoday.com/after-boarding-by-eu-force-sanctioned-tanker-makes-arctic-escape/",
+      "The Barents Observer — https://www.thebarentsobserver.com/news/after-boarding-by-eu-force-sanctioned-tanker-makes-arctic-escape/462971"
+    ],
+    "theater": "arctic"
+  },
+  {
+    "id": "greenland-denmark-ratify-us-defense-pact-nov-2026",
+    "name": "Greenland and Denmark Ratify US-Denmark-Greenland Defence Deal",
+    "lat": 55.6761,
+    "lon": 12.5683,
+    "type": "political",
+    "date": "2026-11-19T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Denmark",
+      "Greenland",
+      "United States"
+    ],
+    "target": "1951 US–Denmark Greenland Defense Agreement amendment (Pituffik, Narsarsuaq, Mestersvig)",
+    "casualties": "None",
+    "description": "Denmark's Folketing unanimously ratified the trilateral US–Denmark–Greenland defense agreement on 19 November, following approval by Greenland's Inatsisartut on 3 November, bringing the pact into force in late November. Supplementing the 1951 defense treaty without transferring sovereignty, the deal authorizes Pituffik Space Base modernization and new US defense areas at Narsarsuaq and Mestersvig while restricting non-NATO military and strategic infrastructure penetration.",
+    "sources": [
+      "Belfer Center — https://www.belfercenter.org/research-analysis/new-old-making-sense-2026-us-greenland-denmark-defense-agreement",
+      "Nordic Defence Sector — https://nordicdefencesector.com/en/article/the-folketing-approves-greenland-agreement-with-the-us",
+      "The Arctic Institute — https://www.thearcticinstitute.org/greenland-deal-instigate-new-arctic-military-architecture/"
+    ],
+    "theater": "arctic"
+  },
+  {
+    "id": "tambey-military-cargo-ship-barentsburg-nov-2026",
+    "name": "Military-Linked Russian Cargo Ship Tambey Docks at Barentsburg",
+    "lat": 78.065,
+    "lon": 14.2146,
+    "type": "naval",
+    "date": "2026-11-25T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Russia",
+      "Norway"
+    ],
+    "target": "Barentsburg port on Norway's Svalbard archipelago",
+    "casualties": "None",
+    "description": "Around 25 November, the sanctioned Russian-flagged cargo vessel Tambey—historically linked to Russian Ministry of Defence logistics and weapons transport—sailed from Murmansk to dock at Barentsburg, Svalbard. The call exploited Svalbard's treaty exemption from Norway's 2022 port ban on Russian merchant vessels and undercut Moscow's diplomatic argument that the impounded Professor Molchanov was its sole direct supply link to the settlement.",
+    "sources": [
+      "The Barents Observer — https://www.thebarentsobserver.com/news/sanctioned-russian-vessel-with-a-record-of-weapons-transport-docks-in-svalbard/462853"
+    ],
+    "theater": "arctic"
+  },
+  {
+    "id": "putin-arctic-strategy-mobilization-nov-2026",
+    "name": "Putin Signs Arctic Strategy Placing Region on Wartime Footing",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "type": "political",
+    "date": "2026-11-26T00:00:00Z",
+    "operation": "Russian Arctic Strategy 2035/2050",
+    "parties": [
+      "Russia",
+      "NATO",
+      "Norway"
+    ],
+    "target": "Russian Arctic zone, Northern Sea Route infrastructure, and Svalbard state presence",
+    "casualties": "None",
+    "description": "On 26 November, Russian President Vladimir Putin signed an updated national Arctic strategy extending through 2035 and 2050 that places regional Arctic economies and Northern Sea Route infrastructure on 'mobilization readiness' for potential wartime operations. Framing NATO's northern enlargement as a direct security threat, the decree ties commercial polar logistics to military infrastructure and explicitly reaffirms Russian state-enterprise presence and diversification on Norway's Svalbard archipelago.",
+    "sources": [
+      "Arctic Portal — https://arcticportal.org/news-events/news/4217-russia-updates-its-arctic-strategy-for-regional-development-and-national-security",
+      "High North News — https://en.highnorthnews.com/politics/russias-new-arctic-strategy-raises-stakes-for-norway-with-expansion-of-shipping-and-military-activity/1126983",
+      "Polar Journal — https://polarjournal.net/russias-new-arctic-strategy-includes-provisions-concerning-svalbard/"
+    ],
+    "theater": "arctic"
+  },
+  {
+    "id": "nato-flf-lapland-steel-26-exercise-nov-2026",
+    "name": "NATO Forward Land Force Runs First Arctic Drill Lapland Steel 26",
+    "lat": 66.5039,
+    "lon": 25.7294,
+    "type": "ground",
+    "date": "2026-11-29T00:00:00Z",
+    "operation": "Lapland Steel 26",
+    "parties": [
+      "NATO",
+      "Finland",
+      "Sweden"
+    ],
+    "target": "Finnish Lapland Arctic defense and cross-border reinforcement",
+    "casualties": "None",
+    "description": "From 29 November to 4 December, NATO's newly established Swedish-led Forward Land Force (FLF) Finland conducted its inaugural winter field exercise, Lapland Steel 26, in Arctic Lapland. Finnish, Swedish, and allied troops drilled rapid cross-border reinforcement, cold-weather maneuver, and joint interoperability along NATO's northeastern flank.",
+    "sources": [
+      "Finnish Army (Maavoimat) — https://maavoimat.fi/en/-/lapland-steel-26-en",
+      "Defense News — https://www.defensenews.com/global/europe/2026/12/01/natos-new-arctic-force-drills-with-finnish-troops-for-first-time/"
+    ],
+    "theater": "arctic"
+  },
+  {
+    "id": "pentagon-draft-arctic-strategy-leak-dec-2026",
+    "name": "Leaked Pentagon Arctic Strategy Presses Allies, Plans Arctic Cmd",
+    "lat": 38.8719,
+    "lon": -77.0563,
+    "type": "political",
+    "date": "2026-12-02T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Denmark"
+    ],
+    "target": "US Arctic posture, Alaskan Command redesignation, NORAD, GIUK Gap, and Pituffik Space Base",
+    "casualties": "None",
+    "description": "Reported on 2–3 December, a leaked draft Pentagon Arctic strategy under Defense Secretary Pete Hegseth outlines plans to prioritize Alaska, rename Alaskan Command to 'Arctic Command', upgrade Greenland's Pituffik Space Base, and pursue additional forward operating sites. The draft sharply rebukes Canada for 'decades of neglect' on NORAD modernization and presses the UK on GIUK Gap capabilities and Denmark on Greenland defense spending, drawing pushback from Ottawa and London.",
+    "sources": [
+      "ArcticToday — https://www.arctictoday.com/draft-pentagon-arctic-strategy-would-push-canada-and-the-uk-to-spend-more/",
+      "Anadolu Agency — https://www.aa.com.tr/en/americas/pentagons-draft-arctic-strategy-calls-on-canada-uk-to-boost-regional-security-spending-report/4145603"
+    ],
+    "theater": "arctic"
+  },
+  {
+    "id": "korzunovo-russian-base-expansion-dec-2026",
+    "name": "Satellite Imagery Reveals Russian Base Build-Up Near Norway",
+    "lat": 69.3931,
+    "lon": 31.0233,
+    "type": "ground",
+    "date": "2026-12-04T00:00:00Z",
+    "operation": "Leningrad Military District build-up",
+    "parties": [
+      "Russia",
+      "Norway",
+      "NATO"
+    ],
+    "target": "Military training complexes near Korzunovo on the Kola Peninsula (~16 km from Norway)",
+    "casualties": "None",
+    "description": "Commercial satellite imagery published on 4 December revealed extensive Russian forest clearance and construction of two new vehicle and infantry training complexes near Korzunovo on the Kola Peninsula, roughly 16 km from Norway's border. Analysts linked the expansion to Russia's reconstituted Leningrad Military District, paralleling Norway's build-up of its Finnmark Brigade at Porsangmoen.",
+    "sources": [
+      "Kyiv Independent — https://kyivindependent.com/satellite-images-show-expansion-of-russian-military-facilities-near-finnish-border-reuters-reports/",
+      "Meduza — https://meduza.io/en/news/2026/12/04/russia-expands-military-infrastructure-near-the-borders-with-finland-and-norway-with-signs-of-construction-at-five-sites",
+      "High North News — https://en.highnorthnews.com/notice/1127234"
     ],
     "theater": "arctic"
   }

@@ -248,10 +248,11 @@
     ],
     "target": "Mekelle, Tigray regional capital",
     "casualties": "Little resistance reported",
-    "description": "The ENDF and the allied Tigray Peace Force entered Mekelle after the TPLF withdrew and moved its administration elsewhere. Wukro and Agula fell on 4 October. CTP dates the capture to 3 October; Al Jazeera's photo captions give 4 October and the airport retaken on 6 October.",
+    "description": "The ENDF and the allied Tigray Peace Force entered Mekelle after the TPLF withdrew and moved its administration elsewhere. Wukro and Agula fell on 4 October. CTP dates the capture to 3 October; Al Jazeera's photo captions give 4 October and the airport retaken on 6 October. Update (Dec 2026): On 16 October Addis Ababa formally replaced the Tigray Interim Administration with a six-month federal caretaker administration led by four chief executives.",
     "sources": [
       "Critical Threats (CTP-ISW) Africa File, Oct 8 2026 — https://www.criticalthreats.org/analysis/Ethiopia-eritrea-tigray-tplf-egypt-somalia-sudan-saf-mali-fla-jnim",
-      "Al Jazeera — https://www.aljazeera.com/news/2026/10/7/witnesses-spot-eritrean-troops-inside-northern-ethiopia-as-tensions-flare"
+      "Al Jazeera — https://www.aljazeera.com/news/2026/10/7/witnesses-spot-eritrean-troops-inside-northern-ethiopia-as-tensions-flare",
+      "Los Angeles Times — https://www.latimes.com/world-nation/story/2026-10-16/ethiopia-sets-up-tigray-caretaker-government-as-ex-fighters-seek-return-to-civilian-life"
     ],
     "theater": "ethiopia-eritrea"
   },
@@ -310,10 +311,11 @@
     ],
     "target": "Red Sea access / Eritrea",
     "casualties": "None reported",
-    "description": "Abiy Ahmed began another five-year term. His address repeated the aim of direct sea access, which Eritrea says means a plan to seize Assab.",
+    "description": "Abiy Ahmed began another five-year term. His address repeated the aim of direct sea access, which Eritrea says means a plan to seize Assab. Update (Dec 2026): Abiy's five-year parliamentary premiership was superseded by 3 December constitutional amendments creating a six-year executive presidency, which he is scheduled to assume on 9 April 2027.",
     "sources": [
       "Critical Threats (CTP-ISW) Africa File, Oct 8 2026 — https://www.criticalthreats.org/analysis/Ethiopia-eritrea-tigray-tplf-egypt-somalia-sudan-saf-mali-fla-jnim",
-      "Al Jazeera — https://www.aljazeera.com/news/2026/10/7/witnesses-spot-eritrean-troops-inside-northern-ethiopia-as-tensions-flare"
+      "Al Jazeera — https://www.aljazeera.com/news/2026/10/7/witnesses-spot-eritrean-troops-inside-northern-ethiopia-as-tensions-flare",
+      "AP News — https://apnews.com/article/ethiopia-constitution-abiy-ahmed-prime-minister-president-430d99d185189bd593d13a4e4a0fae25"
     ],
     "theater": "ethiopia-eritrea"
   },
@@ -331,10 +333,11 @@
     ],
     "target": "Adigrat and the A2 road toward Wukro, eastern Tigray",
     "casualties": "Unknown",
-    "description": "Witnesses told Reuters they saw dozens of Eritrean soldiers in trucks in Adigrat. CTP-ISW geolocated footage near Idaga Hamus. Ethiopia demanded their withdrawal, and an official put the deployment at about 4,500 troops, which CTP could not confirm. AFP and ACLED reported on 8 October that the Eritrean forces had pulled back north.",
+    "description": "Witnesses told Reuters they saw dozens of Eritrean soldiers in trucks in Adigrat. CTP-ISW geolocated footage near Idaga Hamus. Ethiopia demanded their withdrawal, and an official put the deployment at about 4,500 troops, which CTP could not confirm. AFP and ACLED reported on 8 October that the Eritrean forces had pulled back north. Update (Dec 2026): The Eritrean pullback followed 8 October ENDF drone strikes on EDF columns along the Adigrat–Idaga Hamus road, after which federal forces regained Adigrat on 9–10 October.",
     "sources": [
       "Al Jazeera — https://www.aljazeera.com/news/2026/10/7/witnesses-spot-eritrean-troops-inside-northern-ethiopia-as-tensions-flare",
-      "Critical Threats (CTP-ISW) Africa File, Oct 8 2026 — https://www.criticalthreats.org/analysis/Ethiopia-eritrea-tigray-tplf-egypt-somalia-sudan-saf-mali-fla-jnim"
+      "Critical Threats (CTP-ISW) Africa File, Oct 8 2026 — https://www.criticalthreats.org/analysis/Ethiopia-eritrea-tigray-tplf-egypt-somalia-sudan-saf-mali-fla-jnim",
+      "InDepthNews — https://indepthnews.net/eepa-reports-on-endf-capture-key-towns-near-eritrean-border/"
     ],
     "theater": "ethiopia-eritrea"
   },
@@ -355,6 +358,270 @@
     "description": "As the Tigray front opened, Fano captured Mehal Meda and attacked Dabat, following its capture of Wurgessa on 3 October. This puts a second front in Amhara.",
     "sources": [
       "Critical Threats (CTP-ISW) Africa File, Oct 8 2026 — https://www.criticalthreats.org/analysis/Ethiopia-eritrea-tigray-tplf-egypt-somalia-sudan-saf-mali-fla-jnim"
+    ],
+    "theater": "ethiopia-eritrea"
+  },
+  {
+    "id": "endf-drone-strikes-edf-adigrat-axis-oct8",
+    "name": "ENDF Strikes Eritrean Columns Near Adigrat; Invokes Art. 51",
+    "lat": 14.187,
+    "lon": 39.561,
+    "type": "airstrike",
+    "date": "2026-10-08T00:00:00Z",
+    "operation": "Northern Tigray counter-offensive",
+    "parties": [
+      "ENDF",
+      "Eritrean Defence Forces"
+    ],
+    "target": "Eritrean military vehicles and supply columns along the Adigrat–Idaga Hamus road",
+    "casualties": "Unknown",
+    "description": "Ethiopian National Defense Force combat drones struck Eritrean military columns and ammunition trucks along the Adigrat–Guada–Idaga Hamus axis, prompting Eritrean troops to pull back north toward the border. On October 8–9, Ethiopian Foreign Minister Gedion Timothewos wrote to the UN Security Council invoking Article 51 self-defense against alleged Eritrean incursions.",
+    "sources": [
+      "Anadolu Agency — https://www.aa.com.tr/en/africa/ethiopia-tells-un-security-council-it-has-no-choice-but-to-defend-itself-against-eritrea/4083089",
+      "Washington Times — https://www.washingtontimes.com/news/2026/oct/10/ethiopia-un-acting-self-defense-eritrea/"
+    ],
+    "theater": "ethiopia-eritrea"
+  },
+  {
+    "id": "endf-captures-adigrat-oct9",
+    "name": "Federal Forces Regain Adigrat After Eritrean and TPLF Pullback",
+    "lat": 14.277,
+    "lon": 39.462,
+    "type": "ground",
+    "date": "2026-10-09T00:00:00Z",
+    "operation": "Northern Tigray counter-offensive",
+    "parties": [
+      "ENDF",
+      "Tigray Peace Force",
+      "TPLF/TDF",
+      "Eritrean Defence Forces"
+    ],
+    "target": "Adigrat strategic town on the A2 highway, Eastern Tigray",
+    "casualties": "Unknown",
+    "description": "Ethiopian federal forces and aligned Tigray Peace Force units entered and secured Adigrat on October 9–10 after Eritrean troops and TPLF-aligned fighters withdrew northward following Ethiopian drone strikes. Securing Adigrat gave Addis Ababa control of the eastern Tigray hub leading to the Zalambessa border crossing.",
+    "sources": [
+      "InDepthNews — https://indepthnews.net/eepa-reports-on-endf-capture-key-towns-near-eritrean-border/",
+      "Dawan Africa — https://www.dawan.africa/news/tigray-peace-forces-claim-control-of-adigrat-amid-renewed-fighting"
+    ],
+    "theater": "ethiopia-eritrea"
+  },
+  {
+    "id": "eritrea-unsc-chapter7-appeal-oct10",
+    "name": "Eritrea Demands UNSC Chapter VII Action Over Ethiopia War Threat",
+    "lat": 40.7489,
+    "lon": -73.968,
+    "type": "political",
+    "date": "2026-10-10T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "Government of Eritrea",
+      "Government of Ethiopia",
+      "UN Security Council"
+    ],
+    "target": "UN Security Council deterrence over Assab and Ethiopia–Eritrea border",
+    "casualties": "None reported",
+    "description": "Eritrean Foreign Minister Osman Saleh formally wrote to the UN Security Council rejecting Ethiopia's Article 51 letter as a 'deplorable declaration of war' and denying Eritrean incursions. Asmara demanded Chapter VII deterrent measures, accusing Prime Minister Abiy Ahmed of manufacturing pretexts to seize the Red Sea port of Assab.",
+    "sources": [
+      "Egypt Today — https://www.egypttoday.com/Article/1/149967/Eritrea-to-UN-Security-Council-Ethiopia-using-incursion-claims-to",
+      "AllAfrica — https://allafrica.com/view/group/main/main/id/00098444.html"
+    ],
+    "theater": "ethiopia-eritrea"
+  },
+  {
+    "id": "endf-captures-shire-axum-oct12",
+    "name": "ENDF Captures Shire and Axum Across Northern Tigray Corridor",
+    "lat": 14.1011,
+    "lon": 38.2828,
+    "type": "ground",
+    "date": "2026-10-12T00:00:00Z",
+    "operation": "Northern Tigray counter-offensive",
+    "parties": [
+      "ENDF",
+      "TPLF/TDF"
+    ],
+    "target": "Shire and Axum urban hubs along the B30 highway, Tigray",
+    "casualties": "Unknown",
+    "description": "Following the fall of Mekelle and Wukro, Ethiopian federal forces advanced along the B30 highway, capturing Shire around October 9–12 and securing Axum on October 12–13 as TPLF units withdrew toward mountain and border redoubts. The rapid advance restored federal military control over Tigray's primary urban centers.",
+    "sources": [
+      "ACLED — https://acleddata.com/ethiopia-alerts-archive",
+      "Critical Threats (CTP-ISW) — https://www.criticalthreats.org/briefs/ethiopia-war-security-review/ethiopia-war-security-review-october-9-2026"
+    ],
+    "theater": "ethiopia-eritrea"
+  },
+  {
+    "id": "tigray-caretaker-admin-appointed-oct16",
+    "name": "Ethiopia Installs Federal Caretaker Administration in Tigray",
+    "lat": 13.4967,
+    "lon": 39.4753,
+    "type": "political",
+    "date": "2026-10-16T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Government of Ethiopia",
+      "Tigray Caretaker Administration",
+      "TPLF"
+    ],
+    "target": "Regional governance of Tigray, Mekelle",
+    "casualties": "None reported",
+    "description": "Addis Ababa replaced the Tigray Interim Administration with a six-month federal caretaker administration led by four chief executives—including Assefa Abraha Hagos and Brig. Gen. Gebre-Egziabher Beyene Hailu—plus Mekelle Mayor Dr. Shishay Amare. The TPLF rejected the takeover as illegal, and the new authorities subsequently arrested several former TPLF officials during November security sweeps.",
+    "sources": [
+      "Los Angeles Times — https://www.latimes.com/world-nation/story/2026-10-16/ethiopia-sets-up-tigray-caretaker-government-as-ex-fighters-seek-return-to-civilian-life",
+      "InDepthNews — https://indepthnews.net/eepa-reports-on-new-caretaker-administration-appointed-in-tigray/"
+    ],
+    "theater": "ethiopia-eritrea"
+  },
+  {
+    "id": "rama-grain-truck-drone-strikes-oct30",
+    "name": "Follow-Up Drone Strike on Civilians in Rama Kills At Least 12",
+    "lat": 14.4167,
+    "lon": 38.7833,
+    "type": "airstrike",
+    "date": "2026-10-30T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "ENDF (attributed)",
+      "Civilians"
+    ],
+    "target": "Grain truck and civilians collecting spilled grain in Rama, northern Tigray",
+    "casualties": "At least 12–13 civilians killed",
+    "description": "After an initial drone strike hit a private sorghum truck in the border town of Rama late on October 29, a follow-up strike on the morning of October 30 struck civilians and laborers gathered to collect the spilled grain. At least 12 to 13 people were killed amid heightened aerial surveillance along the Ethiopia–Eritrea frontier.",
+    "sources": [
+      "Addis Standard — https://addisstandard.com/at-least-a-dozen-civilians-killed-in-yet-another-army-drone-strike-in-tigrays-rama-town/",
+      "Saudi Gazette — https://saudigazette.com.sa/article/665892/world/at-least-12-civilians-killed-in-drone-strike-in-ethiopias-tigray-region"
+    ],
+    "theater": "ethiopia-eritrea"
+  },
+  {
+    "id": "g7-ethiopia-eritrea-red-sea-warning-nov10",
+    "name": "G7 Foreign Ministers Warn Ethiopia–Eritrea Crisis Threatens Red Sea",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "type": "political",
+    "date": "2026-11-10T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "G7",
+      "European Union",
+      "Ethiopia",
+      "Eritrea"
+    ],
+    "target": "Ethiopia–Eritrea border escalation and Red Sea shipping stability",
+    "casualties": "None reported",
+    "description": "Following their November 9–10 meeting in Paris, G7 Foreign Ministers and the EU High Representative issued a joint warning that escalating Ethiopia–Eritrea military tensions risked destabilizing the Horn of Africa and disrupting Red Sea trade. The G7 urged maximum restraint, respect for sovereignty, and immediate return to UN- and AU-backed mediation.",
+    "sources": [
+      "ZenaHub — https://zenahub.org/articles/2gNomR53NwCCT3PY4ONj?lang=en",
+      "Security Council Report — https://www.securitycouncilreport.org/whatsinblue/2026/10/horn-of-africa-closed-consultations.php"
+    ],
+    "theater": "ethiopia-eritrea"
+  },
+  {
+    "id": "badme-drone-artillery-clashes-nov12",
+    "name": "ENDF Drone Strikes and EDF Artillery Clash Across Badme Front",
+    "lat": 14.725,
+    "lon": 37.807,
+    "type": "ground",
+    "date": "2026-11-12T00:00:00Z",
+    "operation": "Ethiopia–Eritrea border clashes",
+    "parties": [
+      "ENDF",
+      "Eritrean Defence Forces"
+    ],
+    "target": "Disputed Badme border flashpoint and adjacent Adi Bokray / Adi Asmeru positions",
+    "casualties": "Unknown",
+    "description": "Following troop buildups and initial skirmishes around Badme on November 9, Ethiopian forces conducted drone strikes on suspected Eritrean positions in and around Badme on November 12. Eritrean forces responded on November 13 with heavy artillery barrages and cross-border ground skirmishes near Adi Bokray and Adi Asmeru, marking the most direct state-on-state clash of the crisis.",
+    "sources": [
+      "bne IntelliNews — https://www.intellinews.com/ethiopia-and-eritrea-mass-troops-on-border-as-badme-clashes-stoke-horn-of-africa-war-fears-486576/",
+      "Critical Threats (CTP-ISW) — https://www.criticalthreats.org/briefs/ethiopia-war-security-review/november-10-2026",
+      "Military Africa — https://www.military.africa/2026/12/ethiopia-eritrea-drone-artillery-fire-badme/"
+    ],
+    "theater": "ethiopia-eritrea"
+  },
+  {
+    "id": "fano-drone-strike-bahir-dar-nov29",
+    "name": "Fano (AFNM) Launches Drone Strike on Bahir Dar Air Base",
+    "lat": 11.6081,
+    "lon": 37.3216,
+    "type": "airstrike",
+    "date": "2026-11-29T00:00:00Z",
+    "operation": "Amhara insurgency",
+    "parties": [
+      "Amhara Fano National Movement",
+      "ENDF"
+    ],
+    "target": "Ethiopian Air Force base at Bahir Dar Airport (Mekod area), Amhara",
+    "casualties": "1–2 ENDF personnel killed, several injured (AFNM claim, unverified)",
+    "description": "The Amhara Fano National Movement carried out a drone strike targeting the Ethiopian Air Force base at Bahir Dar Airport on November 29, an attack corroborated by ACLED. AFNM claimed it destroyed an Su-27 fighter, a Bayraktar Akinci drone, and a control station, though the extent of physical damage remained independently unverified and Addis Ababa did not comment.",
+    "sources": [
+      "Anadolu Agency — https://www.aa.com.tr/en/africa/ethiopian-amhara-rebels-claim-destroying-fighter-jet-drone-in-air-base-attack/4142780",
+      "Arab News — https://www.arabnews.com/world/drone-strike-hits-ethiopian-army-base-in-northern-amhara-3014612",
+      "Critical Threats (CTP-ISW) — https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-1-2026"
+    ],
+    "theater": "ethiopia-eritrea"
+  },
+  {
+    "id": "irob-gemahlo-border-strikes-nov29",
+    "name": "ENDF Drone Strikes and Shelling Hit Irob Woreda and Gemahlo Axis",
+    "lat": 14.506,
+    "lon": 39.575,
+    "type": "airstrike",
+    "date": "2026-11-29T00:00:00Z",
+    "operation": "Northern Tigray border operations",
+    "parties": [
+      "ENDF",
+      "TPLF/TDF",
+      "Civilians"
+    ],
+    "target": "Dewhan and Arae in Irob woreda and Gemahlo border sector, northern Tigray",
+    "casualties": "3 civilians killed in Dewhan truck strike; additional combatant toll unverified",
+    "description": "An ENDF-attributed drone struck an Isuzu truck in Dewhan (Irob woreda) on November 29, killing three civilians, as heavy fighting and airstrikes flared around Gemahlo along the Eritrean border. ACLED and local monitors documented follow-up drone strikes in Arae on December 1 and continued shelling and air strikes across Irob through December 7.",
+    "sources": [
+      "ACLED — https://acleddata.com/country/conflict-ethiopia",
+      "InDepthNews — https://indepthnews.net/eepa-reports-on-uae-withdraws-from-quad-group/"
+    ],
+    "theater": "ethiopia-eritrea"
+  },
+  {
+    "id": "ethiopia-executive-presidency-amendment-dec3",
+    "name": "Ethiopian Parliament Approves Executive Presidency Overhaul",
+    "lat": 9.03,
+    "lon": 38.74,
+    "type": "political",
+    "date": "2026-12-03T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Government of Ethiopia",
+      "Prosperity Party"
+    ],
+    "target": "Ethiopian federal constitution and executive structure, Addis Ababa",
+    "casualties": "None reported",
+    "description": "In a joint session on December 3, Ethiopia's parliament approved constitutional amendments merging the prime minister and presidency into a single executive presidency with six-year terms and extending the sitting parliament's mandate to 2033. Prime Minister Abiy Ahmed is scheduled to assume the new executive presidency on April 9, 2027, with eligibility to serve until 2039.",
+    "sources": [
+      "AP News — https://apnews.com/article/ethiopia-constitution-abiy-ahmed-prime-minister-president-430d99d185189bd593d13a4e4a0fae25",
+      "Addis Standard — https://addisstandard.com/constitutional-amendment-makes-abiy-president-merging-head-of-state-and-government-offices-under-six-year-term/"
+    ],
+    "theater": "ethiopia-eritrea"
+  },
+  {
+    "id": "epfcs-rejects-constitutional-overhaul-dec9",
+    "name": "Seven-Group Rebel Coalition Rejects Constitutional Overhaul",
+    "lat": 9.03,
+    "lon": 38.74,
+    "type": "political",
+    "date": "2026-12-09T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Ethiopian Peoples' Forces Coalition for Survival",
+      "TPLF",
+      "Amhara Fano National Movement",
+      "OLA",
+      "Government of Ethiopia"
+    ],
+    "target": "Ratified Ethiopian executive-presidency constitutional amendments",
+    "casualties": "None reported",
+    "description": "The Ethiopian Peoples' Forces Coalition for Survival—an armed opposition alliance uniting the TPLF, Amhara Fano factions, OLA, and four other groups—formally rejected the Prosperity Party's newly ratified constitutional overhaul. The coalition denounced the transition to an executive presidency as one-party consolidation and called for an inclusive transitional government.",
+    "sources": [
+      "Anadolu Agency — https://www.aa.com.tr/en/africa/ethiopian-opposition-coalition-rejects-constitutional-overhaul-calls-for-transitional-government/4152561",
+      "Daily News Egypt — https://africa.dailynewsegypt.com/tigray-government-statement-constitution/"
     ],
     "theater": "ethiopia-eritrea"
   }

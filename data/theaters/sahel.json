@@ -1247,10 +1247,321 @@
     ],
     "target": "38-month Extended Credit Facility",
     "casualties": "N/A",
-    "description": "The IMF reached a staff-level agreement with Niger on a $203 million, 38-month Extended Credit Facility, pending Executive Board approval in December. It is the junta's main external financing lifeline in the window.",
+    "description": "The IMF reached a staff-level agreement with Niger on a $203 million, 38-month Extended Credit Facility, pending Executive Board approval in December. It is the junta's main external financing lifeline in the window. Update (Dec 2026): On 2 December the IMF Executive Board completed Niger's final 2021–2026 ECF review ($33M disbursement) and approved a new 38-month, $203M ECF arrangement (announced 8 December).",
     "sources": [
       "Africanews — https://www.africanews.com/2026/10/09/niger-set-for-200-million-financial-package-from-imf/",
-      "Ecofin Agency — https://www.ecofinagency.com/news/0910-59600-niger-reaches-imf-staff-level-deal-on-203-million-financing-programme"
+      "Ecofin Agency — https://www.ecofinagency.com/news/0910-59600-niger-reaches-imf-staff-level-deal-on-203-million-financing-programme",
+      "IMF — https://www.imf.org/en/news/articles/2026/12/08/pr26397-niger-imf-executive-board-approves-203-m-under-extended-credit-facility"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "aes-ecowas-dakar-talks-oct2026",
+    "name": "AES and ECOWAS Hold First Formal Talks in Dakar",
+    "lat": 14.7167,
+    "lon": -17.4677,
+    "type": "political",
+    "date": "2026-10-17T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Alliance of Sahel States (AES)",
+      "ECOWAS"
+    ],
+    "target": "Post-exit regional trade, transit, and free-movement framework",
+    "casualties": "None reported",
+    "description": "Delegations from the Alliance of Sahel States (Mali, Burkina Faso, and Niger) and ECOWAS held their first formal high-level talks in Dakar since the trio formally exited the regional bloc in January 2025. Both sides formed joint working groups to draft a cooperation framework covering trade corridors and temporary visa-free movement, while the AES ruled out reintegration and insisted on strictly entity-to-entity ties.",
+    "sources": [
+      "Sahel Watch — https://sahel.watch/en/ecowas-aes-negotiations-dakar-october-2026/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "issp-tagadayat-massacre-menaka-oct2026",
+    "name": "IS-Sahel Massacre in Tagadayat Kills 54 Civilians",
+    "lat": 15.62,
+    "lon": 2.52,
+    "type": "ground",
+    "date": "2026-10-18T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Islamic State Sahel Province (ISSP)",
+      "Idaksahak civilians",
+      "Malian Armed Forces"
+    ],
+    "target": "Pastoralist camps in Tagadayat, Menaka region",
+    "casualties": "54 civilians killed",
+    "description": "Overnight October 18-19, fighters attributed to the Islamic State Sahel Province arrived on motorcycles and raided pastoralist Idaksahak camps at Tagadayat, roughly 35-40 km south-southeast of Menaka town. Community leaders initially reported 48-50 dead before Malian military patrols updated the toll to 54 bodies recovered. Locals said the militants retaliated over accusations that residents had tipped off the army ahead of a drone strike, triggering mass flight toward Menaka.",
+    "sources": [
+      "Associated Press — https://apnews.com/article/mali-attack-menaka-deaths-sahel-tuareg-issp-b65482e0b8f3b814e2465ab61c41ee1f",
+      "APA News — https://apanews.net/mali-48-civilians-killed-in-suspected-is-massacre/",
+      "Washington Post — https://www.washingtonpost.com/world/2026/10/20/mali-attack-menaka-deaths-sahel-tuareg-issp/eba6d9c2-cc98-11f1-ac04-9f58578a68b4_story.html",
+      "Africanews — https://www.africanews.com/2026/10/20/more-than-40-civilians-killed-in-mali-attack-blamed-on-islamic-state/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "salvador-pass-drone-strike-niger-oct2026",
+    "name": "Drone Strike Hits Northern Niger Salvador Pass; Niamey Blames Chad",
+    "lat": 23.2811,
+    "lon": 12.1947,
+    "type": "airstrike",
+    "date": "2026-10-24T01:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Niger",
+      "Chad",
+      "France"
+    ],
+    "target": "Civilian vehicles in Emi Lulu area of Salvador Pass, Agadez region",
+    "casualties": "2 civilians killed, several injured",
+    "description": "Around 01:00 local time on October 24, a drone strike hit the Emi Lulu area of northern Niger's Salvador Pass near the Libyan and Algerian borders, killing two civilians and damaging vehicles. On October 26, Niger's junta condemned the strike as an act of aggression by Chad with French backing, summoned the Chadian ambassador, and vowed to take the case to the UN Security Council and African Union. N'Djamena denied any involvement and welcomed an independent probe.",
+    "sources": [
+      "Africanews — https://www.africanews.com/2026/10/27/niger-accuses-chad-of-drone-attack-that-killed-two-civilians/",
+      "Military Africa — https://www.military.africa/2026/11/niger-accuses-chad-france-deadly-drone-strike/",
+      "Channel Africa — https://www.channelafrica.co.za/channelafrica/news/niger-chad-trade-accusations-over-border-drone-strike/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "algeria-deploys-troops-northern-niger-oct2026",
+    "name": "Algeria Authorizes First Foreign Troop Deployment Since 1973 to Niger",
+    "lat": 18.7369,
+    "lon": 7.3853,
+    "type": "ground",
+    "date": "2026-10-26T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Algeria (People's National Army)",
+      "Niger"
+    ],
+    "target": "Northern Niger border security, Arlit-Agadez corridor, and energy assets",
+    "casualties": "None reported",
+    "description": "Both chambers of Algeria's parliament voted overwhelmingly on October 25-26 to approve President Abdelmadjid Tebboune's proposal to deploy People's National Army ground units into northern Niger, breaking a 53-year non-intervention doctrine under Article 91 of the 2020 constitution. Ground detachments reached Arlit and began escorting fuel convoys toward Agadez by late October and early November to counter border militancy and protect the Kafra oil block and planned Trans-Saharan gas pipeline.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/10/26/algerias-military-deployment-to-niger-whats-behind-the-move",
+      "Critical Threats Project — https://www.criticalthreats.org/analysis/al-shabaab-somalia-algeria-niger-libya-morocco-haftar",
+      "The Guardian Nigeria — https://guardian.ng/news/world/africa/algeria-deploys-troops-to-niger-in-strategic-shift-towards-sahel/",
+      "Defence24 — https://defence24.com/geopolitics/algeria-sends-troops-to-niger-what-about-russia"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "burkina-kills-jnim-commander-konga-oct2026",
+    "name": "Burkinabe Forces Kill JNIM Commander Saidou Diallo in Konga Forest",
+    "lat": 13.005,
+    "lon": -2.852,
+    "type": "ground",
+    "date": "2026-10-29T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Burkina Faso Armed Forces (FORSATEC/BIR)",
+      "JNIM"
+    ],
+    "target": "JNIM command base in Konga forest, Sourou province",
+    "casualties": "JNIM commander Saidou Diallo and several militants killed",
+    "description": "Specialized Burkinabe counter-terrorism units killed senior JNIM commander and logistics deputy Saidou Diallo (alias Djabiri Mangan) alongside several fighters during a raid in the Konga forest in Sourou province on October 29. Concurrent late-October sweeps by Rapid Intervention Battalions in the eastern Noaho forest also reportedly destroyed militant bases and killed at least ten suspected JNIM fighters.",
+    "sources": [
+      "APA News — https://fr.apanews.net/news/burkina-un-chef-terroriste-tue-dans-le-sourou/",
+      "International Crisis Group (CrisisWatch) — https://www.crisisgroup.org/africa/sahel/burkina-faso"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "guinea-mining-crackdown-mali-influx-nov2026",
+    "name": "Guinea Gold Mining Crackdown Drives 160,000 Displaced into Mali",
+    "lat": 11.9589,
+    "lon": -8.785,
+    "type": "economic",
+    "date": "2026-11-02T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Guinea",
+      "Mali",
+      "Burkina Faso"
+    ],
+    "target": "Artisanal gold mining sites in Siguiri and Mali-Guinea border at Kouremale",
+    "casualties": "None reported; ~160,000 displaced and over 1,200 arrested",
+    "description": "Enforcement of Guinea's November 2 ban on unauthorized artisanal gold mining in northeastern Siguiri—involving security raids and over 1,200 arrests—drove roughly 160,000 miners and families across the border into Mali, according to Malian authorities and WHO estimates. About 60,000 massed at the border town of Kouremale while 100,000 moved toward Bamako, prompting Mali to declare a humanitarian emergency amid regional friction and militant infiltration fears.",
+    "sources": [
+      "The Guardian — https://www.theguardian.com/world/2026/nov/17/guinea-mining-crackdown-illgal-exodus-sahel",
+      "Africanews — https://www.africanews.com/2026/11/11/gold-miners-expelled-by-guinea-start-leaving-assembly-site-in-mali/",
+      "APA News — https://apanews.net/mali-reports-nearly-160000-arrivals-from-guinea-increases-assistance/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "mali-army-fulani-executions-koulikoro-nov2026",
+    "name": "Malian Soldiers Execute and Mutilate Five Fulani Civilians in Daba",
+    "lat": 12.8627,
+    "lon": -7.5599,
+    "type": "ground",
+    "date": "2026-11-05T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Malian Armed Forces",
+      "Fulani civilians"
+    ],
+    "target": "Fulani hamlet of Daba, Koulikoro region",
+    "casualties": "5 civilians executed",
+    "description": "During a counter-insurgency sweep in the Fulani hamlet of Daba in Mali's Koulikoro region on November 5, Malian soldiers detained, tortured, summarily executed, and mutilated five civilians—four men and a 16-year-old boy from the same family—while looting homes and burning property, Human Rights Watch reported in December. The killings highlighted continued state reprisal abuses against Fulani communities near the approaches to Bamako.",
+    "sources": [
+      "Human Rights Watch — https://www.hrw.org/news/2026/12/08/mali-military-killed-mutilated-civilians-on-ethnic-basis",
+      "Arab News — https://www.arabnews.com/world/hrw-says-mali-military-killed-civilians-because-of-ethnicity-3015695",
+      "AllAfrica — https://allafrica.com/view/group/main/main/id/00099086.html"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "aes-ministers-ouagadougou-joint-force-nov2026",
+    "name": "AES Council of Ministers Meets in Ouagadougou on Joint Force",
+    "lat": 12.3714,
+    "lon": -1.5197,
+    "type": "political",
+    "date": "2026-11-11T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Alliance of Sahel States (AES)",
+      "Burkina Faso",
+      "Mali",
+      "Niger"
+    ],
+    "target": "AES Unified Military Force (FU-AES) and Year II Roadmap",
+    "casualties": "None reported",
+    "description": "Ministers from Burkina Faso, Mali, and Niger convened in Ouagadougou on November 11-12 under Burkinabe Defense Minister Maj. Gen. Celestin Simpore to evaluate the confederation's Year II Roadmap and expand the operational autonomy of the AES Unified Military Force. On December 7, AES justice ministers also met in Ouagadougou to align confederal counter-terrorism jurisdictions ahead of the Third AES Heads of State Summit set for December 23.",
+    "sources": [
+      "Benin Web TV — https://beninwebtv.com/en/aes-burkina-faso-mali-and-niger-review-the-texts-of-their-future-jurisdictions/",
+      "AfricaNews.it — https://www.africanews.it/english/burkina-faso-alliance-of-sahel-states-aes-confederation-a-joint-council-of-ministers-to-assess-the-implementation-of-the-second-year-roadmap/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "jnim-fada-ngourma-balga-attacks-nov2026",
+    "name": "JNIM Strikes Fada N'Gourma Base by Drone, Claims Balga and North Posts",
+    "lat": 12.0616,
+    "lon": 0.3584,
+    "type": "ground",
+    "date": "2026-11-13T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "JNIM",
+      "Burkina Faso Armed Forces",
+      "Volunteers for the Defense of the Homeland (VDP)"
+    ],
+    "target": "Military bases in Fada N'Gourma, Balga, Bango, and Sabce",
+    "casualties": "At least 4 soldiers killed in Fada N'Gourma; further losses unknown",
+    "description": "In a mid-November escalation across eastern and northern Burkina Faso, JNIM launched a drone strike on a military base in the eastern regional capital of Fada N'Gourma on November 13, killing at least four soldiers while tightening pressure around the city. Between November 13 and 15, militants also claimed control of army posts in Bango (Yatenga) and Sabce (Centre-Nord) as well as a joint military-VDP base in Balga.",
+    "sources": [
+      "International Crisis Group (CrisisWatch) — https://www.crisisgroup.org/africa/sahel/burkina-faso",
+      "TRAC — https://trackingterrorism.org/chatter/jnim-army-vdp-balga-fada-ngourma-gourma-burkina-faso-trac/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "boko-haram-baroua-ambush-diffa-nov2026",
+    "name": "Boko Haram Ambush Near Baroua Kills 11 Nigerien Soldiers",
+    "lat": 13.8617,
+    "lon": 13.1117,
+    "type": "ground",
+    "date": "2026-11-24T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Boko Haram",
+      "Nigerien Armed Forces"
+    ],
+    "target": "Nigerien military patrol near Baroua, Diffa region",
+    "casualties": "11 soldiers killed, 5 wounded; 22 militants claimed killed",
+    "description": "Boko Haram fighters ambushed a Nigerien army patrol near Baroua in southeastern Niger's Diffa region along the Lake Chad basin on November 24. Niger's Ministry of Defense confirmed 11 soldiers killed and five wounded, while stating that 22 militants were neutralized during the clash.",
+    "sources": [
+      "CGTN — https://newsaf.cgtn.com/news/2026-11-25/Attackers-kill-11-Niger-soldiers-in-Diffa-region-1SmkwArRw88/p.html",
+      "International Crisis Group (CrisisWatch) — https://www.crisisgroup.org/africa/sahel/niger"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "issp-sanam-national-guard-attack-nov2026",
+    "name": "IS-Sahel Pre-Dawn Raid on Sanam Post Kills 13 Nigerien Soldiers",
+    "lat": 14.7028,
+    "lon": 3.9722,
+    "type": "ground",
+    "date": "2026-11-26T04:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Islamic State Sahel Province (ISSP)",
+      "Nigerien National Guard"
+    ],
+    "target": "National Guard outpost in Sanam, Tillaberi region",
+    "casualties": "At least 13 soldiers killed, 20 wounded; several attackers killed",
+    "description": "Heavily armed assailants attributed to the Islamic State Sahel Province launched a pre-dawn assault on a Nigerien National Guard compound in Sanam, Tillaberi region, near the Malian border. Niger's Defense Ministry reported at least 13 National Guard members killed and 20 wounded—striking days after the lethal Baroua ambush in Diffa and adding to mounting casualties across General Abdourahamane Tiani's forces.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack",
+      "Associated Press — https://apnews.com/article/niger-soldiers-killed-attack-fab7f1520d4fab4ec10b2575ddfdab03",
+      "Daily News Egypt — https://africa.dailynewsegypt.com/niger-sanam-attack/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "nigeria-borno-iswap-clashes-dec2026",
+    "name": "Nigerian Forces Repel ISWAP Attacks Across Borno, Kill Commanders",
+    "lat": 12.2547,
+    "lon": 13.1067,
+    "type": "ground",
+    "date": "2026-12-01T00:00:00Z",
+    "operation": "Operation Hadin Kai",
+    "parties": [
+      "Nigerian Armed Forces",
+      "Islamic State West Africa Province (ISWAP)"
+    ],
+    "target": "ISWAP assault forces at Gajiganna, Damboa, and Wulgo in Borno State",
+    "casualties": "14 ISWAP fighters killed (late Nov-Dec 1); 223 militants claimed killed in Nov",
+    "description": "Nigerian ground and air units under Operation Hadin Kai repelled ISWAP attacks on military positions in Gajiganna and Damboa between late November and December 1, killing 14 militants including senior commanders Ibunu Abbas and Abdullahi Guraba. Troops also beat back an ISWAP assault on the Wulgo forward operating base on December 7-8, after reporting 223 insurgents killed across Borno during November.",
+    "sources": [
+      "Voice of Nigeria — https://von.gov.ng/nigerian-troops-repel-iswap-attack-neutralise-two-militants/",
+      "Truth Nigeria — https://truthnigeria.com/2026/12/military-says-troops-killed-223-terrorists-in-november-as-operations-are-reported-in-borno-and-imo/",
+      "The Guardian Nigeria — https://guardian.ng/news/nigeria/metro/army-targets-iswap-commanders-ied-network-in-borno-airstrikes/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "imf-approves-niger-203m-ecf-dec2026",
+    "name": "IMF Board Disburses $33M and Approves New $203M Niger Program",
+    "lat": 13.5116,
+    "lon": 2.1254,
+    "type": "economic",
+    "date": "2026-12-02T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "International Monetary Fund (IMF)",
+      "Niger"
+    ],
+    "target": "Niger Extended Credit Facility (ECF) and Article IV program",
+    "casualties": "None reported",
+    "description": "The IMF Executive Board completed the tenth and final review of Niger's 2021-2026 Extended Credit Facility on December 2, unlocking an immediate $33 million disbursement alongside the 2026 Article IV Consultation. In a follow-up announcement published December 8, the Board confirmed approval of a successor 38-month, $203 million ECF arrangement taking effect after the prior facility expired, locking in Niamey's primary multilateral financing channel.",
+    "sources": [
+      "IMF — https://www.imf.org/en/news/articles/2026/12/02/pr26390-niger-imf-completes-10th-rev-under-ecf-arrangement-concludes-2026-aiv-consultation",
+      "IMF — https://www.imf.org/en/news/articles/2026/12/08/pr26397-niger-imf-executive-board-approves-203-m-under-extended-credit-facility",
+      "Les Afriques — https://lesafriques.com/en/2026/12/niger-imf-unlocks-33-million-new-203-million-facility/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "burkina-faso-exits-eiti-dec2026",
+    "name": "Burkina Faso Withdraws from EITI After 17 Years",
+    "lat": 12.3714,
+    "lon": -1.5197,
+    "type": "economic",
+    "date": "2026-12-03T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Burkina Faso",
+      "Extractive Industries Transparency Initiative (EITI)"
+    ],
+    "target": "Mining governance and extractive revenue transparency oversight",
+    "casualties": "None reported",
+    "description": "Following a Council of Ministers decision on December 3, Burkina Faso sent a formal letter withdrawing from the Extractive Industries Transparency Initiative after 17 years of membership. Economy Minister Aboubakar Nacanabo announced a decree creating a domestic Permanent Secretariat for Transparency in the Extractive Sector, further consolidating military junta control over gold revenues.",
+    "sources": [
+      "EITI — https://eiti.org/news/burkina-faso-withdraws-eiti",
+      "Business Insider Africa — https://africa.businessinsider.com/local/markets/gold-rich-burkina-faso-quits-global-mining-watchdog-after-17-years-as-it-tightens/0s1j46e",
+      "Financial Afrik — https://www.financialafrik.com/en/2026/12/03/mining-burkina-faso-withdraws-from-the-eiti-amid-divergences/"
     ],
     "theater": "sahel"
   }

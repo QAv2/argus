@@ -2819,10 +2819,11 @@
     ],
     "target": "Brent crude benchmark",
     "casualties": "None reported",
-    "description": "Brent crude rose above $100 a barrel after the US sank Iranian tankers and Iran said it attacked 10 ships in the Strait of Hormuz, the highest level since late July. Prices have stayed well above the roughly $72 pre-war level.",
+    "description": "Brent crude rose above $100 a barrel after the US sank Iranian tankers and Iran said it attacked 10 ships in the Strait of Hormuz, the highest level since late July. Prices have stayed well above the roughly $72 pre-war level. Update (Dec 2026): After peaking near $120/bbl in late October, Brent crude dropped 20–24% to $89–$91 by early December due to bypass pipelines, ship-to-ship transfer workarounds, and rising global oil inventories.",
     "sources": [
       "WBUR Here & Now — https://www.wbur.org/hereandnow/2026/09/09/oil-prices-strait-of-hormuz",
-      "Washington Examiner — https://www.washingtonexaminer.com/?p=4718111"
+      "Washington Examiner — https://www.washingtonexaminer.com/?p=4718111",
+      "Business Insider — https://www.businessinsider.com/why-oil-prices-have-plunged-strait-of-hormuz-closed-2026-12"
     ],
     "theater": "iran"
   },
@@ -2906,10 +2907,362 @@
     ],
     "target": "US military posture toward Iran",
     "casualties": "None reported",
-    "description": "Trump posted that the US would not resume strikes on Iran before the 3 November midterms, citing productive indirect talks mediated by Qatar. The naval blockade of Iranian ports stays in force, and a third carrier, USS Theodore Roosevelt, could arrive by late October. The Atlantic reported he had asked the Pentagon for pre-election strike options.",
+    "description": "Trump posted that the US would not resume strikes on Iran before the 3 November midterms, citing productive indirect talks mediated by Qatar. The naval blockade of Iranian ports stays in force, and a third carrier, USS Theodore Roosevelt, could arrive by late October. The Atlantic reported he had asked the Pentagon for pre-election strike options. Update (Dec 2026): USS Theodore Roosevelt entered CENTCOM on 15 November (relieving USS George Washington). Qatar-mediated indirect talks stalled after the 3 November midterms, with President Trump stating on 12 November that Washington no longer needed a deal and pivoting to blockade-and-sanctions attrition.",
     "sources": [
       "WOWT (AP) — https://www.wowt.com/2026/10/08/trump-says-us-will-not-resume-military-strikes-iran-before-midterm-elections/",
-      "Al-Monitor — https://www.al-monitor.com/originals/2026/10/trump-says-no-iran-strikes-midterms-amid-productive-talks"
+      "Al-Monitor — https://www.al-monitor.com/originals/2026/10/trump-says-no-iran-strikes-midterms-amid-productive-talks",
+      "AP News — https://apnews.com/article/us-iran-war-aircraft-carrier-middle-east-9858fc82c61c7a1d159e7bba72afe99a",
+      "The Guardian — https://www.theguardian.com/us-news/2026/nov/12/trump-jd-vance-iran-war"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "pgsa-blacklists-sinokor-fleet-oct27",
+    "name": "Iran Blacklists Sinokor Tanker Fleet Over Hormuz Transits",
+    "lat": 26.5667,
+    "lon": 56.25,
+    "type": "blockade",
+    "date": "2026-10-27T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Iran",
+      "Persian Gulf Strait Authority",
+      "Sinokor"
+    ],
+    "target": "Sinokor VLCC supertanker fleet transiting the Strait of Hormuz",
+    "casualties": "None reported",
+    "description": "Iran's Persian Gulf Strait Authority issued a blanket warning placing South Korean shipping giant Sinokor under threat of legal and enforcement action effective 1 November, alleging its fleet accumulated the most transit violations over three months. Sinokor accounted for roughly 37% to 40% of crude flowing out of the Strait of Hormuz, making the blacklist a direct threat to remaining Gulf oil exports.",
+    "sources": [
+      "gCaptain — https://gcaptain.com/iran-says-it-will-take-action-against-sinokor-ships-in-hormuz/",
+      "Riviera Maritime Media — https://www.rivieramm.com/news-content-hub/three-sinokor-vlccs-hit-in-latest-strait-of-hormuz-attacks-90677"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "hormuz-ukmto-record-month-oct31",
+    "name": "Hormuz Shipping Attacks Surge to Wartime Record 35+ in October",
+    "lat": 26.25,
+    "lon": 56.4,
+    "type": "naval",
+    "date": "2026-10-31T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "IRGC",
+      "Commercial shipping",
+      "United Kingdom Maritime Trade Operations"
+    ],
+    "target": "Commercial oil, LNG, and LPG tankers in the Strait of Hormuz",
+    "casualties": "Unknown",
+    "description": "Reports to the United Kingdom Maritime Trade Operations (UKMTO) surpassed 35 incidents in October—more than triple the prior ~10-per-month wartime average—marking the most intense month of maritime attacks since the US-Iran war began in February. Many commercial vessels turned off AIS transponders and under-reported strikes as war-risk insurance climbed to 7–10% of hull value per transit.",
+    "sources": [
+      "CNN — https://www.cnn.com/2026/11/22/middleeast/hormuz-attacks-highest-levels-iran-war-intl",
+      "The Defense Post — https://thedefensepost.com/2026/12/08/lng-tanker-ablaze-hormuz/"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "trump-no-need-for-iran-deal-nov12",
+    "name": "Trump Says US No Longer Needs Iran Deal, Pivots to Attrition",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "type": "political",
+    "date": "2026-11-12T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "Iran"
+    ],
+    "target": "US-Iran ceasefire and diplomatic track",
+    "casualties": "None reported",
+    "description": "Following the 3 November US midterm elections, President Donald Trump publicly stated that Washington no longer needed a formal deal with Tehran and instructed Vice President JD Vance to scale back his focus on the Iran negotiating track. The White House pivoted toward 'strategic patience,' relying on the naval blockade and Operation Economic Outcast to exhaust Iranian state revenue.",
+    "sources": [
+      "The Guardian — https://www.theguardian.com/us-news/2026/nov/12/trump-jd-vance-iran-war",
+      "CBS News — https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "uss-theodore-roosevelt-three-carriers-nov15",
+    "name": "USS Theodore Roosevelt Enters CENTCOM, Putting 3 US Carriers in Area",
+    "lat": 24.5,
+    "lon": 58.5,
+    "type": "naval",
+    "date": "2026-11-15T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "CENTCOM",
+      "Iran"
+    ],
+    "target": "US 5th Fleet naval blockade and deterrence posture",
+    "casualties": "None reported",
+    "description": "The aircraft carrier USS Theodore Roosevelt (CVN-71) entered the CENTCOM / US 5th Fleet area of operations on 15 November (confirmed by CENTCOM on 16 November), joining USS George H.W. Bush and USS George Washington. The three-carrier buildup reinforced the maritime blockade that UANI and US Treasury data showed held Iranian seaborne crude exports at zero barrels through October and November.",
+    "sources": [
+      "Associated Press — https://apnews.com/article/us-iran-war-aircraft-carrier-middle-east-9858fc82c61c7a1d159e7bba72afe99a",
+      "The War Zone — https://www.twz.com/sea/theodore-roosevelt-strike-group-arrives-in-the-middle-east-relieving-uss-george-washington"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "irgc-drones-sheikh-isa-bahrain-nov17",
+    "name": "IRGC Drones Target US Radar at Bahrain's Sheikh Isa Air Base",
+    "lat": 25.9183,
+    "lon": 50.5906,
+    "type": "retaliation",
+    "date": "2026-11-17T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "IRGC",
+      "United States",
+      "Bahrain"
+    ],
+    "target": "US early-warning radar facility at Sheikh Isa Air Base, Bahrain",
+    "casualties": "None reported",
+    "description": "Iran's IRGC launched one-way attack drones at US military radar infrastructure at Bahrain's Sheikh Isa Air Base, claiming retaliation for US drone incursions into Iranian airspace. While the IRGC claimed it destroyed the radar, CENTCOM said US forces intercepted and downed the incoming drones with no injuries or equipment damage; Bahrain's Interior Ministry issued emergency safety alerts.",
+    "sources": [
+      "Anadolu Agency — https://www.aa.com.tr/en/americas/centcom-denies-iranian-claim-of-attack-on-us-radar-in-bahrain-says-2-drones-shot-down/4124158",
+      "Shafaq News — https://shafaq.com/en/Middle-East/IRGC-reports-new-attack-on-US-radar-in-Bahrain"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-airstrikes-qeshm-island-nov17",
+    "name": "US Fighter Jets Strike IRGC Launch Site on Qeshm Island",
+    "lat": 26.8,
+    "lon": 55.9,
+    "type": "airstrike",
+    "date": "2026-11-17T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "CENTCOM",
+      "IRGC"
+    ],
+    "target": "IRGC missile and drone launch site on Qeshm Island",
+    "casualties": "None reported",
+    "description": "Hours after the IRGC drone attack toward Bahrain, US fighter aircraft conducted self-defense precision airstrikes against an IRGC missile and drone launch site on Qeshm Island in the Strait of Hormuz. Iranian provincial authorities confirmed strikes in the Nariman area of Qeshm while stating there was no major infrastructure or residential damage.",
+    "sources": [
+      "Times of Israel — https://www.timesofisrael.com/us-strikes-irans-qeshm-island-after-tehran-attacks-american-radar-site-in-bahrain/",
+      "Iran International — https://www.iranintl.com/en/202611177708"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "three-sinokor-vlccs-struck-hormuz-nov23",
+    "name": "Three Sinokor VLCC Supertankers Struck in Strait of Hormuz",
+    "lat": 26.45,
+    "lon": 56.55,
+    "type": "naval",
+    "date": "2026-11-23T20:25:00Z",
+    "operation": "N/A",
+    "parties": [
+      "IRGC",
+      "Sinokor",
+      "Commercial shipping"
+    ],
+    "target": "VLCCs Bahrain Prosperity, Cameroon Prosperity, and Romania Prosperity",
+    "casualties": "None reported",
+    "description": "Three Liberia-flagged, Sinokor-managed very large crude carriers—Bahrain Prosperity, Cameroon Prosperity, and Romania Prosperity—were struck by projectiles around 20:25 UTC during eastbound transits through the Strait of Hormuz. All three vessels continued their voyages with crews reported safe; the coordinated hits followed Iran's 1 November fleet-wide blacklist of Sinokor.",
+    "sources": [
+      "Riviera Maritime Media — https://www.rivieramm.com/news-content-hub/three-sinokor-vlccs-hit-in-latest-strait-of-hormuz-attacks-90677",
+      "Lloyd's List — https://www.lloydslist.com/LL1159000/Sinokor-tanker-hit-in-Middle-East-Gulf-as-Iran-makes-good-on-threat"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "lng-carrier-glasgow-struck-hormuz-dec2",
+    "name": "LNG Carrier Glasgow Struck by Projectile in Strait of Hormuz",
+    "lat": 26.38,
+    "lon": 56.45,
+    "type": "naval",
+    "date": "2026-12-02T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "IRGC",
+      "Commercial shipping"
+    ],
+    "target": "Liberia-flagged LNG carrier Glasgow (ADNOC L&S / GasLog)",
+    "casualties": "None reported",
+    "description": "The Liberia-flagged liquefied natural gas carrier Glasgow was struck by an unknown projectile while transiting outbound through the Strait of Hormuz, sustaining hull damage though its crew was reported safe. Coming a day after a drone targeted the crude tanker MT Leader, it opened a week of strikes on Gulf gas carriers that rattled winter European LNG markets.",
+    "sources": [
+      "gCaptain — https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/",
+      "Marine Insight — https://www.marineinsight.com/lng-tanker-mt-glasgow-projectile-strait-of-hormuz-mt-glasgow-lng-tanker-hormuz-i/"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-f16-incorrect-targeting-crash-hormuz-dec4",
+    "name": "US F-16 Downed by Friendly Fire Off Oman; Drone Boat Reaches Pilot",
+    "lat": 25.85,
+    "lon": 56.8,
+    "type": "airstrike",
+    "date": "2026-12-04T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "CENTCOM"
+    ],
+    "target": "US Air Force F-16 Fighting Falcon",
+    "casualties": "None reported (pilot ejected safely)",
+    "description": "A US Air Force F-16 crashed into the sea near the Strait of Hormuz off Oman after being mistakenly targeted by another US aircraft amid active IRGC drone and missile threats, CENTCOM confirmed. The pilot ejected safely and was reached first by a US Navy Saronic Corsair uncrewed surface vessel before Air Force pararescuemen recovered him; the Pentagon subsequently moved to replace 'friendly fire' with 'incorrect targeting.'",
+    "sources": [
+      "The Guardian — https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+      "Aviation Week — https://aviationweek.com/defense/friendly-fire-caused-us-air-force-f-16-crash-near-iran-centcom"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "vance-qatar-uae-iran-backchannel-meeting-dec4",
+    "name": "Vance Hosts Qatari and Emirati Officials to Align Iran Backchannels",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "type": "political",
+    "date": "2026-12-04T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "Qatar",
+      "United Arab Emirates",
+      "Iran"
+    ],
+    "target": "US-Iran indirect diplomatic channels",
+    "casualties": "None reported",
+    "description": "Vice President JD Vance convened senior Qatari and Emirati officials at the White House alongside Treasury Secretary Scott Bessent, Steve Witkoff, and Jared Kushner to unify backchannel messaging to Tehran. The meeting sought to coordinate Doha's contacts with Iranian political leaders and Abu Dhabi's channels with the IRGC even as formal talks remained frozen.",
+    "sources": [
+      "Axios — https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war",
+      "Iran International — https://www.iranintl.com/en/202612047974"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "irgc-strikes-five-tankers-fujairah-dec5",
+    "name": "Five Oil Tankers Struck at UAE's Fujairah Anchorage in 48 Hours",
+    "lat": 25.16,
+    "lon": 56.45,
+    "type": "naval",
+    "date": "2026-12-05T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "IRGC",
+      "Commercial shipping",
+      "United Arab Emirates"
+    ],
+    "target": "Commercial tankers at Fujairah trans-shipment hub (incl. Nave Andromeda, Vista III, Desh Viraat, Alexandra)",
+    "casualties": "Several crew casualties reported",
+    "description": "Between 4 and 6 December, five commercial crude and product tankers anchored off Fujairah and Dibba on the UAE's Gulf of Oman coast—including Nave Andromeda, Vista III, Desh Viraat, and Alexandra—were struck by projectiles, sparking fires and injuring crew. The strikes expanded the tanker war beyond the Strait of Hormuz into the main Gulf bypass hub, prompting monitors to raise the Gulf of Oman threat level to 'substantial.'",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+      "Seatrade Maritime — https://www.seatrade-maritime.com/security/iran-hits-five-ships-in-gulf-of-oman-targeting-sts-operations"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-disables-lpg-carrier-fogas-gulf-of-oman-dec6",
+    "name": "US Aircraft Disables Blockade-Running LPG Carrier Fogas",
+    "lat": 24.8,
+    "lon": 57.5,
+    "type": "blockade",
+    "date": "2026-12-06T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "CENTCOM",
+      "Iran"
+    ],
+    "target": "Angola-flagged sanctioned LPG carrier M/T Fogas",
+    "casualties": "None reported (crew warned to evacuate engine room)",
+    "description": "A US military aircraft struck and disabled the US-sanctioned, 50,000-dwt LPG carrier M/T Fogas in the Gulf of Oman after it departed an Iranian port in violation of the US naval blockade and ignored repeated warnings. CENTCOM said warnings allowed the crew to clear the engine room with no injuries; it was the seventh vessel disabled by US forces since blockade enforcement resumed in July.",
+    "sources": [
+      "The Maritime Executive — https://maritime-executive.com/article/u-s-forces-disable-iran-linked-tanker-in-gulf-of-oman",
+      "Marine Insight — https://www.marineinsight.com/us-disables-tanker-fogas-iran-blockade-gulf-oman/"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "qatari-lng-carrier-umm-slal-struck-hormuz-dec7",
+    "name": "Qatari LNG Carrier Umm Slal Struck Off Khasab; Doha Blames Iran",
+    "lat": 26.33,
+    "lon": 56.37,
+    "type": "naval",
+    "date": "2026-12-07T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Iran",
+      "Qatar",
+      "Gulf Cooperation Council"
+    ],
+    "target": "Qatari Q-Max LNG carrier Umm Slal (Nakilat)",
+    "casualties": "None reported (all crew safe)",
+    "description": "The 345-meter Qatari Q-Max LNG carrier Umm Slal was struck by a projectile 9–10 nautical miles northeast of Khasab, Oman while transiting outbound through the Strait of Hormuz, igniting an onboard fire and damaging the vessel. Qatar's Foreign Ministry formally blamed Iran, called the attack a hostile act and flagrant violation of international law, and raised the strike at the UN Security Council with GCC backing.",
+    "sources": [
+      "Seatrade Maritime — https://www.seatrade-maritime.com/security/qatar-calls-attack-on-lng-carrier-umm-slal-a-dangerous-escalation-",
+      "Anadolu Agency — https://www.aa.com.tr/en/middle-east/qatar-sends-letters-to-un-security-council-over-lng-tanker-strike-it-blames-on-iran/4152559"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "eslami-mojtaba-khamenei-no-nuclear-talks-dec7",
+    "name": "AEOI Chief: Mojtaba Khamenei Has Not Authorized Nuclear Talks",
+    "lat": 35.6892,
+    "lon": 51.389,
+    "type": "nuclear",
+    "date": "2026-12-07T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Iran",
+      "United States",
+      "IAEA"
+    ],
+    "target": "Iranian nuclear diplomacy and IAEA inspection access",
+    "casualties": "None reported",
+    "description": "Atomic Energy Organization of Iran chief Mohammad Eslami stated that Supreme Leader Ayatollah Mojtaba Khamenei has not granted permission for any nuclear negotiations with the United States. Tehran continued barring IAEA inspectors from damaged nuclear sites until the war ends and sanctions are lifted, leaving both nuclear oversight and diplomacy deadlocked.",
+    "sources": [
+      "Jerusalem Post — https://www.jpost.com/middle-east/iran-news/article-917420",
+      "Anadolu Agency — https://www.aa.com.tr/en/middle-east/iran-s-supreme-leader-has-not-authorized-nuclear-talks-with-us-nuclear-chief/4151206"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-sanctions-baranskyi-iran-oil-network-dec8",
+    "name": "US Sanctions Baranskyi Network at 100 Days of Economic Outcast",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "type": "economic",
+    "date": "2026-12-08T00:00:00Z",
+    "operation": "Operation Economic Outcast",
+    "parties": [
+      "United States",
+      "Iran",
+      "IRGC"
+    ],
+    "target": "Viktor Baranskyi transnational Iranian oil shipping network",
+    "casualties": "None reported",
+    "description": "Marking 100 days of Operation Economic Outcast, the US Treasury and State Department sanctioned a transnational shipping network led by Russia-based Viktor Baranskyi that moved hundreds of millions of dollars in IRGC-linked Iranian petroleum via European, Middle Eastern, and Asian fronts. Treasury Secretary Scott Bessent said the campaign and naval blockade had effectively halted Iran's ability to load crude onto vessels.",
+    "sources": [
+      "US Department of State — https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-the-baranskyi-iranian-oil-network-and-an-iranian-prison-responsible-for-human-rights-abuses/",
+      "Iran International — https://www.iranintl.com/en/202612091119"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "brent-crude-drops-to-90-hormuz-workarounds-dec8",
+    "name": "Brent Crude Drops ~24% From Oct Peak to ~$90 Despite Hormuz Strikes",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "type": "economic",
+    "date": "2026-12-08T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Global oil markets",
+      "OPEC+",
+      "Iran"
+    ],
+    "target": "Brent crude benchmark",
+    "casualties": "None reported",
+    "description": "Despite record Hormuz tanker strikes and the Fujairah anchorage attacks, Brent crude fell 20–24% from its late-October peak near $120 a barrel to hover around $89–$91 by early December. Analysts attributed the retreat to bypass pipelines, ship-to-ship transfer workarounds keeping Middle East exports near 75–85% of pre-war volume, and rising global oil inventories.",
+    "sources": [
+      "Business Insider — https://www.businessinsider.com/why-oil-prices-have-plunged-strait-of-hormuz-closed-2026-12",
+      "Arab News — https://www.arabnews.com/energy/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-3015608"
     ],
     "theater": "iran"
   }

@@ -283,17 +283,20 @@
     "date": "2026-05-15T00:00:00Z",
     "end_date": null,
     "status": "ongoing",
-    "region": "Ituri, North Kivu and five other provinces, DR Congo",
-    "scale": "Largest Bundibugyo outbreak on record and second-largest Ebola outbreak; 62 health zones in 7 provinces; WHO PHEIC",
-    "casualties": "4,336 dead of 8,978 confirmed cases in DRC as of 11 Oct (Wikipedia, citing DRC INSP); 3,924 dead of 8,116 as of 27 Sep (UKHSA, citing WHO)",
+    "region": "Ituri, North Kivu and six other provinces, DR Congo (plus Kenya & Nigeria spillovers)",
+    "scale": "Largest Bundibugyo outbreak on record and second-largest Ebola outbreak; 8 DRC provinces (Ituri & North Kivu >90% of new cases); WHO PHEIC",
+    "casualties": "6,209 confirmed deaths of 12,550 cases in DRC as of 2 Dec (WHO); 6,289 dead of 12,668 cases by 4 Dec; CFR ~49.5%",
     "displaced": null,
     "cause": "Bundibugyo ebolavirus; likely seeded at a February 2026 funeral in Mongbwalu, Ituri",
-    "description": "An Ebola outbreak of the Bundibugyo strain was confirmed in Ituri Province on 15 May 2026 and declared a public health emergency of international concern. By late September it covered 62 health zones in seven DRC provinces, with most cases in Ituri and a rise in North Kivu, and deaths passed 4,000 on 2 October. Uganda's 20-case spillover was declared over, and single cases reached Kenya and France. This is a gap-fill: the outbreak predates the window but was missing from the layer.",
+    "description": "An Ebola outbreak of the Bundibugyo strain was confirmed in Ituri Province on 15 May 2026 and declared a public health emergency of international concern. By late September it covered 62 health zones in seven DRC provinces, with most cases in Ituri and a rise in North Kivu, and deaths passed 4,000 on 2 October. Uganda's 20-case spillover was declared over, and single cases reached Kenya and France. This is a gap-fill: the outbreak predates the window but was missing from the layer. Update (Dec 2026): By 2 December WHO reported 12,550 confirmed cases and 6,209 deaths across eight DRC provinces (reaching 12,668 cases and 6,289 deaths by 4 December), with 280 deaths in the week ending 3 December amid attacks on health workers. Kenya logged 9 cases and 2 deaths from an October travel-linked index case and Nigeria evacuated one travel-related case; a Phase 2/3 ChAdOx1 BDBV vaccine trial launched in Bunia on 30 November.",
     "sources": [
       "UK Government (UKHSA, wk 39) — https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-39-week-ending-27-september-2026",
       "UK Government (UKHSA, wk 37) — https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-37-week-ending-13-september-2026",
       "MesVaccins.net — https://www.mesvaccins.net/web/news/24470",
-      "Wikipedia 2026 Central Africa Ebola epidemic — https://en.wikipedia.org/wiki/2026_Central_Africa_Ebola_epidemic"
+      "Wikipedia 2026 Central Africa Ebola epidemic — https://en.wikipedia.org/wiki/2026_Central_Africa_Ebola_epidemic",
+      "WHO — https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+      "CDC — https://www.cdc.gov/ebola/situation-summary/index.html",
+      "CIDRAP — https://www.cidrap.umn.edu/ebola/ebola-deaths-hit-highest-weekly-toll-months"
     ]
   },
   {
@@ -342,17 +345,19 @@
     "lon": -88.25,
     "type": "wildfire",
     "date": "2026-05-25T00:00:00Z",
-    "end_date": null,
-    "status": "ongoing",
+    "end_date": "2026-11-30T00:00:00Z",
+    "status": "concluded",
     "region": "Ontario, British Columbia, Saskatchewan, Canada",
-    "scale": "4,492,283 ha burned; 5,248 fires (CIFFC, as of 31 Aug)",
+    "scale": "~4,507,013 ha burned across 5,623 fires (CIFFC/CWFIS year-end summary; Northwest Territories >1/3 of burned area)",
     "casualties": "5 dead (4 firefighters, 1 civilian)",
     "displaced": "24,000+ evacuated",
     "cause": "Lightning; extreme heat and drought",
-    "description": "Canada's 2026 wildfire season burned over 4 million hectares by mid-August across Ontario, British Columbia, and Saskatchewan. The Thunder Bay 36 fire in Ontario alone consumed 318,813 hectares, one of the province's largest fires on record. British Columbia declared a province-wide state of emergency after the Bald Range fire forced 12,000 evacuations near Summerland.",
+    "description": "Canada's 2026 wildfire season burned over 4 million hectares by mid-August across Ontario, British Columbia, and Saskatchewan. The Thunder Bay 36 fire in Ontario alone consumed 318,813 hectares, one of the province's largest fires on record. British Columbia declared a province-wide state of emergency after the Bald Range fire forced 12,000 evacuations near Summerland. Update (Dec 2026): The 2026 season concluded by late November with approximately 4,507,013 hectares burned across 5,623 fires nationally per CIFFC/CWFIS year-end totals, with the Northwest Territories accounting for more than one-third of total area burned.",
     "sources": [
       "Wikipedia 2026 Canadian wildfires — https://en.wikipedia.org/wiki/2026_Canadian_wildfires",
-      "Wikipedia (CIFFC figures) — https://en.wikipedia.org/wiki/2026_Canadian_wildfires"
+      "Wikipedia (CIFFC figures) — https://en.wikipedia.org/wiki/2026_Canadian_wildfires",
+      "CWFIS — https://cwfis.cfs.nrcan.gc.ca/en/summary",
+      "Public Safety Canada — https://www.canada.ca/en/public-safety-canada/news/2026/10/government-of-canada-provides-an-update-the-2026-wildfire-season--october-update.html"
     ],
     "photo_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Thunder_Bay_36.jpg"
   },
@@ -744,6 +749,27 @@
     "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bright_Angel_Creek_Flooding_%2855503265282%29.jpg/960px-Bright_Angel_Creek_Flooding_%2855503265282%29.jpg"
   },
   {
+    "id": "ecuador-el-nino-floods-2026",
+    "name": "Ecuador El Niño Floods and Landslides",
+    "lat": -0.2522,
+    "lon": -79.1753,
+    "type": "flood",
+    "date": "2026-08-29T00:00:00Z",
+    "end_date": null,
+    "status": "ongoing",
+    "region": "All 24 provinces (worst: Manabí, Santo Domingo, Esmeraldas), Ecuador",
+    "scale": "Thousands of flood and landslide emergencies across all 24 provinces; 51,000+ homes damaged or destroyed",
+    "casualties": "46-47 dead as of 6-7 Dec (SNGR/PAHO), including 5 children in a Santo Domingo landslide",
+    "displaced": "~179,000 people affected nationwide; widespread evacuations across coastal and Andean provinces",
+    "cause": "Relentless El Niño-driven torrential rains saturating coastal basins and Andean slopes",
+    "description": "Severe El Niño-fueled rains that began on 29 August 2026 escalated sharply through November and early December across Ecuador, prompting red alerts and emergency operations across all 24 provinces. By late November the National Secretariat for Risk Management (SNGR) reported 34 deaths, before flash floods in Manabí and a 5-6 December landslide in Nuevo Israel (Santo Domingo de los Tsáchilas) that killed five children pushed the toll to 46-47 dead. Nearly 179,000 people have been affected and more than 51,000 homes damaged or destroyed. This entry is a gap-fill whose major escalation and peak casualties occurred within the Oct-Dec window.",
+    "sources": [
+      "PAHO — https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026",
+      "The Watchers — https://watchers.news/2026/12/08/el-nino-rains-kill-11-in-ecuador-as-nationwide-death-toll-rises-to-47/",
+      "IOM — https://www.iom.int/news/el-nino-floods-hit-ecuador-and-peru-displacement-risks-mount"
+    ]
+  },
+  {
     "id": "jiangxi-suichuan-mudslides",
     "name": "Jiangxi Suichuan Mudslides",
     "lat": 26.313,
@@ -793,19 +819,21 @@
     "lon": 100.5018,
     "type": "flood",
     "date": "2026-09-16T00:00:00Z",
-    "end_date": null,
-    "status": "ongoing",
-    "region": "Bangkok and 21+ provinces (Prachin Buri, Samut Prakan, Nakhon Nayok), Thailand",
-    "scale": "3.13 million+ people affected across 21 provinces and parts of Bangkok; damage est. >฿11 bn (~$320-367 m)",
-    "casualties": "44 dead (AFP, 8 Oct): Prachin Buri 19, Samut Prakan 9, Nakhon Nayok 4, Bangkok 4",
+    "end_date": "2026-11-15T00:00:00Z",
+    "status": "concluded",
+    "region": "Bangkok (all 50 districts) and 51 provinces, Thailand",
+    "scale": "51 provinces and all 50 Bangkok districts affected; nearly 908,000 households impacted",
+    "casualties": "71 dead nationwide (DDPM / Ministry of Interior final toll)",
     "displaced": "Thousands in Bangkok shelters; ~700,000 affected in the capital (DDPM)",
     "cause": "Monsoon rains plus a deep depression (BOB 07) moving inland over Thailand in late September",
-    "description": "Flooding that began on 16 September 2026 spread across central and eastern Thailand and into Bangkok in late September, when a deep depression moved inland. By 29 September the government counted 23 dead, four of them in Bangkok, and DDPM reported 2.6 million people affected. AFP put the toll at 44 dead and over 3.13 million affected on 8 October. Reuters cited damage estimates above $320 million.",
+    "description": "Flooding that began on 16 September 2026 spread across central and eastern Thailand and into Bangkok in late September, when a deep depression moved inland. By 29 September the government counted 23 dead, four of them in Bangkok, and DDPM reported 2.6 million people affected. AFP put the toll at 44 dead and over 3.13 million affected on 8 October. Reuters cited damage estimates above $320 million. Update (Dec 2026): Floodwaters receded across Bangkok and provincial basins by mid-November, with the Ministry of Interior and DDPM reporting a final toll of 71 dead and nearly 908,000 households impacted across 51 provinces and all 50 Bangkok districts.",
     "sources": [
       "Malay Mail (AFP) — https://www.malaymail.com/amp/news/world/2026/10/08/thailand-floods-since-sept-16-leave-44-dead-as-more-than-31-million-people-affected/238255",
       "The Star — https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/29/four-dead-in-bangkok-floods-as-thailand-toll-rises-to-23-ministry",
       "Khaosod English — https://www.khaosodenglish.com/featured/2026/09/29/more-than-2-6-million-people-affected-by-floods-across-thailand/amp/",
-      "Reuters — https://www.reuters.com/business/environment/thousands-huddle-bangkok-shelters-thai-flood-damages-seen-320-mln-2026-09-28/"
+      "Reuters — https://www.reuters.com/business/environment/thousands-huddle-bangkok-shelters-thai-flood-damages-seen-320-mln-2026-09-28/",
+      "WAM — https://www.wam.ae/en/article/c2pf83i-thailand-floods-kill-71-affect-nearly-908000",
+      "The Nation Thailand — https://www.nationthailand.com/news/general/40072663"
     ],
     "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2026_Bangkok_Floods_%281%29%2C%28_September_27%2C_2026%29.jpg/960px-2026_Bangkok_Floods_%281%29%2C%28_September_27%2C_2026%29.jpg"
   },
@@ -896,6 +924,27 @@
     ]
   },
   {
+    "id": "chile-santiago-october-floods",
+    "name": "Santiago Flash Floods and Mudslides",
+    "lat": -33.4008,
+    "lon": -70.5117,
+    "type": "flood",
+    "date": "2026-10-08T00:00:00Z",
+    "end_date": "2026-10-13T00:00:00Z",
+    "status": "concluded",
+    "region": "Las Condes and Santiago Metropolitan Region, Chile",
+    "scale": "Wettest start to October in 76 years; San Carlos Canal, Quebrada Honda and Mapocho River overflowed; 2,000+ homes damaged",
+    "casualties": "Multiple injuries reported; no fatalities confirmed",
+    "displaced": "1,000+ people evacuated or rescued across foothill municipalities",
+    "cause": "Record-breaking El Niño-linked spring downpours triggering canal overflow and Andean foothill debris flows",
+    "description": "Torrential rain on 8-9 October 2026—Santiago's wettest start to October in 76 years—caused the San Carlos Canal, Quebrada Honda, and sections of the Mapocho River to overflow, sending mudslides through eastern foothill neighborhoods including Las Condes and San Carlos de Apoquindo. More than 2,000 homes were damaged, vehicles and public buses were swept away, and emergency crews evacuated or rescued over 1,000 people. President José Antonio Kast declared a catastrophe zone in Las Condes while SENAPRED issued red alerts across multiple municipalities; a follow-up storm wave on 13 October spawned an EF0 tornado in Estación Central.",
+    "sources": [
+      "Washington Post — https://www.washingtonpost.com/world/2026/10/08/chile-el-nino-weather-landslide-santiago/22bf6052-c391-11f1-8170-681419af1cc9_story.html",
+      "Anadolu Agency — https://www.aa.com.tr/en/americas/chile-declares-part-of-santiago-disaster-zone-after-heavy-rains/4084151",
+      "US Embassy in Chile — https://cl.usembassy.gov/weather-alert-flash-flooding-u-s-embassy-santiago-chile-october-8-2026/"
+    ]
+  },
+  {
     "id": "panama-azuero-earthquake",
     "name": "Panama M7.7 Azuero Earthquake",
     "lat": 7.587,
@@ -906,15 +955,16 @@
     "status": "concluded",
     "region": "Herrera / Los Santos (Azuero Peninsula), Panama",
     "scale": "Mw 7.7 strike-slip; depth 12.6 km; MMI IX at Tonosí; Mw 6.6 aftershock; felt by 4.5 million",
-    "casualties": "0 dead reported; 27+ injured",
+    "casualties": "At least 3 dead; 27+ injured",
     "displaced": "2,097 structures damaged or destroyed (SINAPROC); 300 evacuated from Isla de Cañas",
     "cause": "Shallow strike-slip faulting off the Azuero Peninsula",
-    "description": "A magnitude 7.7 earthquake struck the southern Azuero Peninsula at 12:56 local time on 9 October 2026. It was Panama's strongest since 1882, and a Mw 6.6 aftershock followed two and a half hours later. At least 27 people were injured and SINAPROC counted 2,097 structures damaged or destroyed; a hotel and homes collapsed in Tonosí, and outages hit six provinces. A regional tsunami warning was issued, but no damaging tsunami was reported.",
+    "description": "A magnitude 7.7 earthquake struck the southern Azuero Peninsula at 12:56 local time on 9 October 2026. It was Panama's strongest since 1882, and a Mw 6.6 aftershock followed two and a half hours later. At least 27 people were injured and SINAPROC counted 2,097 structures damaged or destroyed; a hotel and homes collapsed in Tonosí, and outages hit six provinces. A regional tsunami warning was issued, but no damaging tsunami was reported. Update (Dec 2026): Subsequent tallying confirmed at least three fatalities alongside 27+ injuries.",
     "sources": [
       "USGS — https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18k",
       "AP News — https://apnews.com/article/panama-earthquake-e4e5dc85829714db88a74de3b7019d55",
       "The Guardian — https://www.theguardian.com/world/2026/oct/09/panama-earthquake",
-      "Infobae — https://www.infobae.com/panama/2026/10/12/panama-vivio-el-viernes-su-terremoto-mas-fuerte-desde-el-gran-sismo-ocurrido-en-1882/"
+      "Infobae — https://www.infobae.com/panama/2026/10/12/panama-vivio-el-viernes-su-terremoto-mas-fuerte-desde-el-gran-sismo-ocurrido-en-1882/",
+      "Wikipedia 2026 Panama earthquake — https://en.wikipedia.org/wiki/2026_Panama_earthquake"
     ],
     "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kevin_Marino_Cabrera%2C_United_States_Ambassador_to_Panama%2C_visits_Sona%2C_Panama_in_Earthquake_Relief_Efforts_%2810006074%29.jpg/960px-Kevin_Marino_Cabrera%2C_United_States_Ambassador_to_Panama%2C_visits_Sona%2C_Panama_in_Earthquake_Relief_Efforts_%2810006074%29.jpg"
   },
@@ -928,16 +978,354 @@
     "end_date": "2026-10-11T00:00:00Z",
     "status": "concluded",
     "region": "Florida Panhandle (Okaloosa, Escambia) and Alabama, USA",
-    "scale": "Landfall as Cat 2 (~105 mph) after Cat 3 peak (120 mph); ~900,000 customers without power",
-    "casualties": "4-5 dead (2 FL, 2 AL per Euronews/AP; Wikipedia adds 1 in SC)",
+    "scale": "Landfall as Cat 2 (~105 mph) after Cat 3 peak (120 mph); ~900,000 power outages; $1–3B insured / $16–20B total economic losses",
+    "casualties": "9 dead across path",
     "displaced": null,
     "cause": "Atlantic hurricane making Gulf Coast landfall",
-    "description": "Hurricane Isaias came ashore near Destin, Florida, late on 9 October local time (01:30 UTC on 10 October) as a Category 2 storm, after peaking at Category 3. Nearly 900,000 customers lost power across Florida and Alabama. Winds tore the roof off a Pensacola hotel and damaged a Panama City Beach high-rise. At least four deaths were reported in Florida and Alabama, and Wikipedia lists a fifth in South Carolina.",
+    "description": "Hurricane Isaias came ashore near Destin, Florida, late on 9 October local time (01:30 UTC on 10 October) as a Category 2 storm, after peaking at Category 3. Nearly 900,000 customers lost power across Florida and Alabama. Winds tore the roof off a Pensacola hotel and damaged a Panama City Beach high-rise. At least four deaths were reported in Florida and Alabama, and Wikipedia lists a fifth in South Carolina. Update (Dec 2026): Finalized assessments raised the death toll to nine across the storm's path, with Verisk/Cotality estimating $1–3 billion in insured property losses and AccuWeather projecting $16–20 billion in total economic damage.",
     "sources": [
       "Euronews — https://www.euronews.com/2026/10/11/four-dead-as-isaias-continues-to-push-across-the-southeast-us-bringing-strong-winds-and-he",
       "Boston Globe (AP) — https://www.bostonglobe.com/2026/10/10/nation/4-dead-storm-isaias-brings-threat-floods-across-southeast/",
-      "WWSB/Gray — https://www.mysuncoast.com/2026/10/10/isaias-leaves-2-dead-widespread-outages-after-category-2-landfall-near-destin/"
+      "WWSB/Gray — https://www.mysuncoast.com/2026/10/10/isaias-leaves-2-dead-widespread-outages-after-category-2-landfall-near-destin/",
+      "Wikipedia Hurricane Isaias (2026) — https://en.wikipedia.org/wiki/Hurricane_Isaias_(2026)",
+      "Insurance Business — https://www.insurancebusinessmag.com/us/news/catastrophe/verisk-puts-isaias-insured-losses-at-1-billion-to-2-billion-with-wind-driving-almost-all-of-it-593407.aspx"
     ],
     "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Damage_in_East_Milton%2C_FL_%2855579881792%29.jpg/960px-Damage_in_East_Milton%2C_FL_%2855579881792%29.jpg"
+  },
+  {
+    "id": "somalia-deyr-floods-2026",
+    "name": "Somalia El Niño Deyr Floods",
+    "lat": 4.7358,
+    "lon": 45.2036,
+    "type": "flood",
+    "date": "2026-10-15T00:00:00Z",
+    "end_date": null,
+    "status": "ongoing",
+    "region": "Juba and Shabelle river basins (Belet Weyne, Jowhar, Baidoa, Gaalkacyo), Somalia",
+    "scale": "175,000+ affected in October alone; up to 3.4 million projected at risk across Oct-Dec Deyr season",
+    "casualties": null,
+    "displaced": "51,000+ newly displaced in initial October wave; OCHA projects up to 874,000 displaced through December",
+    "cause": "Strong El Niño intensifying the October-December Deyr rainy season over the Juba and Shabelle basins",
+    "description": "Heavy El Niño-driven Deyr rains triggered flash floods and rising river levels across Somalia starting in October 2026, hitting Gaalkacyo, Abudwaq, Baidoa, and riverine corridors along the Shabelle and Juba rivers. In October alone floods affected more than 175,000 people and displaced over 51,000, damaging shelters, water points, latrines, schools, and health facilities in overcrowded displacement sites. UN OCHA and partners activated a CERF- and SHF-backed anticipatory action plan with up to 3.4 million people projected at risk across the October-December season.",
+    "sources": [
+      "ReliefWeb (OCHA) — https://reliefweb.int/report/somalia/somalia-monthly-humanitarian-update-october-2026",
+      "ReliefWeb — https://reliefweb.int/report/somalia/over-800000-people-risk-displacement-floods-threaten-somalia-iom-warns"
+    ]
+  },
+  {
+    "id": "spain-storm-adam-floods",
+    "name": "Storm Adam Flash Floods in Spain",
+    "lat": 38.9197,
+    "lon": -0.1211,
+    "type": "flood",
+    "date": "2026-10-17T00:00:00Z",
+    "end_date": "2026-10-19T00:00:00Z",
+    "status": "concluded",
+    "region": "Valencia, Alicante, Catalonia, and Balearic Islands, Spain",
+    "scale": "632-664 mm rain in Pego (430 mm in 6 h) and 600 mm in Oliva; 145 municipalities locked down",
+    "casualties": "4-5 dead across Valencia and Catalonia",
+    "displaced": "2,000-2,100 evacuated; ~850,500 placed under stay-at-home orders; ~500 direct rescues by UME",
+    "cause": "Cut-off low (DANA / Storm Adam) stalling over the western Mediterranean coast",
+    "description": "Storm Adam (DANA Adam), the first named storm of the 2026-2027 European season, struck eastern Spain from 17 to 19 October 2026, dumping extreme rainfall of 632-664 mm in Pego (Alicante) and 600 mm in Oliva (Valencia). Authorities placed 145 municipalities covering roughly 850,500 residents under a temporary lockdown on 19 October, evacuated about 2,000-2,100 people from flood zones and campsites, and deployed Spain's Military Emergencies Unit (UME) for roughly 500 rescues. At least four to five people died across the Valencian Community and Catalonia, and heavy flooding also disrupted flights in the Balearic Islands.",
+    "sources": [
+      "The Guardian — https://www.theguardian.com/world/2026/oct/23/spain-floods-storm-adam-uk-storm-austen",
+      "European Commission (Copernicus/ERCC) — https://eu-space.europa.eu/components/earth-observation-copernicus/image-of-the-day/sediment-plumes-along-spains-eastern-coast-after-storm-adam",
+      "The Independent — https://www.the-independent.com/news/world/europe/storm-adam-floods-spain-ibiza-weather-b3069099.html"
+    ]
+  },
+  {
+    "id": "us-four-corners-floods-landslides",
+    "name": "Four Corners Floods and Landslides",
+    "lat": 37.2695,
+    "lon": -107.0098,
+    "type": "flood",
+    "date": "2026-10-21T00:00:00Z",
+    "end_date": "2026-11-02T00:00:00Z",
+    "status": "concluded",
+    "region": "Southwestern Colorado, northern New Mexico, Arizona, and Utah, USA",
+    "scale": "8.8-10 in rain in Durango/Pagosa Springs; San Juan River record 16.81 ft crest; hundreds of landslides; US 160 bridge collapsed",
+    "casualties": "4 dead (3 in New Mexico, 1 in Archuleta County, Colorado)",
+    "displaced": "Hundreds of homes flooded or damaged across Colorado, New Mexico, and Navajo Nation / Southern Ute / Hopi lands",
+    "cause": "Back-to-back atmospheric moisture surges fed by eastern Pacific tropical remnants hitting mountain terrain and wildfire burn scars",
+    "description": "Two back-to-back rainstorms on 21-23 October and 31 October-2 November 2026 dropped up to 8.8 inches in Durango and 10 inches in Pagosa Springs, triggering historic river flooding and hundreds of landslides and debris flows across the Four Corners region. The San Juan River at Pagosa Springs crested at 15.02 ft on 23 October (highest since 1911) and reached a new record of 16.81 ft on 2 November, collapsing the U.S. 160 bridge over the Piedra River and closing Wolf Creek Pass. Four deaths were confirmed—three in New Mexico and one flood drowning in Archuleta County, Colorado—while hundreds of homes and tribal communities suffered severe damage.",
+    "sources": [
+      "USGS — https://www.usgs.gov/programs/landslide-hazards/science/2026-southwest-colorado-storm-triggered-landslides",
+      "Albuquerque Journal — https://www.abqjournal.com/news/clearly-they-missed-something-fema-denies-major-disaster-relief-for-severe-fall-storms-in-new-mexico/3174267",
+      "Pagosa Sun — https://www.pagosasun.com/stories/response-to-historic-flooding-continues,159528",
+      "Colorado Sun — https://coloradosun.com/2026/10/28/southwest-colorado-flood-damage-by-the-numbers/"
+    ]
+  },
+  {
+    "id": "china-tibet-nagqu-earthquake",
+    "name": "Tibet M7.0 Nagqu Earthquake",
+    "lat": 32.34,
+    "lon": 93.71,
+    "type": "earthquake",
+    "date": "2026-10-22T14:33:39Z",
+    "end_date": null,
+    "status": "concluded",
+    "region": "Baqen County, Nagqu, Tibet Autonomous Region, China",
+    "scale": "Mw 7.0; depth 10-18 km; 339+ homes collapsed at ~4,800 m elevation",
+    "casualties": "At least 16 dead, 54-76 injured (Chinese state media; exile groups suggested higher local tolls)",
+    "displaced": "12,000+ residents evacuated",
+    "cause": "Shallow crustal faulting on the Tibetan Plateau",
+    "description": "A magnitude 7.0 earthquake struck Baqen (Drachen) County in Nagqu, northern Tibet, at 14:33 UTC (22:33 local time) on 22 October 2026 at shallow depth. Official reports recorded at least 16 deaths, 54 to 76 injuries, and the collapse of at least 339 homes and livestock sheds, with power and communications disrupted across remote townships. More than 12,000 residents were evacuated as rescuers operated in freezing conditions and snow at altitudes averaging over 4,800 meters.",
+    "sources": [
+      "USGS — https://earthquake.usgs.gov/earthquakes/eventpage/us6000u43g/executive",
+      "Al Jazeera — https://www.aljazeera.com/news/2026/10/22/magnitude-7-earthquake-kills-16-people-in-chinas-tibet-xinhua-reports",
+      "The Hindu — https://www.thehindu.com/news/international/tibet-earthquake-nagqu-updates-october-22-2026/article71612585.ece"
+    ]
+  },
+  {
+    "id": "typhoon-champi-taiwan-2026",
+    "name": "Super Typhoon Champi Grazes Taiwan",
+    "lat": 24.757,
+    "lon": 121.753,
+    "type": "cyclone",
+    "date": "2026-10-24T00:00:00Z",
+    "end_date": "2026-10-25T00:00:00Z",
+    "status": "concluded",
+    "region": "Yilan, Taipei, Taichung, Pingtung (Taiwan) and Mariana Islands",
+    "scale": "Peak Cat 5 equiv (900 hPa, strongest storm of 2026 Pacific season); 650+ mm rain in Yilan; 340,000+ power outages",
+    "casualties": "1 dead, 616 injured (Taiwan CEOC)",
+    "displaced": "~1,300 evacuated from mountainous areas; 9,000+ damage incidents logged",
+    "cause": "Western Pacific super typhoon executing an offshore loop along northeastern Taiwan",
+    "description": "Typhoon Champi, which peaked at 900 hPa as a Category 5-equivalent super typhoon and earlier impacted Guam and the Northern Mariana Islands, grazed northeastern Taiwan near Yilan County on 24 October 2026. Taiwan's Central Emergency Operation Center tallied one death (a man swept off a beach in Liuqiu Township, Pingtung), 616 injuries, more than 9,000 damage incidents, and over 340,000 household power outages. Yilan recorded more than 650 mm of rainfall, hundreds of flights were grounded, and agricultural losses were estimated at NT$269.9 million.",
+    "sources": [
+      "Focus Taiwan — https://focustaiwan.tw/society/202610240017",
+      "The Guardian — https://www.theguardian.com/world/2026/oct/24/typhoon-champi-kills-one-and-injures-more-than-500-in-taiwan-as-it-heads-to-china",
+      "AP News — https://apnews.com/article/taiwan-typhoon-champi-5ee312ec7567941b8f6b0f461d7c86d2"
+    ]
+  },
+  {
+    "id": "cyclone-arnab-india-2026",
+    "name": "Cyclone Arnab Strikes Andhra Pradesh",
+    "lat": 16.9891,
+    "lon": 82.2475,
+    "type": "cyclone",
+    "date": "2026-10-28T00:00:00Z",
+    "end_date": "2026-10-29T00:00:00Z",
+    "status": "concluded",
+    "region": "Andhra Pradesh (Kakinada, Konaseema, Visakhapatnam), Yanam, and Odisha, India",
+    "scale": "Very Severe Cyclonic Storm (peak 155 km/h 3-min / 220 km/h 1-min Cat 4 equiv); strongest post-monsoon Bay of Bengal cyclone since 2014; ~224,000 ha crops hit",
+    "casualties": "26+ dead across track (3-9 in immediate landfall reports; 26+ cumulative seasonal toll)",
+    "displaced": "180,000+ evacuated in Andhra Pradesh and Odisha ahead of landfall",
+    "cause": "Rapidly intensifying Bay of Bengal tropical cyclone over anomalously warm ocean waters",
+    "description": "Very Severe Cyclonic Storm Arnab made landfall along the Andhra Pradesh and Yanam coast near Kakinada and Konaseema on the morning of 28 October 2026 with sustained winds of 125-135 km/h after peaking at Category 4-equivalent strength—the strongest post-monsoon Bay of Bengal cyclone since 2014. Authorities evacuated more than 180,000 people across Andhra Pradesh and Odisha ahead of landfall, limiting immediate coastal deaths, though cumulative fatalities along its broader track exceeded 26. The storm inundated roughly 224,000 hectares of crops in the Godavari delta, washed out coastal roads, and caused preliminary losses estimated around ₹4,600 crore ($483-550 million+).",
+    "sources": [
+      "IMD — https://mausam.imd.gov.in/backend/assets/cyclone_pdf/25__National_Bulletin_No_25-28Oct2026_0830IST.pdf",
+      "Al Jazeera — https://www.aljazeera.com/news/2026/10/28/cyclone-arnab-makes-landfall-in-indias-andhra-pradesh",
+      "ReliefWeb — https://reliefweb.int/report/india/situation-report-severe-cyclonic-storm-arnab-29-october-2026",
+      "Wikipedia Cyclone Arnab — https://en.wikipedia.org/wiki/Cyclone_Arnab"
+    ]
+  },
+  {
+    "id": "bolivia-el-nino-drought-2026",
+    "name": "Bolivia El Niño Drought Emergency",
+    "lat": -17.3935,
+    "lon": -66.157,
+    "type": "drought",
+    "date": "2026-10-31T00:00:00Z",
+    "end_date": null,
+    "status": "ongoing",
+    "region": "Nationwide (multiple departments), Bolivia",
+    "scale": "National state of emergency decreed 31 Oct; 114,000-116,000+ families affected; tens of thousands of cattle lost",
+    "casualties": null,
+    "displaced": "114,000-116,000+ families impacted by severe water shortages, crop failures, and livestock losses",
+    "cause": "Super El Niño driving acute rainfall deficits and water scarcity across the Andes and lowlands",
+    "description": "On 31 October 2026, Bolivian President Rodrigo Paz decreed a nationwide state of emergency in response to severe El Niño-driven droughts and compounding weather extremes. Humanitarian assessments reported that the prolonged drought affected more than 114,000 to 116,000 families across multiple departments, devastating staple crops and killing tens of thousands of cattle. The emergency occurred alongside wider South American El Niño drought stress, with neighboring Brazil logging 1,399 federal municipal drought emergency declarations by November.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/11/1/bolivia-declares-state-of-emergency-over-el-nino-weather-pattern",
+      "ReliefWeb — https://reliefweb.int/disaster/dr-2026-000209-bol",
+      "Channel NewsAsia — https://www.channelnewsasia.com/world/bolivia-state-emergency-el-nino-climate-change-6510571"
+    ]
+  },
+  {
+    "id": "cyclone-murasu-india-2026",
+    "name": "Cyclone Murasu Strikes Andhra Pradesh",
+    "lat": 15.5057,
+    "lon": 80.0499,
+    "type": "cyclone",
+    "date": "2026-11-03T00:00:00Z",
+    "end_date": "2026-11-04T00:00:00Z",
+    "status": "concluded",
+    "region": "South Andhra Pradesh (Ongole, Nellore) and Telangana, India",
+    "scale": "Severe Cyclonic Storm (100-110 km/h sustained, gusts 120 km/h); 22-34 cm rain; 52,000 ha crops damaged; ₹2,484 crore losses",
+    "casualties": "2 dead in Andhra Pradesh",
+    "displaced": "Widespread coastal evacuations and 35+ train cancellations",
+    "cause": "Bay of Bengal cyclonic storm BOB/09/2026 striking six days after Cyclone Arnab",
+    "description": "Just six days after Cyclone Arnab, Severe Cyclonic Storm Murasu (BOB/09/2026) made landfall along the south Andhra Pradesh coast near Ongole between Nellore and Narsapur on 3 November 2026 with sustained winds of 100-110 km/h and gusts to 120 km/h. At least two people were killed as 22 to 34 cm of rain lashed Andhra Pradesh and Telangana on already saturated ground. The back-to-back storm damaged roughly 52,000 hectares of crops, forced over 35 train cancellations, and added an estimated ₹2,484 crore in agricultural and infrastructure losses in Andhra Pradesh.",
+    "sources": [
+      "The Week — https://www.theweek.in/news/india/2026/11/03/cyclone-murasu-landfall-andhra-pradesh.html",
+      "Wikipedia Cyclone Murasu — https://en.wikipedia.org/wiki/Cyclone_Murasu",
+      "Indian Cyclones — https://www.indiancyclones.com/archives/bob-09-oct-2026/"
+    ]
+  },
+  {
+    "id": "gaza-winter-storm-floods-2026",
+    "name": "Gaza Winter Floods and Tent Collapse",
+    "lat": 31.4189,
+    "lon": 34.3517,
+    "type": "flood",
+    "date": "2026-11-06T00:00:00Z",
+    "end_date": null,
+    "status": "ongoing",
+    "region": "Deir al-Balah, Khan Younis, and Gaza Strip",
+    "scale": "Successive winter storms flooded ~70,000 IDP tents and makeshift shelters; Nasser Hospital flooded",
+    "casualties": "At least 5 dead in 9 Nov sandbank collapse (mother and 4 children); additional child deaths from hypothermia and drowning",
+    "displaced": "Hundreds of thousands of already-displaced residents impacted as ~70,000 tents swamped",
+    "cause": "Successive eastern Mediterranean winter storms hitting overcrowded IDP camps with destroyed drainage and blocked shelter aid",
+    "description": "Successive winter rainstorms beginning on 6 November and returning in early December 2026 swamped an estimated 70,000 tents and makeshift shelters across the Gaza Strip, mixing floodwater with raw sewage and flooding Nasser Hospital. On 9 November, torrential rain triggered a sandbank collapse at the Al Berka displacement site near Deir al-Balah, burying a tent and killing a mother and her four children; aid agencies also reported additional child deaths from hypothermia and drowning. UNICEF, CARE, and Save the Children warned that border restrictions on tents, winter gear, and drainage equipment left hundreds of thousands exposed as temperatures dropped.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/11/9/gaza-authorities-slam-global-inaction-after-mudslide-kills-five-people",
+      "ReliefWeb — https://reliefweb.int/report/occupied-palestinian-territory/storms-gaza-leave-tens-thousands-families-soaked-exposed-and-exhausted-care",
+      "ReliefWeb — https://reliefweb.int/report/occupied-palestinian-territory/second-deadly-storm-hits-gaza-children-face-growing-risk-flooding-disease-attacks"
+    ]
+  },
+  {
+    "id": "vietnam-quang-ngai-floods-landslides",
+    "name": "Central Vietnam Floods and Landslides",
+    "lat": 15.1205,
+    "lon": 108.7923,
+    "type": "flood",
+    "date": "2026-11-09T00:00:00Z",
+    "end_date": null,
+    "status": "ongoing",
+    "region": "Quảng Ngãi, Quảng Trị, Thừa Thiên Huế, Đà Nẵng, and Đắk Lắk, Vietnam",
+    "scale": "800-1,000+ mm cumulative rain across three waves; 2,700+ houses inundated; 220+ roads and 100+ irrigation works damaged",
+    "casualties": null,
+    "displaced": "855+ households evacuated in Quảng Ngãi, with additional early-December relocations due to mountain slope fractures",
+    "cause": "Three consecutive November northeast-monsoon and tropical-moisture downpour waves saturating central Vietnam",
+    "description": "Three consecutive waves of torrential rainfall across central Vietnam in November 2026—peaking on 9-12 November and 24-29 November with 800 to over 1,000 mm of rain—triggered severe flooding and dozens of landslides across Quảng Ngãi and neighboring provinces. Over 2,700 homes were inundated, 220 roads and more than 100 irrigation projects were damaged, and 855 households were evacuated in Quảng Ngãi alone. The Quảng Ngãi Provincial People's Committee declared a natural disaster state of emergency in early December as large mountain slope fractures prompted further evacuations.",
+    "sources": [
+      "Anadolu Agency — https://www.aa.com.tr/en/asia-pacific/vietnam-s-central-quang-ngai-province-declares-emergency-over-floods-landslides/4147913",
+      "Xinhua — https://english.news.cn/20261204/8ad9a955d75141a391c3d043cf624ea6/c.html",
+      "ReliefWeb — https://reliefweb.int/report/viet-nam/vnm-flood-11-2026-heavy-rainfall-caused-flooding-and-landslide-4-2026-11-12"
+    ]
+  },
+  {
+    "id": "us-measles-epidemic-2026",
+    "name": "US Measles Epidemic & Elimination Loss",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "type": "epidemic",
+    "date": "2026-11-17T00:00:00Z",
+    "end_date": null,
+    "status": "ongoing",
+    "region": "47 US jurisdictions (nationwide), USA",
+    "scale": "6,943 confirmed cases by 4 Dec (highest US annual total since 1991); PAHO revoked elimination status held since 2000",
+    "casualties": "14-17 measles-related deaths reported nationwide by early December",
+    "displaced": null,
+    "cause": "Declining MMR vaccination coverage enabling 12+ months of uninterrupted endemic transmission of a single measles lineage",
+    "description": "On 17 November 2026, the Pan American Health Organization (PAHO) formally determined that the United States had lost the measles elimination status it held since 2000, following more than 12 months of uninterrupted transmission of a single virus lineage (Mexico and Bolivia also lost status in the same review). By the CDC's 4 December update, confirmed US cases for 2026 had surged to 6,943 across 47 jurisdictions—the highest annual tally since 1991. State health departments and public health trackers reported between 14 and 17 measles-related fatalities by early December, including pediatric and congenital cases.",
+    "sources": [
+      "PAHO — https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+      "CDC — https://www.cdc.gov/han/php/notices/han00534.html",
+      "CIDRAP (UMN) — https://www.cidrap.umn.edu/measles/2-more-children-die-measles-us-confronts-staggering-900-new-cases",
+      "KFF — https://www.kff.org/quick-insights/a-step-back-for-u-s-public-health-the-u-s-is-likely-to-lose-its-measles-elimination-status/"
+    ]
+  },
+  {
+    "id": "alaska-aleutian-m74-earthquake",
+    "name": "Aleutian Islands M7.4 Earthquake",
+    "lat": 51.769,
+    "lon": 177.149,
+    "type": "earthquake",
+    "date": "2026-11-30T03:07:41Z",
+    "end_date": null,
+    "status": "concluded",
+    "region": "Rat Islands (295 km ESE of Attu Station), Alaska, USA",
+    "scale": "Mw 7.4; depth 10 km; tsunami warning Attu to Samalga Pass and Pribilofs; M6.0 aftershock",
+    "casualties": "None reported",
+    "displaced": null,
+    "cause": "Shallow strike-slip faulting along the western Aleutian arc",
+    "description": "A magnitude 7.4 earthquake struck the Rat Islands region of the western Aleutian Islands at 03:07 UTC on 30 November 2026 (18:07 AKST on 29 November) at a shallow depth of about 10 km, followed by a magnitude 6.0 aftershock. The National Tsunami Warning Center issued a tsunami warning from Attu to Samalga Pass and for the Pribilof Islands before downgrading and canceling all alerts within two hours. Because the rupture was strike-slip in a remote area near uninhabited Buldir and Kiska islands, no destructive tsunami, casualties, or major damage were reported.",
+    "sources": [
+      "USGS — https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+      "Alaska Earthquake Center (UAF) — https://earthquake.alaska.edu/magnitude-74-aleutian-earthquake-tsunami-warning-tectonics-and-what-comes-next"
+    ]
+  },
+  {
+    "id": "russia-sarov-nuclear-centre-blast",
+    "name": "Sarov Federal Nuclear Centre Explosion",
+    "lat": 54.9358,
+    "lon": 43.3235,
+    "type": "industrial",
+    "date": "2026-12-03T00:00:00Z",
+    "end_date": "2026-12-04T00:00:00Z",
+    "status": "concluded",
+    "region": "Sarov, Nizhny Novgorod Oblast, Russia",
+    "scale": "Explosion and fire at conventional munitions workshop within RFNC-VNIIEF closed nuclear center",
+    "casualties": "5 dead (facility employees)",
+    "displaced": null,
+    "cause": "Spontaneous detonation of a powder charge during work in an experimental assembly section (Rosatom)",
+    "description": "An explosion and fire at the Russian Federal Nuclear Centre (RFNC-VNIIEF) in the closed city of Sarov on 3-4 December 2026 killed five employees working in an experimental assembly section. State nuclear corporation Rosatom said the blast resulted from the spontaneous detonation of a powder charge at a conventional munitions manufacturing facility separate from the nuclear cycle. Emergency officials reported the fire was quickly contained, fissile-material facilities were unaffected, background radiation remained normal, and the incident was unrelated to drone strikes elsewhere in Nizhny Novgorod Oblast.",
+    "sources": [
+      "The Guardian — https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+      "Washington Post — https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/",
+      "Kyiv Independent — https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/"
+    ]
+  },
+  {
+    "id": "china-fujian-jikeng-tunnel-fire",
+    "name": "Fujian Jikeng Expressway Tunnel Fire",
+    "lat": 27.3245,
+    "lon": 120.2194,
+    "type": "industrial",
+    "date": "2026-12-04T15:50:00Z",
+    "end_date": "2026-12-05T00:00:00Z",
+    "status": "concluded",
+    "region": "Fuding, Ningde, Fujian, China",
+    "scale": "2.4 km expressway tunnel engulfed in toxic smoke; 58 vehicles trapped",
+    "casualties": "26 dead (all sleeper-bus passengers), 10 injured",
+    "displaced": null,
+    "cause": "Semi-trailer tire fire igniting plastic cargo after driver detached cab and left burning trailer inside tunnel",
+    "description": "At 23:50 local time on 4 December 2026 (15:50 UTC), a semi-trailer carrying plastic goods suffered a tire fire roughly 600 meters from the exit of the 2.4-kilometer Jikeng Tunnel on the Shenyang-Haikou Expressway in Fuding, Fujian. The truck driver detached the cab and drove out, leaving the blazing trailer blocking the lane and filling the tunnel with dense toxic smoke that trapped 58 vehicles. Twenty-six passengers aboard a long-distance coach traveling directly behind the truck died and 10 others were injured; police detained five people and China's State Council Work Safety Commission assumed oversight of the investigation.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
+      "CBS News — https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/",
+      "China Daily — https://www.chinadaily.com.cn/a/202612/07/WS6b15f34fe4b03ebf851a099c.html"
+    ]
+  },
+  {
+    "id": "indonesia-semeru-eruption-dec-2026",
+    "name": "Mount Semeru Eruption & Pyroclastic Flow",
+    "lat": -8.1077,
+    "lon": 112.9224,
+    "type": "volcano",
+    "date": "2026-12-04T20:37:00Z",
+    "end_date": null,
+    "status": "ongoing",
+    "region": "Lumajang, East Java, Indonesia",
+    "scale": "Alert Level III (Siaga); 1,000 m ash column; 5 km pyroclastic flow down Besuk Kobokan; 5-13 km exclusion zone",
+    "casualties": "None reported",
+    "displaced": "Exclusion zones enforced up to 13 km along the Besuk Kobokan drainage",
+    "cause": "Explosive magmatic eruption and lava dome collapse on Java's highest volcano",
+    "description": "Mount Semeru erupted forcefully at 03:37 WIB on 5 December 2026 (20:37 UTC on 4 December) for 309 seconds, sending a thick ash column 1,000 meters above its summit and generating a pyroclastic flow that traveled 5 kilometers southeast down the Besuk Kobokan river channel. Local disaster officials (BPBD) reported the hot cloud stayed clear of active residential settlements, with no casualties reported. Indonesia's Center for Volcanology and Geological Hazard Mitigation (PVMBG) maintained Alert Level III (Siaga), barring all activity within 5 km of the crater and up to 13 km along the southeastern river drainage.",
+    "sources": [
+      "Malay Mail — https://www.malaymail.com/news/world/2026/12/05/indonesias-mount-semeru-erupts-again-sends-ash-plume-1km-above-summit/246048",
+      "The Sun Malaysia — https://thesun.my/news/world-news/asia/indonesia-records-five-eruptions-of-mount-semeru-in-east-java-on-dec-7/"
+    ]
+  },
+  {
+    "id": "us-siloam-springs-ef3-tornado",
+    "name": "Siloam Springs EF3 Tornado",
+    "lat": 36.1881,
+    "lon": -94.5405,
+    "type": "tornado",
+    "date": "2026-12-06T06:25:00Z",
+    "end_date": "2026-12-06T07:00:00Z",
+    "status": "concluded",
+    "region": "Siloam Springs, Benton County, Arkansas (and eastern Oklahoma), USA",
+    "scale": "EF3 (135-145 mph peak winds); 5.4-mile path up to 900 yards wide; 200+ buildings damaged or destroyed",
+    "casualties": "0 dead, 36 injured (~30-32 hospitalized)",
+    "displaced": "85 single-family homes and 35 multi-family buildings damaged or destroyed",
+    "cause": "Nocturnal severe thunderstorm outbreak across the south-central United States",
+    "description": "A nocturnal EF3 tornado with peak winds estimated at 135-145 mph touched down near the Oklahoma-Arkansas line around 00:25 CST on 6 December 2026 (06:25 UTC) and carved a 5.4-mile path up to 900 yards wide through Siloam Springs, Arkansas. More than 200 buildings were damaged or destroyed—including roughly 85 homes, 35 multi-family residences, over 40 businesses, and Louis Thomas Middle School—and 36 people were injured, though no fatalities were reported. Governor Sarah Huckabee Sanders declared a state of emergency as part of a broader weekend severe weather outbreak affecting six southern states.",
+    "sources": [
+      "Washington Post — https://www.washingtonpost.com/weather/2026/12/07/tornado-tears-through-arkansas-injuring-more-than-30-siloam-springs/",
+      "Insurance Journal — https://www.insurancejournal.com/news/southcentral/2026/12/07/894852.htm",
+      "CBS News — https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/"
+    ]
   }
 ]

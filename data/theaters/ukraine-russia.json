@@ -1406,10 +1406,11 @@
     ],
     "target": "Russian-occupied territory in southern Dnipropetrovsk Oblast, near Donetsk and Zaporizhia borders",
     "casualties": "Russia: approximately 10,000 killed (Ukrainian claim); Ukraine: unknown",
-    "description": "Ukraine declared the successful conclusion of a counteroffensive that recaptured 745 square kilometers and 26 settlements in Dnipropetrovsk Oblast, reversing nearly all Russian gains since June 2025. ISW conservatively assessed 627 sq km recaptured. Planned by former commander-in-chief Syrskii, the operation relied heavily on a 16-to-10 FPV drone advantage. Zelensky stated it proved Ukraine could launch offensives, not only hold defenses. Update: the counteroffensive did not stop there; ISW reported Ukrainian forces liberating Fedorivka by 9 Oct and reaching the Mokryi Yaly River by 12 Oct 2026.",
+    "description": "Ukraine declared the successful conclusion of a counteroffensive that recaptured 745 square kilometers and 26 settlements in Dnipropetrovsk Oblast, reversing nearly all Russian gains since June 2025. ISW conservatively assessed 627 sq km recaptured. Planned by former commander-in-chief Syrskii, the operation relied heavily on a 16-to-10 FPV drone advantage. Zelensky stated it proved Ukraine could launch offensives, not only hold defenses. Update: the counteroffensive did not stop there; ISW reported Ukrainian forces liberating Fedorivka by 9 Oct and reaching the Mokryi Yaly River by 12 Oct 2026. Update (Dec 2026): On 4 December Ukraine publicly disclosed this southern-front campaign as Operation Whale (Kyt), reporting 800–875 sq km and 37 settlements liberated across the Dnipropetrovsk–Donetsk–Zaporizhzhia junction.",
     "sources": [
       "Al Jazeera — https://www.aljazeera.com/news/2026/8/14/ukraine-liberates-dnipropetrovsk-as-russia-intensifies-missile-attacks",
-      "ISW — https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-october-12-2026"
+      "ISW — https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-october-12-2026",
+      "ISW — https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026/"
     ],
     "theater": "ukraine-russia"
   },
@@ -1638,12 +1639,13 @@
     ],
     "target": "Russian positions north and northeast of Lyman, Donetsk Oblast (Serednie, Kolodyazi, Drobysheve, Derylove, toward the Zherebets River)",
     "casualties": "Unknown; Ukraine claims 46,230 Russian casualties war-wide in September (unverified)",
-    "description": "Ukraine's 3rd Army Corps said on 15 September it had liberated 85 sq km north of Lyman including Serednie, rising to at least 147 sq km (Biletskyi) and 176 sq km (3rd Corps) by early October; Rai-Oleksandrivka east of Sloviansk was reported cleared on 19 September. ISW assessed Russia had a net loss of about 81 sq km in September (seized ~175.5, lost ~256.4), the first net monthly loss of 2026; by 9 October Ukrainian forces were advancing toward the Zherebets River.",
+    "description": "Ukraine's 3rd Army Corps said on 15 September it had liberated 85 sq km north of Lyman including Serednie, rising to at least 147 sq km (Biletskyi) and 176 sq km (3rd Corps) by early October; Rai-Oleksandrivka east of Sloviansk was reported cleared on 19 September. ISW assessed Russia had a net loss of about 81 sq km in September (seized ~175.5, lost ~256.4), the first net monthly loss of 2026; by 9 October Ukrainian forces were advancing toward the Zherebets River. Update (Dec 2026): By its completion in October 2026, Ukrainian sources reported roughly 150–250 sq km reclaimed north of Lyman and Sloviansk.",
     "sources": [
       "ISW/CTP Russian Offensive Campaign Assessment, September 15, 2026 — https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-september-15-2026",
       "ISW/CTP Russian Offensive Campaign Assessment, October 9, 2026 — https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-october-9-2026",
       "Newsweek — https://www.newsweek.com/map-shows-ukraines-september-gains-as-russian-casualties-hit-2026-high-12515343",
-      "Al Jazeera — https://www.aljazeera.com/news/2026/10/2/russia-tries-to-freeze-ukraine-as-it-suffers-record-casualties-and-retreats"
+      "Al Jazeera — https://www.aljazeera.com/news/2026/10/2/russia-tries-to-freeze-ukraine-as-it-suffers-record-casualties-and-retreats",
+      "Kyiv Independent — https://kyivindependent.com/i-know-that-we-will-win-commander-in-chief-drapatyi-wants-to-reclaim-all-of-ukraine/"
     ],
     "theater": "ukraine-russia"
   },
@@ -1834,15 +1836,16 @@
     ],
     "target": "Mutual halt to strikes on oil refineries/energy infrastructure; proposed 60-day election ceasefire",
     "casualties": "None",
-    "description": "Trump announced an energy ceasefire covering oil refineries on Truth Social; a White House official later called it a 'potential deal', not an agreement. Zelensky proposed a 60-day ceasefire to allow elections and said Ukraine would accept a full energy ceasefire if Russia reciprocated; Ukraine paused refinery strikes on 11-12 October. On 12 October Peskov rejected the 60-day truce, offering only a one-day pause for elections, and Russia kept striking Ukrainian energy sites (six on 12 October).",
+    "description": "Trump announced an energy ceasefire covering oil refineries on Truth Social; a White House official later called it a 'potential deal', not an agreement. Zelensky proposed a 60-day ceasefire to allow elections and said Ukraine would accept a full energy ceasefire if Russia reciprocated; Ukraine paused refinery strikes on 11-12 October. On 12 October Peskov rejected the 60-day truce, offering only a one-day pause for elections, and Russia kept striking Ukrainian energy sites (six on 12 October). Update (Dec 2026): The proposed energy-strike truce collapsed immediately as Russia continued energy strikes and Ukraine resumed deep refinery strikes starting with Ryazan on 15 October.",
     "sources": [
-      "ISW/CTP Russian Offensive Campaign Assessment, October 12, 2026 — https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-october-12-2026"
+      "ISW/CTP Russian Offensive Campaign Assessment, October 12, 2026 — https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-october-12-2026",
+      "Militarnyi — https://militarnyi.com/en/news/ukraine-strikes-ryazan-oil-refinery-after-announcing-resumption-of-attacks/"
     ],
     "theater": "ukraine-russia"
   },
   {
     "id": "eu-22nd-sanctions-package-2026",
-    "name": "EU Adopts 22nd Sanctions Package — Largest Since 2022",
+    "name": "EU Adopts ~1,600-Entity Military-Industrial Sanctions Wave",
     "lat": 50.8503,
     "lon": 4.3517,
     "type": "economic",
@@ -1854,10 +1857,365 @@
     ],
     "target": "Nearly 1,600 individuals and entities in Russia's military-industrial complex, including submarine shipyards",
     "casualties": "None",
-    "description": "The EU approved its largest package since the full-scale invasion, listing almost 1,600 individuals and entities, including the Sevmash and Zvezdochka submarine yards, the Rubin and Malakhit design bureaus and developer Samolet over North Korean labour. Earlier reporting put the listings at about 1,570 and said the package carried no other major economic measures. Package number inferred from sequence (21st adopted 23 July 2026).",
+    "description": "The EU approved its largest package since the full-scale invasion, listing almost 1,600 individuals and entities, including the Sevmash and Zvezdochka submarine yards, the Rubin and Malakhit design bureaus and developer Samolet over North Korean labour. Earlier reporting put the listings at about 1,570 and said the package carried no other major economic measures. Package number inferred from sequence (21st adopted 23 July 2026). Correction (Dec 2026): This October 12 action was a standalone asset-freeze and listings wave rather than the numbered 22nd sectoral package; the European Commission formally presented the actual 22nd Russia sanctions package on 23 November 2026.",
     "sources": [
       "The Barents Observer — https://www.thebarentsobserver.com/news/eu-sanctions-shipyards-and-design-bureaus-key-to-russias-nuclear-submarine-fleet/459664",
-      "APA (citing Reuters) — https://en.apa.az/europe/eu-ambassadors-intend-to-agree-on-a-22nd-package-of-sanctions-against-russia-on-october-7-528549"
+      "APA (citing Reuters) — https://en.apa.az/europe/eu-ambassadors-intend-to-agree-on-a-22nd-package-of-sanctions-against-russia-on-october-7-528549",
+      "Baker McKenzie Sanctions News — https://sanctionsnews.bakermckenzie.com/sanctions-update-eu-proposes-22nd-russia-package/"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "kharkiv-banderol-missile-strike-oct-2026",
+    "name": "Russian Banderol Missiles Hit Kharkiv Apartments, 4 Killed",
+    "lat": 49.9935,
+    "lon": 36.2304,
+    "type": "missile",
+    "date": "2026-10-13T00:00:00Z",
+    "operation": "Russian winter strike campaign",
+    "parties": [
+      "Russia",
+      "Ukraine"
+    ],
+    "target": "Residential apartment blocks in Kharkiv's Kholodnohirskyi and Shevchenkivskyi districts",
+    "casualties": "At least 4 killed, 41 injured (including emergency responders)",
+    "description": "Overnight on 12–13 October, Russian forces launched a barrage including jet-powered Banderol cruise-missile/loitering-munition hybrids and ballistic missiles at Kharkiv, collapsing sections of multi-story residential buildings in Kholodnohirskyi and Shevchenkivskyi districts. At least four people were killed and 41 injured, including rescue personnel. The attack underscored Moscow's expanding use of fast, low-altitude jet munitions alongside Iskander-M missiles and decoy drones.",
+    "sources": [
+      "Kyiv Independent — https://kyivindependent.com/russian-missile-attack-on-kharkiv-injures-at-least-11-including-rescuer/",
+      "NV — https://english.nv.ua/nation/russian-missiles-and-drones-hit-17-locations-across-ukraine-50649491.html",
+      "RBC-Ukraine — https://newsukraine.rbc.ua/news/russian-attack-on-kharkiv-destroys-apartment-1791869230.html"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "us-starshield-speed-cap-ukraine-oct-2026",
+    "name": "SpaceX Starshield Speed Caps Disrupt Ukrainian Drones",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "type": "cyber",
+    "date": "2026-10-14T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "SpaceX",
+      "Ukraine"
+    ],
+    "target": "Ukrainian drone-mounted Starshield satellite terminals",
+    "casualties": "None",
+    "description": "Overnight on 13–14 October, SpaceX's military-grade Starshield network abruptly severed connections for Ukrainian terminals moving faster than roughly 100 mph (160 km/h), degrading mid-range strike drones and air-defense interceptors pursuing jet-powered Shahed drones. Full speeds were temporarily restored around 24 October before systematic speed caps returned on 12 November over Russian-occupied territories during the Abu Dhabi diplomatic window. Over 100 US lawmakers and Senate committees opened inquiries into whether SpaceX or US officials directed the throttling, accelerating Ukrainian workarounds using drone mesh networks.",
+    "sources": [
+      "TechRadar — https://www.techradar.com/pro/ukraine-launches-even-more-starlink-drones-despite-a-100mph-limit-as-elon-musk-and-the-state-department-continue-to-play-a-game-of-hot-potato-over-responsibility",
+      "Defence Connect — https://www.defenceconnect.com.au/geopolitics-and-policy/19220-starshield-cuts-can-ukraine-strike-behind-russian-lines-without-us-satellites",
+      "US Senate — https://www.blumenthal.senate.gov/download/2026-10-22_letter_from_ranking_member_blumenthal_to_spacex_final"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "ryazan-refinery-drone-strike-oct-2026",
+    "name": "Ukrainian Drones Strike Rosneft Ryazan Oil Refinery",
+    "lat": 54.5681,
+    "lon": 39.7492,
+    "type": "airstrike",
+    "date": "2026-10-15T00:00:00Z",
+    "operation": "Ukrainian deep-strike campaign",
+    "parties": [
+      "Ukraine",
+      "Russia"
+    ],
+    "target": "Rosneft Ryazan Oil Refinery primary crude distillation unit",
+    "casualties": "Unknown",
+    "description": "Ukrainian long-range drones struck Rosneft's Ryazan Oil Refinery roughly 500 km from the Ukrainian border on 15 October, igniting fires and forcing the suspension of a primary crude distillation unit. Following the collapse of the brief 11–12 October refinery pause, Ryazan was hit again in a subsequent wave around 5 November. The sustained autumn campaign against roughly 15 major Russian refineries cut effective crude processing sharply and drove domestic fuel rationing across Russia.",
+    "sources": [
+      "Kyiv Independent — https://kyivindependent.com/russian-oil-refinery-in-ryazan-reportedly-targeted-in-drone-attack/",
+      "Militarnyi — https://militarnyi.com/en/news/ukraine-strikes-ryazan-oil-refinery-after-announcing-resumption-of-attacks/"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "russia-ten-oblast-energy-blitz-nov-2026",
+    "name": "Russia Launches 365-Munition Energy Blitz Across 10 Oblasts",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "type": "missile",
+    "date": "2026-11-03T00:00:00Z",
+    "operation": "Russian winter energy strike campaign",
+    "parties": [
+      "Russia",
+      "Ukraine"
+    ],
+    "target": "Power generation plants, transmission substations across 10 Ukrainian oblasts, and a Khmelnytskyi NPP substation",
+    "casualties": "Unknown",
+    "description": "Overnight on 2–3 November, Russia launched 289 strike drones (including jet-powered variants), 17 ballistic missiles, and 59 cruise missiles against Ukrainian power plants and high-voltage substations across 10 oblasts as the heating season began. Energy Minister Denys Shmyhal reported that drones also struck a substation critical to the Khmelnytskyi Nuclear Power Plant, prompting alerts to the IAEA. The assault triggered widespread emergency power outages from Kyiv and Kharkiv to Odesa, Rivne, and Vinnytsia.",
+    "sources": [
+      "ISW — https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-november-3-2026/",
+      "Ukrinform — https://www.ukrinform.net/rubric-economy/4180856-russian-attack-hits-energy-infrastructure-in-10-regions-energy-ministry.html",
+      "ZMINA — https://zmina.info/en/news-en/russians-target-critical-nuclear-power-infrastructure-during-massive-missile-and-drone-attack/"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "kirishi-morozov-leningrad-strikes-nov-2026",
+    "name": "Ukraine Strikes Kirishi Refinery and Morozov Propellant Plant",
+    "lat": 59.4833,
+    "lon": 32.0667,
+    "type": "airstrike",
+    "date": "2026-11-09T00:00:00Z",
+    "operation": "Ukrainian deep-strike campaign",
+    "parties": [
+      "Ukraine",
+      "Russia"
+    ],
+    "target": "Kirishinefteorgsintez (KINEF) oil refinery and Morozov explosives/propellant plant in Leningrad Oblast",
+    "casualties": "Unknown",
+    "description": "On 9 November, an overnight Ukrainian long-range drone barrage struck Russia's second-largest oil refinery, KINEF in Kirishi, triggering major explosions and fires at primary processing units. In parallel operations in Leningrad Oblast, Ukrainian drones damaged production workshops at the Morozov Plant, a key manufacturer of explosives and solid-propellant charges for Iskander-M ballistic missiles.",
+    "sources": [
+      "Kyiv Independent — https://kyivindependent.com/ukrainian-forces-reportedly-strike-russias-second-largest-oil-refinery-in-overnight-drone-attack/",
+      "ISW — https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-november-9-2026/",
+      "Odessa Journal — https://odessa-journal.com/public/ukrainian-deep-strikes-hit-at-least-39-russian-strategic-and-military-facilities-in-november"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "abu-dhabi-trilateral-talks-nov-2026",
+    "name": "US, Ukraine and Russia Hold Abu Dhabi Talks, Back POW Swap",
+    "lat": 24.4539,
+    "lon": 54.3773,
+    "type": "political",
+    "date": "2026-11-10T00:00:00Z",
+    "operation": "US peace initiative",
+    "parties": [
+      "United States",
+      "Ukraine",
+      "Russia",
+      "United Arab Emirates"
+    ],
+    "target": "Direct trilateral war negotiations and prisoner-of-war exchange framework",
+    "casualties": "None",
+    "description": "Delegations from the United States (Steve Witkoff and Jared Kushner), Ukraine (Rustem Umerov and Kyrylo Budanov), and Russia (Igor Kostyukov and Kirill Dmitriev) met in Abu Dhabi on 10–11 November for the first direct US-mediated trilateral talks since February 2026. Territorial and ceasefire talks deadlocked over Moscow's maximalist demands, including NATO roll-backs, but the parties reached an agreement in principle for a major POW exchange of roughly 1,200–1,300 prisoners per side. By early December the Kremlin said no dates were set for another round before the New Year.",
+    "sources": [
+      "Kyiv Post — https://www.kyivpost.com/post/92420",
+      "CBS News — https://www.cbsnews.com/news/us-russia-ukraine-war-talks-peace-abu-dhabi-deal/",
+      "NV — https://english.nv.ua/nation/kremlin-says-no-date-set-for-new-ukraine-u-s-russia-talks-50665855.html"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "kyiv-bridges-nationwide-strike-nov-2026",
+    "name": "Russian Mass Strike Damages Kyiv Bridges, Kills 8+ Nationwide",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "type": "missile",
+    "date": "2026-11-20T00:00:00Z",
+    "operation": "Russian winter strike campaign",
+    "parties": [
+      "Russia",
+      "Ukraine"
+    ],
+    "target": "Kyiv Dnipro bridges and municipal utilities, Kharkiv emergency hospital, and Dnipropetrovsk Oblast",
+    "casualties": "At least 8–9 killed (6 in Kyiv), 30+ injured nationwide",
+    "description": "Overnight on 20 November, Russia launched a massive combined wave of ballistic missiles, cruise missiles, and jet-powered drones across Kyiv, Kharkiv, Dnipropetrovsk, and Lviv oblasts. Ballistic strikes in Kyiv hit municipal water and utility facilities and damaged the Podilsko-Voskresenskyi, Darnytskyi, and Pivdennyi bridges across the Dnipro River, killing at least six people in the capital. In Kharkiv, a strike hit an emergency care hospital's MRI wing, pushing the nationwide toll to at least 8–9 dead and over 30 wounded.",
+    "sources": [
+      "ZMINA — https://zmina.info/en/news-en/russia-hits-ukraine-with-ballistic-missiles-and-drones-at-least-nine-dead-dozens-injured/",
+      "UNN — https://unn.ua/en/news/russias-massive-attack-on-kyiv-and-nine-regions-of-ukraine-eight-killed-people-injured"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "poland-three-kh101-airspace-breach-nov-2026",
+    "name": "Three Russian Kh-101 Cruise Missiles Breach Polish Airspace",
+    "lat": 50.3333,
+    "lon": 22.8833,
+    "type": "missile",
+    "date": "2026-11-20T00:00:00Z",
+    "operation": "Russian winter strike campaign",
+    "parties": [
+      "Russia",
+      "Poland",
+      "NATO"
+    ],
+    "target": "NATO airspace over southeastern Poland (Nowy Lipowiec, Rudnik, Mołodycz)",
+    "casualties": "None reported",
+    "description": "During Russia's 20 November mass strike on Ukraine, three Russian Kh-101 cruise missiles crossed into southeastern Poland and impacted near Nowy Lipowiec, Rudnik, and Mołodycz; forensic recovery showed Q4 2026 manufacturing dates from Dubna, and a Russian drone entered Polish airspace days later on 23 November. Prime Minister Donald Tusk called the incursion an intentional provocation, while NATO Secretary General Mark Rutte condemned it even as allies split over intercepting threats over Ukraine. Warsaw responded by advancing plans for an eastern border no-fly zone.",
+    "sources": [
+      "Notes from Poland — https://notesfrompoland.com/2026/11/23/poland-confirms-three-objects-that-struck-its-territory-were-all-russian-missiles/",
+      "PBS NewsHour — https://www.pbs.org/newshour/world/nato-calls-russian-missiles-landing-in-poland-a-grave-violation-of-airspace",
+      "Kyiv Independent — https://kyivindependent.com/russian-unmanned-aerial-vehicle-violates-polish-airspace-days-after-missile-incursion/"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "operation-bear-trap-kharkiv-nov-2026",
+    "name": "Operation Bear Trap Liberates 200 sq km in Northern Kharkiv",
+    "lat": 50.0667,
+    "lon": 37.3833,
+    "type": "ground",
+    "date": "2026-11-20T00:00:00Z",
+    "operation": "Operation Bear Trap",
+    "parties": [
+      "Ukraine",
+      "Russia"
+    ],
+    "target": "Russian salient near Velykyi Burluk and Vilkhuvatka in northeastern Kharkiv Oblast",
+    "casualties": "Unknown",
+    "description": "On 20 November, Ukraine's 475th Separate Assault Regiment ('Code 9.2') publicly revealed Operation Bear Trap, a counteroffensive carried out under media blackout from late September through November in northeastern Kharkiv Oblast. Using diversionary armored maneuvers to draw Russian units into pre-sighted drone kill zones and sever flank supply lines, Ukrainian forces foiled Moscow's 'Bear Corner' encirclement drive and liberated roughly 200 square kilometers and 14 settlements.",
+    "sources": [
+      "ISW — https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-1-2026/",
+      "UNITED24 Media — https://united24media.com/war-in-ukraine/ukraine-springs-bear-trap-on-russian-forces-liberating-14-villages-and-200-sq-km-24587"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "ukraine-sbu-benghazi-merkury-strike-nov2026",
+    "name": "Ukrainian SBU Naval Drones Sink Russian Corvette Merkury in Benghazi",
+    "lat": 32.1167,
+    "lon": 20.0667,
+    "type": "naval",
+    "date": "2026-11-22T00:00:00Z",
+    "operation": "SBU Mediterranean long-range USV strike",
+    "parties": [
+      "Ukraine (SBU)",
+      "Russia",
+      "Libya (LNA)"
+    ],
+    "target": "Russian Navy corvette Merkury and sanctioned arms vessel MV Angara at Benghazi port",
+    "casualties": "Unknown",
+    "description": "Ukraine’s SBU launched uncrewed surface vessels from a mothership in the Mediterranean to strike Russian vessels at Benghazi naval base, over 1,000 miles from Ukraine. The modern Project 20380 guided-missile corvette Merkury capsized and sank along with an embarked Ka-27 helicopter, while the sanctioned Russian military cargo vessel MV Angara was damaged, disrupting Moscow’s Africa Corps logistics hub and prompting protests from Moscow and both rival Libyan governments.",
+    "sources": [
+      "The Guardian — https://www.theguardian.com/world/2026/nov/23/ukraine-naval-drones-strike-russian-warship-libya",
+      "CNN — https://www.cnn.com/2026/12/06/africa/ukraine-threatens-russias-presence-in-libya-intl"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "eu-22nd-sanctions-proposal-nov-2026",
+    "name": "EU Commission Presents 22nd Russia Sanctions Package",
+    "lat": 50.8503,
+    "lon": 4.3517,
+    "type": "economic",
+    "date": "2026-11-23T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "European Union",
+      "Russia"
+    ],
+    "target": "Russian banking, crypto evasion networks, shadow fleet vessels, energy services, and combatants' visas",
+    "casualties": "None",
+    "description": "European Commission President Ursula von der Leyen formally presented the EU's 22nd sanctions package against Russia on 23 November, following the separate 12 October listings wave. The proposal adds transaction and SWIFT bans on roughly 60 Russian banks, targets crypto-asset circumvention networks, lists over 70 shadow-fleet vessels, extends energy-service bans to electricity infrastructure, and mandates short-stay visa refusals for Russian war combatants. As of early December, EU member states were negotiating the text toward unanimous adoption.",
+    "sources": [
+      "Baker McKenzie — https://sanctionsnews.bakermckenzie.com/sanctions-update-eu-proposes-22nd-russia-package/",
+      "Kyiv Independent — https://kyivindependent.com/ukraine-government-welcomes-newly-proposed-eu-sanctions-package/",
+      "bne IntelliNews — https://www.intellinews.com/eu-still-split-on-22nd-russia-sanctions-package-over-visa-ban-for-soldiers/"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "khotilovo-airbase-morozov-strike-dec-2026",
+    "name": "Ukraine Strikes Khotilovo Airbase and Morozov Plant Again",
+    "lat": 57.6514,
+    "lon": 34.1011,
+    "type": "airstrike",
+    "date": "2026-12-01T00:00:00Z",
+    "operation": "Ukrainian deep-strike campaign",
+    "parties": [
+      "Ukraine",
+      "Russia"
+    ],
+    "target": "Khotilovo military airfield (Tver Oblast) and Morozov explosives/propellant plant (Leningrad Oblast)",
+    "casualties": "Unknown",
+    "description": "Overnight on 1 December, Ukrainian long-range drones struck Khotilovo military airfield in Tver Oblast, with preliminary reports indicating the destruction of a Russian MiG-31 interceptor on the ground. In a coordinated strike the same night, Ukraine's Special Operations Forces and Unmanned Systems Forces hit the Morozov Plant near St. Petersburg for a second time in three weeks, damaging mixture-preparation and storage workshops supporting Iskander-M propellant production.",
+    "sources": [
+      "Kyiv Independent — https://kyivindependent.com/ukraine-strikes-russian-plant-producing-iskander-missile-parts-military-says/",
+      "Militarnyi — https://militarnyi.com/en/news/strike-on-the-morozov-plant-drones-damage/",
+      "MiGFlug — https://migflug.com/afterburner/ukraine-claims-mig-31-khotilovo-morozov-iskander-plant-strike-december-2026/"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "kyiv-kharkiv-daytime-blitz-dec-2026",
+    "name": "Daytime Russian Blitz Hits Kyiv Opera, Kharkiv Bus Hub — 24+ Killed",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "type": "missile",
+    "date": "2026-12-02T00:00:00Z",
+    "operation": "Russian winter strike campaign",
+    "parties": [
+      "Russia",
+      "Ukraine"
+    ],
+    "target": "Central Kyiv civilian, cultural, and diplomatic districts; Kharkiv bus station; Ukrainian energy grid",
+    "casualties": "At least 24–25 killed (9–10 in Kyiv, 6 in Kharkiv), ~90 injured on 2 December",
+    "description": "Russia escalated to sustained broad-daylight swarms of jet-powered drones and missiles across major Ukrainian cities on 2–3 December, killing at least 24–25 people and injuring around 90 on 2 December alone. A missile hit a Kharkiv bus station killing six, while strikes in central Kyiv damaged the National Opera House and shattered windows at the German Embassy, followed on 3 December by an impact at Kyiv's Oasis shopping mall. Energy Minister Denys Shmyhal reported more than 40 Russian strikes on Ukraine's power grid during the first three days of December.",
+    "sources": [
+      "RFE/RL — https://www.rferl.org/a/ukraine-russia-strikes-war-kyiv/33912138.html",
+      "The Guardian — https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+      "ZMINA — https://zmina.info/en/news-en/russian-attacks-kill-at-least-25-in-kyiv-kharkiv-zaporizhzhia-and-other-cities-on-2-december/"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "nato-foreign-ministers-shadow-war-dec-2026",
+    "name": "NATO Ministers Address Russian Hybrid War and Ukraine Winter Aid",
+    "lat": 50.8503,
+    "lon": 4.3517,
+    "type": "political",
+    "date": "2026-12-02T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "NATO",
+      "Ukraine",
+      "Russia"
+    ],
+    "target": "Eastern-flank air defense, Russian sabotage/airspace violations, and Ukrainian winter energy support",
+    "casualties": "None",
+    "description": "NATO Foreign Ministers met in Brussels on 2 December under Secretary General Mark Rutte to confront Russia's escalating 'shadow war' of airspace violations, sabotage, and cyberattacks across Europe alongside winter bombardment of Ukraine. Ministers rejected Moscow's demands to roll back NATO infrastructure in Central and Eastern Europe, pushed integrated eastern-flank air and missile defense and shadow-fleet crackdowns, and coordinated urgent winter energy and air-defense aid amid U.S. budget-battle threats to foreign assistance.",
+    "sources": [
+      "NATO — https://www.nato.int/en/news-and-events/events/media-advisories/2026/11/13/meeting-of-nato-ministers-of-foreign-affairs",
+      "NATO — https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-nato-secretary-general",
+      "PBS NewsHour — https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "operation-whale-southern-front-dec-2026",
+    "name": "Ukraine Announces Operation Whale: 800+ sq km Freed in South",
+    "lat": 48.05,
+    "lon": 36.45,
+    "type": "ground",
+    "date": "2026-12-04T00:00:00Z",
+    "operation": "Operation Whale (Kyt)",
+    "parties": [
+      "Ukraine",
+      "Russia"
+    ],
+    "target": "Russian fortifications along the Oleksandrivka sector (Dnipropetrovsk–Donetsk–Zaporizhzhia junction)",
+    "casualties": "Russia: ~16,000 casualties claimed by Ukraine (unverified); Ukraine: unknown",
+    "description": "On 4 December, Ukrainian Air Assault Forces Commander Maj. Gen. Oleh Apostol announced the results of Operation Whale (Kyt), a 10-month southern-front campaign spearheaded by the 82nd and 95th Air Assault Brigades. Operating across the junction of Dnipropetrovsk, Donetsk, and Zaporizhzhia oblasts, Ukrainian forces breached fortified concrete pillbox lines using unmanned ground vehicles and engineering charges, liberating 37 settlements and 800–875 square kilometers—building on earlier Dnipropetrovsk counteroffensive gains.",
+    "sources": [
+      "ISW — https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026/",
+      "Kyiv Independent — https://kyivindependent.com/ukraine-war-latest-operation-whale-eliminates-16-000-russian-troops-ukraine-says/",
+      "UNITED24 Media — https://united24media.com/war-in-ukraine/24-russian-bunkers-american-bradleys-and-german-marders-inside-ukraines-operation-whale-25051"
+    ],
+    "theater": "ukraine-russia"
+  },
+  {
+    "id": "drapatyi-war-assessment-nov-losses-dec-2026",
+    "name": "Drapatyi Reports Front Stabilization Amid Record Russian Losses",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "type": "ground",
+    "date": "2026-12-06T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Ukraine",
+      "Russia"
+    ],
+    "target": "Eastern and southern frontlines (Donetsk, Kharkiv, Zaporizhzhia)",
+    "casualties": "Russia: 68,000+ in November 2026 (Ukrainian claim cited by ISW, war-high monthly rate); Ukraine: 25% drop over four months (Drapatyi)",
+    "description": "In his first major press conference on 6 December (Ukrainian Armed Forces Day), Commander-in-Chief Lt. Gen. Mykhailo Drapatyi reported that Ukrainian forces had largely stabilized the front, liberating roughly 1,200 sq km across 2026 via operations Veles, Vivaldi, Bear Trap, and Whale against ~1,700 sq km occupied by Russia. He cited a 25% reduction in Ukrainian killed/MIA rates over four months and ~80% interception of jet-powered Shahed drones, while ISW cited Ukrainian reporting that Russian casualties surged past 68,000 in November—the highest monthly rate of the war—amid intense Dobropillia–Pokrovsk assaults.",
+    "sources": [
+      "Kyiv Independent — https://kyivindependent.com/i-know-that-we-will-win-commander-in-chief-drapatyi-wants-to-reclaim-all-of-ukraine/",
+      "ISW — https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-7-2026/",
+      "ISW — https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-6-2026/"
     ],
     "theater": "ukraine-russia"
   }

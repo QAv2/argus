@@ -948,10 +948,11 @@
     ],
     "target": "Sudanese civilian population across all 18 states",
     "casualties": "135,000 in IPC Phase 5 (Catastrophe); 825,000 children at risk of death from malnutrition",
-    "description": "WFP, FAO, and UNICEF warned that 19.5 million people, two out of every five Sudanese, face crisis-level food insecurity. Famine thresholds were surpassed in Um Baru and Kernoi near the Chad border. Only 20 percent of Sudan's 2026 humanitarian response plan had been funded.",
+    "description": "WFP, FAO, and UNICEF warned that 19.5 million people, two out of every five Sudanese, face crisis-level food insecurity. Famine thresholds were surpassed in Um Baru and Kernoi near the Chad border. Only 20 percent of Sudan's 2026 humanitarian response plan had been funded. Update (Dec 2026): Conditions deteriorated further into late 2026 with 19.5–21 million people acutely food insecure and 14 areas at active famine risk; UNSG Guterres warned on 2 December that famine indicators were 'flashing red.'",
     "sources": [
       "WFP — https://www.wfp.org/news/joint-news-release-wfpfaounicef-risk-famine-persists-nearly-195-million-people-face-acute-food",
-      "IPC — https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1163315/"
+      "IPC — https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1163315/",
+      "United Nations — https://www.un.org/en/horn-africa-%E2%80%98famine-never-inevitable%E2%80%99-guterres-calls-immediate-action-save-lives"
     ],
     "theater": "sudan"
   },
@@ -1435,9 +1436,10 @@
     ],
     "target": "Al-Mazroub junction linking Bara, Umm Badr and En Nahud",
     "casualties": "Unknown",
-    "description": "The army officially announced control of Al-Mazroub, staging from Sodari, which it had retaken in late September. Al-Mazroub links Bara, Umm Badr and En Nahud. Only Umm Badr and Hamrat al-Sheikh were reported left on the northern axis. Approximate coordinates.",
+    "description": "The army officially announced control of Al-Mazroub, staging from Sodari, which it had retaken in late September. Al-Mazroub links Bara, Umm Badr and En Nahud. Only Umm Badr and Hamrat al-Sheikh were reported left on the northern axis. Approximate coordinates. Update (Dec 2026): SAF and Darfur Joint Forces pushed further west into Kordofan, capturing Al-Khuwai on 13 November (~60 km from En Nahud) and retaking Abu Zaeima on 8 December.",
     "sources": [
-      "Al-Quds — https://alquds.com/en/posts/260191"
+      "Al-Quds — https://alquds.com/en/posts/260191",
+      "Sudan Tribune — https://sudantribune.com/article/321179"
     ],
     "theater": "sudan"
   },
@@ -1478,9 +1480,10 @@
     ],
     "target": "Area outside a displacement camp near an informal gold-mining site, Wad al-Mahi province",
     "casualties": "At least 30 killed (26 women, 4 children), dozens wounded",
-    "description": "The Wad al-Mahi governor blamed an RSF drone launched from inside Ethiopia, which Ethiopia denies. It was the deadliest of a wave of RSF drone strikes on Blue Nile, including strikes on Ad-Damazin on Sep 14, Oct 4 and Oct 7. About 100,000 people have been displaced in the state this year (UN). Approximate coordinates.",
+    "description": "The Wad al-Mahi governor blamed an RSF drone launched from inside Ethiopia, which Ethiopia denies. It was the deadliest of a wave of RSF drone strikes on Blue Nile, including strikes on Ad-Damazin on Sep 14, Oct 4 and Oct 7. About 100,000 people have been displaced in the state this year (UN). Approximate coordinates. Update (Dec 2026): Cumulative displacement in Blue Nile State surged past 257,000 (IOM) following the November RSF–SPLM-N offensive across Bau, Geissan, and Wad al-Mahi.",
     "sources": [
-      "Al Jazeera — https://www.aljazeera.com/news/2026/10/9/drone-strike-kills-30-people-in-sudans-blue-nile-region"
+      "Al Jazeera — https://www.aljazeera.com/news/2026/10/9/drone-strike-kills-30-people-in-sudans-blue-nile-region",
+      "IOM — https://www.iom.int/news/over-257000-displaced-blue-nile-state-sudan-families-seek-safety"
     ],
     "theater": "sudan"
   },
@@ -1503,6 +1506,366 @@
       "Khaleej Times/AFP — https://www.khaleejtimes.com/world/africa/airstrike-gold-mine-sudan-egypt-border-death-toll",
       "Arab News PK — https://www.arabnews.pk/middle-east/72-killed-in-airstrike-on-gold-mine-on-sudan-egypt-border-rights-group-3003879",
       "Sudan Tribune — https://sudantribune.com/article/319822"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "unsc-resolution-2830-sanctions-oct2026",
+    "name": "UNSC Extends Darfur Sanctions Two Months Amid Embargo Deadlock",
+    "lat": 40.7489,
+    "lon": -73.968,
+    "type": "political",
+    "date": "2026-10-08T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "UN Security Council",
+      "United States",
+      "Sudan (SAF)",
+      "RSF"
+    ],
+    "target": "UN Security Council Resolution 1591 Sudan sanctions regime",
+    "casualties": "None reported",
+    "description": "The UN Security Council unanimously adopted Resolution 2830, rolling over the Resolution 1591 Darfur sanctions regime until December 11, 2026 and the Panel of Experts mandate until January 11, 2027. The short-term technical extension followed deadlock over a US push to expand the arms embargo nationwide and explicitly cover combat drones, which Russia, China, and the A3 resisted.",
+    "sources": [
+      "UN — https://press.un.org/en/2026/sc16470.doc.htm",
+      "Security Council Report — https://www.securitycouncilreport.org/whatsinblue/2026/11/sudan-closed-consultations-13.php"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "al-dibab-double-tap-drone-strike-oct2026",
+    "name": "Double-Tap Drone Strike on Al-Dibab Hub Kills Up to 139",
+    "lat": 10.3288,
+    "lon": 28.5721,
+    "type": "airstrike",
+    "date": "2026-10-18T00:00:00Z",
+    "operation": "Kordofan drone campaign",
+    "parties": [
+      "SAF (alleged)",
+      "RSF",
+      "Civilians"
+    ],
+    "target": "Transport and market hub in RSF-held Al-Dibab, West Kordofan",
+    "casualties": "80–139 killed (OHCHR documented at least 139 killed)",
+    "description": "A double-tap drone strike hit a crowded transport hub and market area in RSF-controlled Al-Dibab in West Kordofan, with a second strike landing roughly 10 minutes after the first as commuters gathered after market day. Local authorities, witnesses, and Emergency Lawyers blamed the SAF, which did not comment; OHCHR documented at least 139 dead across the attack and wounded transported to Al-Muglad. Some reporting dates the attack to Oct 19.",
+    "sources": [
+      "UN OHCHR — https://news.un.org/en/story/2026/10/1168661",
+      "Arab News — https://www.arabnews.com/middle-east/drone-strikes-across-sudan-kill-more-than-100-3007193"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "ohchr-october-drone-casualty-surge-oct2026",
+    "name": "UN Rights Chief: Drone Strikes Killed 306 Civilians in 3 Weeks",
+    "lat": 46.2266,
+    "lon": 6.1404,
+    "type": "political",
+    "date": "2026-10-23T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "UN OHCHR",
+      "SAF",
+      "RSF"
+    ],
+    "target": "Drone warfare escalation across Kordofan, Darfur, Blue Nile, Khartoum",
+    "casualties": "At least 306 civilians killed, hundreds wounded (Oct 1–21)",
+    "description": "UN High Commissioner for Human Rights Volker Türk condemned an unprecedented surge in drone warfare across Sudan, reporting at least 306 civilians killed in the first three weeks of October 2026 alone. Both OHCHR and the Centre for Information Resilience noted that UAVs had become the leading cause of conflict-related civilian deaths, with SAF targeting markets and supply routes and RSF striking power and displacement infrastructure.",
+    "sources": [
+      "UN OHCHR — https://news.un.org/en/story/2026/10/1168661",
+      "Centre for Information Resilience — https://www.info-res.org/sudan-witness/reports/how-drone-strikes-are-killing-civilians-in-sudan/"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "nyala-tangooj-market-drone-strike-oct2026",
+    "name": "Drone Strike on Nyala Market Kills Dozens, Wounds Over 150",
+    "lat": 12.0489,
+    "lon": 24.8807,
+    "type": "airstrike",
+    "date": "2026-10-26T00:00:00Z",
+    "operation": "Darfur drone campaign",
+    "parties": [
+      "SAF (attributed)",
+      "RSF",
+      "Civilians"
+    ],
+    "target": "Tangooj market in Doumaya neighborhood and adjacent residential area, Nyala",
+    "casualties": "36 bodies received and 150+ wounded at MSF-supported hospital (Emergency Lawyers: 100+ killed)",
+    "description": "A drone strike attributed by MSF and local monitors to the Sudanese Armed Forces hit the crowded Tangooj market in RSF-held Nyala, followed by a second strike on a nearby residential area. MSF reported its supported Nyala Teaching Hospital received 36 bodies—including 21 in civilian clothes—and treated more than 150 wounded with severe burns and shrapnel wounds, while Emergency Lawyers put the total toll above 100.",
+    "sources": [
+      "Darfur24 — https://darfur24.com/en/2026/10/28/msf-reports-36-dead-in-nyala-market-strike/",
+      "Khaama Press — https://www.khaama.com/sudan-drone-strike-nyala-market/"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "saf-captures-al-khuwai-nov2026",
+    "name": "SAF and Darfur Allies Capture Al-Khuwai in West Kordofan",
+    "lat": 13.0879,
+    "lon": 29.2177,
+    "type": "ground",
+    "date": "2026-11-13T00:00:00Z",
+    "operation": "SAF Kordofan offensive",
+    "parties": [
+      "SAF",
+      "Darfur Joint Force",
+      "RSF"
+    ],
+    "target": "Al-Khuwai strategic town on the Western Salvation highway, West Kordofan",
+    "casualties": "Unknown",
+    "description": "The Sudanese Armed Forces and allied Darfur Joint Forces captured Al-Khuwai along the Western Salvation highway after taking Serif Ankoush in a multi-axis push west from El Obeid. It was the first major locality retaken by the army in West Kordofan since mid-2025, placing government forces roughly 60 km east of the RSF stronghold of En Nahud.",
+    "sources": [
+      "Sudan Tribune — https://sudantribune.com/article/321179",
+      "Radio Tamazuj — https://www.radiotamazuj.org/en/news/article/sudanese-army-allies-announce-recapture-of-key-west-kordofan-town"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "rsf-splmn-capture-bau-nov2026",
+    "name": "RSF and SPLM-N Alliance Seize Bau Headquarters in Blue Nile",
+    "lat": 11.3837,
+    "lon": 34.0845,
+    "type": "ground",
+    "date": "2026-11-20T00:00:00Z",
+    "operation": "RSF-SPLM-N Blue Nile offensive",
+    "parties": [
+      "RSF",
+      "SPLM-N (al-Hilu)",
+      "SAF"
+    ],
+    "target": "Bau locality headquarters and surrounding towns, Blue Nile State",
+    "casualties": "Unknown",
+    "description": "Between November 19 and 21, RSF and SPLM-N fighters under the TASIS alliance seized Bau locality headquarters roughly 70–75 km southwest of Ed Damazin after SAF units withdrew north. The advance brought frontlines within 40 km of the Blue Nile capital and drove cumulative displacement in the state past 257,000, according to IOM.",
+    "sources": [
+      "Sudan Tribune — https://sudantribune.com/article/321467",
+      "IOM — https://www.iom.int/news/over-257000-displaced-blue-nile-state-sudan-families-seek-safety"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "khartoum-omdurman-drone-raid-nov2026",
+    "name": "Dawn Drone Raid Hits Khartoum and Omdurman, Damages UN Building",
+    "lat": 15.5895,
+    "lon": 32.5532,
+    "type": "airstrike",
+    "date": "2026-11-22T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "RSF (alleged)",
+      "SAF",
+      "UN",
+      "Civilians"
+    ],
+    "target": "Khartoum International Airport, Wadi Sayyidna, residential zones, and UN facility",
+    "casualties": "At least 4 civilians killed, multiple injured",
+    "description": "Between roughly 2:00 a.m. and 4:30 a.m. local time (00:00–02:30 UTC), a swarm of drones struck Khartoum and Omdurman as SAF air defenses engaged targets near Khartoum International Airport and Wadi Sayyidna. At least four civilians were killed—including members of one family in Omdurman and a child in Jebel Aulia—and a UN building with staff inside was damaged; a Sudanese military source alleged the drones launched from Bahir Dar, Ethiopia, which Addis Ababa denied.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/11/22/rsf-drones-kill-four-in-khartoum",
+      "Sudan Tribune — https://sudantribune.com/article/321547"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "rsf-counterintel-chief-defects-nov2026",
+    "name": "RSF Counterintelligence Chief Al-Tayeb Jabara Defects to Army",
+    "lat": 15.5007,
+    "lon": 32.5599,
+    "type": "political",
+    "date": "2026-11-24T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "RSF",
+      "SAF"
+    ],
+    "target": "RSF senior intelligence and command cohesion",
+    "casualties": "None reported",
+    "description": "RSF Director of Counterintelligence Al-Tayeb Jabara, a former aide in Hemedti's executive office, announced his defection to the Sudanese Armed Forces in a video statement. His departure capped an accelerating autumn wave of senior RSF defections—including Administration Chief of Staff Maj. Gen. Ammar Mohamed Zain Rabah and Darfur field commanders—citing Dagalo family domination and civilian atrocities.",
+    "sources": [
+      "Anadolu Agency — https://aa.com.tr/en/middle-east/rsf-counterintelligence-chief-defects-to-sudanese-army/4135833",
+      "Addis Standard — https://addisstandard.com/brief/n-61658/"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "damazin-roseires-dam-drone-strikes-nov2026",
+    "name": "RSF Drones Strike Roseires Dam Power Grid and Ed Damazin",
+    "lat": 11.7986,
+    "lon": 34.3886,
+    "type": "airstrike",
+    "date": "2026-11-24T00:00:00Z",
+    "operation": "RSF-SPLM-N Blue Nile offensive",
+    "parties": [
+      "RSF",
+      "SPLM-N (al-Hilu)",
+      "Civilians"
+    ],
+    "target": "Roseires Dam transmission station, power plant, and Ed Damazin residential areas",
+    "casualties": "18–19 civilians killed, dozens wounded",
+    "description": "Over November 24–25, a coordinated wave of drones attributed by Emergency Lawyers and local monitors to the RSF and allies hit the Roseires Dam transmission station, local power plant, and residential areas in Ed Damazin. The strikes killed at least 18 to 19 civilians—including women and children—and severely disrupted electricity across Blue Nile State and the wider national grid.",
+    "sources": [
+      "Sudan Tribune — https://sudantribune.com/article/321634",
+      "Dabanga Sudan — https://www.dabangasudan.org/en/all-news/article/sudan-war-escalates-in-blue-nile-at-least-18-civilians-killed-in-latest-drone-strikes"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "uae-withdraws-sudan-quad-dec2026",
+    "name": "UAE Withdraws From Sudan Quad Mediation Mechanism",
+    "lat": 24.4539,
+    "lon": 54.3773,
+    "type": "political",
+    "date": "2026-12-02T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "United Arab Emirates",
+      "United States",
+      "Saudi Arabia",
+      "Egypt",
+      "Sudan (SAF government)"
+    ],
+    "target": "Sudan Quad mediation framework",
+    "casualties": "None reported",
+    "description": "The United Arab Emirates announced its immediate withdrawal from the Sudan Quad (US, Saudi Arabia, Egypt, UAE), citing lack of consensus behind its push for an unconditional ceasefire and civilian transition. Port Sudan welcomed the exit after long boycotting Quad talks over Abu Dhabi's alleged RSF backing; on the same day, the 20-nation Like-Minded Group met in Cairo to seek a humanitarian truce.",
+    "sources": [
+      "Sudan Tribune — https://sudantribune.com/article/321896",
+      "EU External Action Service — https://www.eeas.europa.eu/delegations/sudan/ambassadors-and-heads-mission-sudan-convene-minded-group-meeting-cairo_en"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "un-guterres-famine-flashing-red-dec2026",
+    "name": "UN Chief Warns Sudan Famine Signs Are 'Flashing Red'",
+    "lat": 40.7489,
+    "lon": -73.968,
+    "type": "economic",
+    "date": "2026-12-02T00:00:00Z",
+    "operation": "Humanitarian",
+    "parties": [
+      "United Nations",
+      "WFP",
+      "Civilians"
+    ],
+    "target": "Sudan nationwide food security (19.5–21 million acutely food insecure)",
+    "casualties": "Unknown",
+    "description": "UN Secretary-General António Guterres warned at UN Headquarters that famine indicators in Sudan were 'flashing red' as 19.5 to 21 million people faced acute food insecurity and 14 areas stood at active famine risk. Funding shortfalls forced WFP cutbacks while inflation and fuel shortages shuttered most community charity kitchens in Khartoum and Omdurman.",
+    "sources": [
+      "UN News — https://www.un.org/en/horn-africa-%E2%80%98famine-never-inevitable%E2%80%99-guterres-calls-immediate-action-save-lives",
+      "Sudan Tribune — https://sudantribune.com/article/321506"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "nyala-care-un-guesthouse-drone-strike-dec2026",
+    "name": "Overnight Drone Strike Hits CARE and UN Guesthouse in Nyala",
+    "lat": 12.055,
+    "lon": 24.885,
+    "type": "airstrike",
+    "date": "2026-12-03T00:00:00Z",
+    "operation": "Darfur drone campaign",
+    "parties": [
+      "Unattributed drone operator",
+      "CARE International",
+      "United Nations",
+      "World Vision"
+    ],
+    "target": "Marked CARE International compound and UN guesthouse, Al-Mazad neighborhood, Nyala",
+    "casualties": "None reported inside compound (heavy structural damage)",
+    "description": "At roughly 2:00 a.m. local time (00:00 UTC), a drone directly struck the clearly marked CARE International compound in Nyala's Al-Mazad neighborhood, which housed UN personnel including the UN Deputy Humanitarian Coordinator, while also damaging a World Vision compound 50 meters away. No aid staff were physically injured, but the strike wrecked medical and nutrition storage facilities and drew sharp condemnation from UN Secretary-General Guterres and UN relief chief Tom Fletcher.",
+    "sources": [
+      "CARE International — https://www.care.org/media-and-press/direct-drone-strike-on-care-sudan-office-in-nyala-south-darfur/",
+      "UN — https://press.un.org/en/2026/sgsm23402.doc.htm",
+      "The Defense Post — https://thedefensepost.com/2026/12/04/drone-strike-aid-workers-sudan/"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "saf-allies-capture-madim-dec2026",
+    "name": "SAF and Sudan Shield Forces Capture Madim in Blue Nile",
+    "lat": 11.55,
+    "lon": 33.72,
+    "type": "ground",
+    "date": "2026-12-03T00:00:00Z",
+    "operation": "SAF Blue Nile counter-offensive",
+    "parties": [
+      "SAF",
+      "Sudan Shield Forces",
+      "RSF",
+      "SPLM-N (al-Hilu)"
+    ],
+    "target": "Madim al-Jabal area, Bau district, Blue Nile State",
+    "casualties": "Unknown",
+    "description": "Between December 2 and 4, the Sudanese Armed Forces and allied Sudan Shield Forces under Abu Aqla Keikel captured the strategic area of Madim (Madim al-Jabal) in Bau district, roughly 75 km west of Ed Damazin. The advance pushed back RSF and SPLM-N units to secure the western approaches to Blue Nile's regional capital. Approximate coordinates.",
+    "sources": [
+      "Sudan Tribune — https://sudantribune.com/article/321980",
+      "Anadolu Agency — https://www.aa.com.tr/en/middle-east/sudanese-army-captures-key-area-in-blue-nile-state/4146048"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "hrw-uae-colombian-mercenaries-dec2026",
+    "name": "HRW Accuses UAE of Training Mercenaries and Directing RSF Ops",
+    "lat": 24.4667,
+    "lon": 54.3667,
+    "type": "political",
+    "date": "2026-12-07T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Human Rights Watch",
+      "United Arab Emirates",
+      "RSF",
+      "Colombian mercenaries"
+    ],
+    "target": "Alleged UAE military training and operational direction of RSF and foreign contractors",
+    "casualties": "None reported",
+    "description": "Human Rights Watch published an investigative report accusing Emirati authorities of training Colombian private military contractors and RSF fighters at bases inside the UAE before deploying them to Sudan, and of guiding tactical drone flights and targeting. The UAE rejected the allegations, denying any weapons transfers, mercenary facilitation, or operational support to either warring party.",
+    "sources": [
+      "Human Rights Watch — https://www.hrw.org/news/2026/12/07/sudan-uae-trained-instructed-colombian-and-rsf-fighters",
+      "Washington Post — https://www.washingtonpost.com/world/2026/12/07/sudan-war-rsf-colombia-mercenaries-uae/f2d93e08-f22f-11f1-86fa-1c77a3d526b5_story.html"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "egypt-warns-over-sudan-ethiopia-border-dec2026",
+    "name": "Egypt Issues Red-Line Warning Over Sudan–Ethiopia Border Buildup",
+    "lat": 14.0349,
+    "lon": 35.3834,
+    "type": "political",
+    "date": "2026-12-07T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "Egypt",
+      "Sudan (SAF)",
+      "Ethiopia",
+      "RSF"
+    ],
+    "target": "Gedaref and Al-Fashaga eastern border frontier",
+    "casualties": "None reported",
+    "description": "Egyptian Foreign Minister Badr Abdelatty convened urgent briefings with UN Security Council ambassadors and African Union representatives in Cairo, warning against threats to Sudan's eastern frontier and state institutions. The intervention followed SAF 2nd Infantry Division reinforcements to Al-Fashaga and Gedaref over alleged RSF staging across the Ethiopian border near Metema and Gondar, which Ethiopia denies.",
+    "sources": [
+      "Sudan Tribune — https://sudantribune.com/article/322108",
+      "Addis Standard — https://addisstandard.com/sudans-gedaref-governor-warns-of-possible-attack-on-border-town-gallabat-amhara-fano-flags-rsf-camps-in-ethiopia/"
+    ],
+    "theater": "sudan"
+  },
+  {
+    "id": "saf-retakes-abu-zaeima-dec2026",
+    "name": "SAF and Allies Retake Abu Zaeima in North Kordofan",
+    "lat": 14.5788,
+    "lon": 28.395,
+    "type": "ground",
+    "date": "2026-12-08T00:00:00Z",
+    "operation": "SAF Kordofan offensive",
+    "parties": [
+      "SAF",
+      "Darfur Joint Force",
+      "RSF"
+    ],
+    "target": "Abu Zaeima, Sodari district, North Kordofan",
+    "casualties": "Unknown",
+    "description": "Sudanese army and allied forces retook Abu Zaeima in North Kordofan's Sodari district northwest of El Obeid on December 8–9, releasing footage showing seized positions and claiming heavy RSF equipment losses. The gain extended the army's westward clearance operations across Kordofan as SAF chief Burhan ruled out peace talks short of RSF disarmament.",
+    "sources": [
+      "Anadolu Agency — https://www.aa.com.tr/en/africa/sudanese-army-retakes-area-in-north-kordofan-from-rsf-military-sources/4152541",
+      "Sudan Tribune — https://sudantribune.com/article/322117"
     ],
     "theater": "sudan"
   }

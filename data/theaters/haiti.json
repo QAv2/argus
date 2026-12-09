@@ -1,0 +1,239 @@
+[
+  {
+    "id": "viv-ansanm-port-au-prince-offensive-2024",
+    "name": "Viv Ansanm gang coalition launches Port-au-Prince offensive",
+    "lat": 18.5392,
+    "lon": -72.3364,
+    "type": "ground",
+    "date": "2024-02-29T00:00:00Z",
+    "operation": "Viv Ansanm offensive",
+    "parties": [
+      "Viv Ansanm gang coalition",
+      "Haitian National Police (PNH)"
+    ],
+    "target": "Prisons, police stations, and airport in Port-au-Prince",
+    "casualties": "Hundreds killed across spring 2024 offensive",
+    "description": "Rival Haitian gangs unified under the Viv Ansanm banner launched coordinated assaults across Port-au-Prince, storming major prisons, burning police stations, and shutting down Toussaint Louverture International Airport. The offensive forced Prime Minister Ariel Henry to resign and cemented gang territorial control over most of the capital.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/Territory_of_Viv_Ansanm"
+    ],
+    "theater": "haiti"
+  },
+  {
+    "id": "kenya-mss-mission-arrives-jun2024",
+    "name": "First Kenyan MSS security contingent deploys to Port-au-Prince",
+    "lat": 18.58,
+    "lon": -72.2925,
+    "type": "ground",
+    "date": "2024-06-25T00:00:00Z",
+    "operation": "Multinational Security Support (MSS) Mission",
+    "parties": [
+      "Kenya (MSS)",
+      "Haitian National Police (PNH)",
+      "Viv Ansanm gang coalition"
+    ],
+    "target": "Port-au-Prince security corridors",
+    "casualties": "None reported",
+    "description": "The initial contingent of Kenyan police officers under the UN-authorized Multinational Security Support (MSS) mission arrived in Port-au-Prince to back the Haitian National Police against armed gangs. Chronic underfunding and troop shortfalls prevented the MSS from rolling back gang control, setting the stage for its replacement by the Gang Suppression Force in 2025.",
+    "sources": [
+      "Global Initiative — https://globalinitiative.net/analysis/lessons-from-the-gang-suppression-force-in-haiti/",
+      "Capital FM — https://capitalfm.africa/kenya-led-haiti-security-mission-recaptures-key-gang-stronghold-in-night-raid/"
+    ],
+    "theater": "haiti"
+  },
+  {
+    "id": "unsc-res-2793-gsf-authorized-sep2025",
+    "name": "UNSC Res. 2793 creates 5,500-strong Gang Suppression Force",
+    "lat": 40.7489,
+    "lon": -73.968,
+    "type": "political",
+    "date": "2025-09-30T00:00:00Z",
+    "operation": "Gang Suppression Force (GSF)",
+    "parties": [
+      "United Nations Security Council",
+      "Government of Haiti"
+    ],
+    "target": "Multinational security mandate in Haiti",
+    "casualties": "None reported",
+    "description": "The UN Security Council adopted Resolution 2793 transitioning the stalled MSS mission into the Gang Suppression Force (GSF) with an authorized ceiling of 5,500 personnel and creating the UN Support Office in Haiti (UNSOH). Actual deployment remained far below full strength through late 2026.",
+    "sources": [
+      "Security Council Report — https://www.securitycouncilreport.org/monthly-forecast/2026-09/haiti-36.php",
+      "Global Initiative — https://globalinitiative.net/analysis/lessons-from-the-gang-suppression-force-in-haiti/"
+    ],
+    "theater": "haiti"
+  },
+  {
+    "id": "viv-ansanm-kenscoff-massacre-aug2026",
+    "name": "Viv Ansanm raid on Kenscoff kills 47+ and abducts 50+",
+    "lat": 18.4472,
+    "lon": -72.2839,
+    "type": "ground",
+    "date": "2026-08-23T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Viv Ansanm gang coalition",
+      "Civilians (Kenscoff)"
+    ],
+    "target": "Farming commune of Kenscoff overlooking Port-au-Prince",
+    "casualties": "At least 47 killed, 50+ abducted (UN figures)",
+    "description": "Viv Ansanm fighters raided the upland farming commune of Kenscoff overnight on August 23–24, killing at least 47 civilians—including dozens sheltering in a church—and abducting more than 50 residents. The massacre underscored gang expansion into Port-au-Prince's southern approaches as 2026 casualties topped 5,700 killed or wounded by September.",
+    "sources": [
+      "ACLED — https://acleddata.com/expert-comment/haitis-kenscoff-remains-target-deadly-attacks-why-does-continue-happen",
+      "Al Jazeera — https://www.aljazeera.com/news/2026/8/24/violence-flares-in-haiti-as-gang-attack-kills-30-people"
+    ],
+    "theater": "haiti"
+  },
+  {
+    "id": "unsc-res-2829-extends-gsf-sep2026",
+    "name": "UNSC Res. 2829 extends Gang Suppression Force six months",
+    "lat": 40.7489,
+    "lon": -73.968,
+    "type": "political",
+    "date": "2026-09-29T00:00:00Z",
+    "operation": "Gang Suppression Force (GSF)",
+    "parties": [
+      "United Nations Security Council",
+      "Gang Suppression Force (GSF)",
+      "Government of Haiti"
+    ],
+    "target": "GSF mandate through March 31, 2027",
+    "casualties": "None reported",
+    "description": "The UN Security Council adopted Resolution 2829 renewing the Gang Suppression Force mandate for six months through March 31, 2027. At the time of renewal, the GSF had deployed only about 1,500 of its 5,500 authorized personnel.",
+    "sources": [
+      "UN Press — https://press.un.org/en/2026/sc16466.doc.htm",
+      "Global Initiative — https://globalinitiative.net/analysis/lessons-from-the-gang-suppression-force-in-haiti/"
+    ],
+    "theater": "haiti"
+  },
+  {
+    "id": "croix-des-bouquets-salvadoran-ambush-oct2026",
+    "name": "Gangs ambush armored vehicle, kidnap four Salvadoran technicians",
+    "lat": 18.5768,
+    "lon": -72.2263,
+    "type": "ground",
+    "date": "2026-10-18T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Haitian gangs",
+      "El Salvador Armed Forces (GSF contingent)"
+    ],
+    "target": "GSF armored vehicle in Croix-des-Bouquets",
+    "casualties": "4 Salvadoran military aviation technicians abducted",
+    "description": "Armed gang fighters ambushed an armored vehicle in Croix-des-Bouquets northeast of Port-au-Prince and abducted four Salvadoran military aviation technicians serving with the Gang Suppression Force. The kidnapping triggered an international crisis and directly precipitated El Salvador's unilateral military intervention in Haiti.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/2026_Croix-des-Bouquets_kidnapping",
+      "International Crisis Group — https://www.crisisgroup.org/sites/default/files/crisiswatch/crisiswatch-october-2026-global-overview.pdf"
+    ],
+    "theater": "haiti"
+  },
+  {
+    "id": "el-salvador-troop-surge-haiti-oct2026",
+    "name": "El Salvador deploys 2,000–2,500 troops independently to Haiti",
+    "lat": 18.58,
+    "lon": -72.2925,
+    "type": "ground",
+    "date": "2026-10-21T00:00:00Z",
+    "operation": "Salvadoran military intervention in Haiti",
+    "parties": [
+      "El Salvador Armed Forces",
+      "Government of Haiti",
+      "Viv Ansanm gang coalition"
+    ],
+    "target": "Gang strongholds in metropolitan Port-au-Prince",
+    "casualties": "None reported",
+    "description": "Following the Croix-des-Bouquets kidnapping, Salvadoran President Nayib Bukele began deploying 2,000 to 2,500 troops with air support, drones, and tactical equipment to Haiti under independent Salvadoran command. The surge transformed the stalled UN-backed policing effort into an expeditionary urban military campaign alongside Haitian forces.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/Salvadoran_military_intervention_in_Haiti",
+      "ACLED — https://acleddata.com/expert-comment/el-salvadors-military-deployment-haiti-boosting-anti-gang-efforts"
+    ],
+    "theater": "haiti"
+  },
+  {
+    "id": "cep-postpones-haiti-elections-oct2026",
+    "name": "Haiti CEP postpones Dec. 13 elections to July 18, 2027",
+    "lat": 18.5392,
+    "lon": -72.3364,
+    "type": "political",
+    "date": "2026-10-28T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Provisional Electoral Council (CEP)",
+      "Government of Haiti"
+    ],
+    "target": "2026 Haitian national elections",
+    "casualties": "None reported",
+    "description": "Haiti's Provisional Electoral Council published a revised calendar postponing the first round of presidential and legislative elections from December 13, 2026 to July 18, 2027, with a runoff set for October 4, 2027. Gang territorial control and mass displacement left key communes without functioning voter registration sites.",
+    "sources": [
+      "International IDEA — https://www.idea.int/democracytracker/report/haiti/october-2026",
+      "Global Initiative — https://globalinitiative.net/analysis/lessons-from-the-gang-suppression-force-in-haiti/"
+    ],
+    "theater": "haiti"
+  },
+  {
+    "id": "salvadoran-pnh-recapture-sylvio-cator-nov2026",
+    "name": "Salvadoran troops and PNH recapture Sylvio Cator Stadium",
+    "lat": 18.5356,
+    "lon": -72.3422,
+    "type": "ground",
+    "date": "2026-11-12T00:00:00Z",
+    "operation": "Salvadoran military intervention in Haiti",
+    "parties": [
+      "El Salvador Armed Forces",
+      "Haitian National Police (PNH)",
+      "5 Second / Viv Ansanm gangs"
+    ],
+    "target": "Sylvio Cator National Stadium, downtown Port-au-Prince",
+    "casualties": "Unknown",
+    "description": "Salvadoran military units backed by the Haitian National Police retook the Sylvio Cator National Stadium and surrounding downtown blocks after roughly two years of gang occupation. Salvadoran forces converted the stadium into a forward operational base to push deeper into gang-held central Port-au-Prince.",
+    "sources": [
+      "Le Nouvelliste — https://lenouvelliste.com/en/article/273831/salvadoran-soldiers-take-position-at-the-sylvio-cator-stadium",
+      "El Salvador in English — https://elsalvadorinenglish.com/2026/11/12/salvadoran-forces-secure-strategic-position-at-haitis-sylvio-cator-stadium-after-two-years-of-gang-control/"
+    ],
+    "theater": "haiti"
+  },
+  {
+    "id": "bukele-ultimatum-haiti-gangs-nov2026",
+    "name": "Bukele issues public ultimatum to Haitian gangs over hostages",
+    "lat": 13.6929,
+    "lon": -89.2182,
+    "type": "political",
+    "date": "2026-11-29T00:00:00Z",
+    "operation": "Salvadoran military intervention in Haiti",
+    "parties": [
+      "Government of El Salvador",
+      "Viv Ansanm gang coalition"
+    ],
+    "target": "Haitian gang leadership",
+    "casualties": "None reported",
+    "description": "Salvadoran President Nayib Bukele issued a public ultimatum demanding that Haitian gangs surrender, disband, and return the four abducted Salvadoran technicians alive in exchange for a Salvadoran withdrawal. Warning that refusal meant 'what comes next won't be pretty,' the statement foreshadowed an immediate escalation in joint offensive operations.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender"
+    ],
+    "theater": "haiti"
+  },
+  {
+    "id": "carrefour-amphibious-assault-dec2026",
+    "name": "Joint amphibious assault recaptures Carrefour base and power plant",
+    "lat": 18.5344,
+    "lon": -72.3935,
+    "type": "ground",
+    "date": "2026-12-03T00:00:00Z",
+    "operation": "Salvadoran military intervention in Haiti",
+    "parties": [
+      "El Salvador Armed Forces",
+      "Haitian National Police (PNH)",
+      "Haitian Coast Guard",
+      "Vectus Global",
+      "Viv Ansanm gang coalition"
+    ],
+    "target": "Admiral Killick Coast Guard HQ and power plant, Carrefour",
+    "casualties": "Unknown",
+    "description": "Salvadoran troops, Haitian National Police, the Haitian Coast Guard, and private contractors launched a seaborne and helicopter-supported assault on December 2–3 into gang-held Carrefour southwest of Port-au-Prince. Joint forces recaptured the Admiral Killick Coast Guard headquarters and a vital power facility, reopening contested ground along the strategic highway to southern Haiti.",
+    "sources": [
+      "Los Angeles Times — https://www.latimes.com/world-nation/story/2026-12-03/forces-snatch-critical-territory-back-from-haitian-gangs-as-many-celebrate",
+      "The Defense Post — https://thedefensepost.com/2026/12/04/el-salvador-haiti-power-plant/",
+      "South China Morning Post — https://www.scmp.com/news/world/americas/article/3376795/forces-secure-key-base-and-power-facility-gangs-near-haitis-capital"
+    ],
+    "theater": "haiti"
+  }
+]

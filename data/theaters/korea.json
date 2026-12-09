@@ -1,0 +1,1386 @@
+[
+  {
+    "id": "dprk-irbm-marv-jan-2024",
+    "name": "North Korea IRBM Test with Maneuverable Reentry Vehicle",
+    "lat": 39.224,
+    "lon": 125.67,
+    "type": "missile",
+    "theater": "korea",
+    "date": "2024-01-14T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "East Sea / Sea of Japan splash zone",
+    "casualties": "None",
+    "description": "North Korea launched a solid-fuel IRBM fitted with a maneuverable reentry vehicle from the Sunan area near Pyongyang, traveling approximately 1,000 km.",
+    "sources": [
+      "38 North",
+      "CBS News",
+      "South Korea JCS"
+    ]
+  },
+  {
+    "id": "dprk-pulhwasal-slcm-jan-2024",
+    "name": "Pulhwasal-3-31 Submarine-Launched Cruise Missile Tests",
+    "lat": 39.996,
+    "lon": 128.195,
+    "type": "naval",
+    "theater": "korea",
+    "date": "2024-01-28T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "Island target in East Sea",
+    "casualties": "None",
+    "description": "North Korea conducted two test launches of the Pulhwasal-3-31 submarine-launched strategic cruise missile from a submarine off Sinpo Naval Base.",
+    "sources": [
+      "KCNA via Al Jazeera",
+      "USNI News",
+      "NBC News"
+    ]
+  },
+  {
+    "id": "freedom-shield-24",
+    "name": "Freedom Shield 2024 Exercise",
+    "lat": 36.967,
+    "lon": 127.033,
+    "type": "ground",
+    "theater": "korea",
+    "date": "2024-03-04T00:00:00Z",
+    "operation": "Freedom Shield 24",
+    "parties": [
+      "United States",
+      "Republic of Korea"
+    ],
+    "target": "N/A — joint training exercise",
+    "casualties": "None",
+    "description": "The US and ROK conducted the annual 11-day Freedom Shield exercise, for the first time rehearsing responses to a hypothetical North Korean nuclear strike.",
+    "sources": [
+      "USFK Press Release",
+      "U.S. Army",
+      "Indo-Pacific Defense Forum"
+    ]
+  },
+  {
+    "id": "dprk-hwasong16b-hypersonic-apr-2024",
+    "name": "Hwasong-16B Hypersonic IRBM Test",
+    "lat": 39.034,
+    "lon": 125.754,
+    "type": "missile",
+    "theater": "korea",
+    "date": "2024-04-02T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "East Sea target at 1,000 km range",
+    "casualties": "None",
+    "description": "North Korea test-launched the Hwasong-16B, its first solid-fueled IRBM equipped with a hypersonic glide vehicle, reaching peaks of 101.1 km and 72.3 km altitude.",
+    "sources": [
+      "38 North",
+      "CSIS Missile Threat",
+      "KCNA via Al Jazeera"
+    ]
+  },
+  {
+    "id": "dprk-satellite-fail-may-2024",
+    "name": "Failed Malligyong-1-1 Spy Satellite Launch",
+    "lat": 39.66,
+    "lon": 124.705,
+    "type": "missile",
+    "theater": "korea",
+    "date": "2024-05-27T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "Low Earth Orbit",
+    "casualties": "None",
+    "description": "A new-type rocket carrying the Malligyong-1-1 spy satellite launched from Sohae but exploded shortly after liftoff. North Korea's fourth satellite attempt after one success in November 2023.",
+    "sources": [
+      "38 North",
+      "Korea Times",
+      "Al Jazeera"
+    ]
+  },
+  {
+    "id": "dprk-trash-balloon-campaign",
+    "name": "North Korea Trash Balloon Campaign Begins",
+    "lat": 37.97,
+    "lon": 126.68,
+    "type": "ground",
+    "theater": "korea",
+    "date": "2024-05-28T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK",
+      "Republic of Korea"
+    ],
+    "target": "South Korean territory south of DMZ",
+    "casualties": "None",
+    "description": "North Korea launched 260 balloons carrying feces, garbage, and waste batteries across the DMZ. Over the summer, approximately 2,000 trash-filled balloons were sent as retaliation for anti-DPRK leaflets.",
+    "sources": [
+      "NPR",
+      "Al Jazeera",
+      "NBC News",
+      "CSIS Analysis"
+    ]
+  },
+  {
+    "id": "dprk-gps-spoofing-may-2024",
+    "name": "North Korea GPS Spoofing Campaign",
+    "lat": 37.8,
+    "lon": 126.3,
+    "type": "cyber",
+    "theater": "korea",
+    "date": "2024-05-29T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "South Korean civilian aircraft and maritime vessels",
+    "casualties": "None",
+    "description": "North Korea conducted GPS spoofing operations near the border, disrupting navigation for 201 aircraft and 731 ships by feeding false position data to approaching aircraft.",
+    "sources": [
+      "GPS World",
+      "VOA News",
+      "Korea Times"
+    ]
+  },
+  {
+    "id": "rok-loudspeaker-restart-jun-2024",
+    "name": "South Korea Resumes DMZ Loudspeaker Broadcasts",
+    "lat": 37.956,
+    "lon": 126.677,
+    "type": "political",
+    "theater": "korea",
+    "date": "2024-06-09T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Republic of Korea",
+      "DPRK"
+    ],
+    "target": "North Korean populations along DMZ",
+    "casualties": "None",
+    "description": "South Korea redeployed loudspeakers along the DMZ for the first time in six years, broadcasting anti-DPRK propaganda and K-pop in response to the trash balloon campaign.",
+    "sources": [
+      "NPR",
+      "PBS News",
+      "NBC News",
+      "Stars and Stripes"
+    ]
+  },
+  {
+    "id": "freedom-edge-inaugural-jun-2024",
+    "name": "Inaugural Freedom Edge Trilateral Exercise",
+    "lat": 35.1,
+    "lon": 129.04,
+    "type": "naval",
+    "theater": "korea",
+    "date": "2024-06-27T00:00:00Z",
+    "operation": "Freedom Edge",
+    "parties": [
+      "United States",
+      "Republic of Korea",
+      "Japan"
+    ],
+    "target": "N/A — trilateral training exercise",
+    "casualties": "None",
+    "description": "The US, ROK, and Japan conducted the first-ever Freedom Edge exercise involving the USS Theodore Roosevelt carrier strike group, creating a new framework for trilateral security cooperation.",
+    "sources": [
+      "U.S. Navy",
+      "USNI News",
+      "U.S. Indo-Pacific Command"
+    ]
+  },
+  {
+    "id": "dprk-nuclear-law-sep-2024",
+    "name": "North Korea Enacts Updated Nuclear Doctrine Law",
+    "lat": 39.02,
+    "lon": 125.753,
+    "type": "political",
+    "theater": "korea",
+    "date": "2024-09-09T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "N/A — legal/doctrinal change",
+    "casualties": "None",
+    "description": "Kim Jong Un declared DPRK's nuclear status 'irreversible,' authorizing preemptive nuclear strikes and mandating automatic launch if leadership command-and-control is threatened.",
+    "sources": [
+      "Arms Control Association",
+      "VOA News",
+      "CSIS Analysis"
+    ]
+  },
+  {
+    "id": "dprk-road-demolition-oct-2024",
+    "name": "North Korea Demolishes Inter-Korean Roads and Railways",
+    "lat": 37.93,
+    "lon": 126.68,
+    "type": "ground",
+    "theater": "korea",
+    "date": "2024-10-15T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "Gyeongui and Donghae inter-Korean road and rail links",
+    "casualties": "None",
+    "description": "The KPA detonated 60-meter stretches of both inter-Korean roads and rail lines just 10 meters north of the MDL, symbolizing the declaration that North and South are 'two hostile countries at war.'",
+    "sources": [
+      "NPR",
+      "CNN",
+      "NBC News",
+      "Al Jazeera"
+    ]
+  },
+  {
+    "id": "dprk-troops-kursk-oct-2024",
+    "name": "DPRK Troops Deploy to Russian Kursk Front",
+    "lat": 51.737,
+    "lon": 36.187,
+    "type": "ground",
+    "theater": "korea",
+    "date": "2024-10-25T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK",
+      "Russian Federation"
+    ],
+    "target": "Ukrainian forces in Kursk Oblast",
+    "casualties": "~4,700 DPRK casualties incl. ~600 killed by Apr 2025 (ROK NIS); 7,000+ by Jun 2026 (Ukraine HUR estimate)",
+    "description": "Approximately 10,000-12,000 North Korean soldiers deployed to Russia's Kursk Oblast to fight against Ukrainian forces. NATO confirmed the deployment on October 28.",
+    "sources": [
+      "NATO Secretary General",
+      "CNN",
+      "Foreign Policy",
+      "NPR"
+    ]
+  },
+  {
+    "id": "dprk-hwasong19-icbm-oct-2024",
+    "name": "Hwasong-19 Solid-Fuel ICBM First Test",
+    "lat": 39.224,
+    "lon": 125.67,
+    "type": "missile",
+    "theater": "korea",
+    "date": "2024-10-31T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "Sea of Japan west of Okushiri Island",
+    "casualties": "None",
+    "description": "The Hwasong-19 flew 85.93 minutes to 7,687.5 km altitude — the longest flight for any DPRK ICBM. Likely intended for MIRV capability.",
+    "sources": [
+      "38 North",
+      "CSIS Missile Threat",
+      "CNN",
+      "Arms Control Association"
+    ]
+  },
+  {
+    "id": "rok-martial-law-crisis-dec-2024",
+    "name": "South Korea Martial Law Crisis and Presidential Impeachment",
+    "lat": 37.567,
+    "lon": 126.978,
+    "type": "political",
+    "theater": "korea",
+    "date": "2024-12-03T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Republic of Korea"
+    ],
+    "target": "N/A — domestic political crisis",
+    "casualties": "None",
+    "description": "President Yoon declared martial law at 22:27, but 190 legislators unanimously lifted it by 01:02. Yoon was impeached December 14 and removed April 4, 2025 — the most severe political disruption since democratization.",
+    "sources": [
+      "Washington Post",
+      "Human Rights Watch",
+      "NBC News"
+    ],
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/4_December_National_Assembly_2.jpg/960px-4_December_National_Assembly_2.jpg"
+  },
+  {
+    "id": "lazarus-bybit-heist-feb-2025",
+    "name": "Lazarus Group Bybit $1.5 Billion Cryptocurrency Theft",
+    "lat": 39.034,
+    "lon": 125.754,
+    "type": "cyber",
+    "theater": "korea",
+    "date": "2025-02-21T00:00:00Z",
+    "operation": "TraderTraitor",
+    "parties": [
+      "DPRK Lazarus Group"
+    ],
+    "target": "Bybit cryptocurrency exchange",
+    "casualties": "None — $1.5 billion in Ethereum stolen",
+    "description": "North Korea's Lazarus Group executed the largest cryptocurrency theft in history via a supply chain compromise. DPRK has stolen over $5 billion in crypto since 2017.",
+    "sources": [
+      "FBI",
+      "Bleeping Computer",
+      "TRM Labs",
+      "Wilson Center"
+    ]
+  },
+  {
+    "id": "freedom-shield-25",
+    "name": "Freedom Shield 2025 Exercise",
+    "lat": 36.967,
+    "lon": 127.033,
+    "type": "ground",
+    "theater": "korea",
+    "date": "2025-03-03T00:00:00Z",
+    "operation": "Freedom Shield 25",
+    "parties": [
+      "United States",
+      "Republic of Korea"
+    ],
+    "target": "N/A — joint training exercise",
+    "casualties": "None",
+    "description": "Annual exercise tested upgraded responses to DPRK nuclear threats including drones, GPS jamming, and cyberattack scenarios amid South Korea's political instability.",
+    "sources": [
+      "U.S. Army Eighth Army",
+      "Stars and Stripes",
+      "USFK"
+    ]
+  },
+  {
+    "id": "dprk-choe-hyon-destroyer-launch-apr-2025",
+    "name": "Choe Hyon 5,000-ton Destroyer Launched at Nampo",
+    "lat": 38.7333,
+    "lon": 125.4,
+    "type": "naval",
+    "date": "2025-04-25T00:00:00Z",
+    "operation": "Naval modernization",
+    "parties": [
+      "North Korea"
+    ],
+    "target": "Korean People's Navy first modern destroyer",
+    "casualties": "N/A",
+    "description": "Kim Jong Un attended the launch of the Choe Hyon, the KPN's first 5,000-ton destroyer, at Nampo shipyard, and oversaw test-firings of its cruise and anti-air missiles days later. Its Russian-pattern sensors and CIWS pointed to Moscow's technical assistance.",
+    "sources": [
+      "KCNA",
+      "Yonhap",
+      "NK News",
+      "38 North"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-haekpangasoe-nuclear-drill-may-2025",
+    "name": "DPRK 'Nuclear Trigger' Tactical Nuclear Strike Drill",
+    "lat": 39.154,
+    "lon": 127.446,
+    "type": "missile",
+    "theater": "korea",
+    "date": "2025-05-08T00:00:00Z",
+    "operation": "Haekpangasoe (Nuclear Trigger)",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "Simulated US and ROK forces",
+    "casualties": "None",
+    "description": "Kim Jong Un oversaw a 'joint striking drill' using the national combined nuclear weapons management system, launching KN-25 rockets and at least one SRBM from Wonsan.",
+    "sources": [
+      "PBS News",
+      "NBC News",
+      "Euronews"
+    ]
+  },
+  {
+    "id": "dprk-destroyer-capsize-chongjin-may-2025",
+    "name": "Second Destroyer Capsizes at Chongjin Launch",
+    "lat": 41.7833,
+    "lon": 129.7833,
+    "type": "naval",
+    "date": "2025-05-21T00:00:00Z",
+    "operation": "Naval modernization",
+    "parties": [
+      "North Korea"
+    ],
+    "target": "Second 5,000-ton destroyer (later named Kang Kon)",
+    "casualties": "None reported; officials arrested",
+    "description": "The KPN's second 5,000-ton destroyer capsized during a side-launch at Chongjin in front of Kim Jong Un, who called it a 'criminal act'. The hull was righted within weeks and relaunched at Rajin in June 2025 as the Kang Kon.",
+    "sources": [
+      "KCNA",
+      "Reuters",
+      "38 North (satellite imagery)"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "rok-lee-jae-myung-elected-jun-2025",
+    "name": "Lee Jae-myung Wins Snap Presidential Election",
+    "lat": 37.5665,
+    "lon": 126.978,
+    "type": "political",
+    "date": "2025-06-03T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "South Korea"
+    ],
+    "target": "ROK presidency after Yoon Suk-yeol's removal",
+    "casualties": "N/A",
+    "description": "Democratic Party candidate Lee Jae-myung won the snap election triggered by the Constitutional Court's April 2025 removal of Yoon Suk-yeol over the December 2024 martial-law decree, taking office the next day. His government halted loudspeaker broadcasts across the DMZ within its first weeks and sought to reopen channels with Pyongyang.",
+    "sources": [
+      "Yonhap",
+      "Reuters",
+      "BBC"
+    ],
+    "theater": "korea",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Inauguration_Ceremony_of_the_21th_President_Lee_Jae_Myung_on_June_4%2C_2025_at_the_National_Assembly%2C_Seoul%2C_Republic_of_Korea_-_1.jpg/960px-Inauguration_Ceremony_of_the_21th_President_Lee_Jae_Myung_on_June_4%2C_2025_at_the_National_Assembly%2C_Seoul%2C_Republic_of_Korea_-_1.jpg"
+  },
+  {
+    "id": "kim-xi-putin-beijing-parade-sep-2025",
+    "name": "Kim Joins Xi and Putin at Beijing Victory Day Parade",
+    "lat": 39.9055,
+    "lon": 116.3976,
+    "type": "political",
+    "date": "2025-09-03T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "North Korea",
+      "China",
+      "Russia"
+    ],
+    "target": "Trilateral alignment display",
+    "casualties": "N/A",
+    "description": "Kim Jong Un stood alongside Xi Jinping and Vladimir Putin at Beijing's parade marking 80 years since the end of WWII — his first multilateral appearance — after travelling by armoured train, and held separate talks with both leaders.",
+    "sources": [
+      "Reuters",
+      "AP",
+      "Yonhap",
+      "KCNA"
+    ],
+    "theater": "korea",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/World_leaders_attending_the_2025_China_Victory_Day_Parade.jpg/960px-World_leaders_attending_the_2025_China_Victory_Day_Parade.jpg"
+  },
+  {
+    "id": "dprk-hwasong20-parade-oct-2025",
+    "name": "Hwasong-20 ICBM Unveiled at WPK 80th Anniversary Parade",
+    "lat": 39.02,
+    "lon": 125.753,
+    "type": "political",
+    "theater": "korea",
+    "date": "2025-10-10T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK",
+      "China",
+      "Russia"
+    ],
+    "target": "N/A — military display",
+    "casualties": "None",
+    "description": "North Korea unveiled the Hwasong-20, described as its 'strongest nuclear strategic weapon,' on an unprecedented 11-axle TEL. China's Premier Li Qiang and Russia's Medvedev attended.",
+    "sources": [
+      "Al Jazeera",
+      "RFA",
+      "PBS News",
+      "CNN"
+    ]
+  },
+  {
+    "id": "dprk-hypersonic-srbm-oct-2025",
+    "name": "Hwasong-11E Hypersonic SRBM Dual Launch",
+    "lat": 38.7,
+    "lon": 125.7,
+    "type": "missile",
+    "theater": "korea",
+    "date": "2025-10-22T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "Tableland target in North Hamgyong Province",
+    "casualties": "None",
+    "description": "Two hypersonic SRBMs traveled 350 km northeast, striking a tableland target. US Indo-Pacific Command condemned the tests ahead of the APEC summit.",
+    "sources": [
+      "USNI News",
+      "Euronews",
+      "38 North",
+      "Washington Post"
+    ]
+  },
+  {
+    "id": "dprk-strategic-cruise-dec-2025",
+    "name": "Long-Range Strategic Cruise Missile Test",
+    "lat": 39.034,
+    "lon": 125.754,
+    "type": "missile",
+    "theater": "korea",
+    "date": "2025-12-28T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "Sea targets — nuclear deterrence test",
+    "casualties": "None",
+    "description": "North Korea's final weapons test of 2025, capping a year of significant missile development including the Hwasong-20 unveiling, multiple hypersonic tests, and the Nuclear Trigger system debut.",
+    "sources": [
+      "ABC News",
+      "Arms Control Center"
+    ]
+  },
+  {
+    "id": "dprk-ballistic-missile-jan-2026",
+    "name": "DPRK Ballistic Missile Tests Open 2026",
+    "lat": 39.224,
+    "lon": 125.67,
+    "type": "missile",
+    "date": "2026-01-04T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "East Sea / Sea of Japan at 900 km range",
+    "casualties": "None reported",
+    "description": "North Korea launched multiple ballistic missiles from the Pyongyang area, traveling approximately 900 km into the East Sea at altitudes around 50 km. South Korea's JCS and Japan's MOD confirmed the launches. This was the DPRK's first missile test of 2026.",
+    "sources": [
+      "France 24 — https://www.france24.com/en/live-news/20260104-north-korea-fires-ballistic-missiles-in-first-test-of-2026",
+      "The Defense Post — https://thedefensepost.com/2026/01/04/north-korea-missile-test-2026/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "yoon-insurrection-verdict-feb-2026",
+    "name": "Yoon Suk-yeol Sentenced to Life for Insurrection",
+    "lat": 37.567,
+    "lon": 126.978,
+    "type": "political",
+    "date": "2026-02-19T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Republic of Korea"
+    ],
+    "target": "N/A — criminal verdict",
+    "casualties": "N/A",
+    "description": "Seoul Central District Court sentenced former President Yoon Suk-yeol to life imprisonment for leading an insurrection during his December 2024 martial law declaration. Prosecutors had sought the death penalty. Former Defense Minister Kim Yong-hyun received 30 years. Update (Dec 2026): On 2–3 December (two years after the martial law decree), South Korea's Supreme Court upheld former First Lady Kim Keon-hee's five-year prison sentence for accepting luxury gifts.",
+    "sources": [
+      "CNN — https://www.cnn.com/2026/02/19/asia/south-korea-yoon-suk-yeol-verdict-insurrection-intl-hnk",
+      "Korea Herald — https://www.koreaherald.com/article/10678550",
+      "Washington Post — https://www.washingtonpost.com/world/2026/12/02/south-korea-kim-keon-hee-prison-gifts/61738a44-eecf-11f1-9a60-dca748881cec_story.html"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "wpk-9th-congress-feb-2026",
+    "name": "9th Workers' Party of Korea Congress",
+    "lat": 39.02,
+    "lon": 125.753,
+    "type": "political",
+    "date": "2026-02-19T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "N/A — party congress",
+    "casualties": "N/A",
+    "description": "The 9th WPK Congress convened February 19-25 at the April 25 House of Culture with 5,000 delegates. Kim Jong Un was re-elected General Secretary and announced simultaneous nuclear and conventional force buildup. A new five-year plan emphasized AI and space technology. Fifty nuclear-capable rocket launchers were displayed at the post-congress parade.",
+    "sources": [
+      "Human Rights Watch — https://www.hrw.org/news/2026/02/20/north-korea-party-congress-set-to-bolster-repression",
+      "UPI — https://www.upi.com/Top_News/World-News/2026/03/03/nkorea-9th-congress-workers-party/5051772590152/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "freedom-shield-26",
+    "name": "Freedom Shield 2026 Exercise",
+    "lat": 36.967,
+    "lon": 127.033,
+    "type": "ground",
+    "date": "2026-03-09T00:00:00Z",
+    "operation": "Freedom Shield 26",
+    "parties": [
+      "United States",
+      "Republic of Korea"
+    ],
+    "target": "N/A — joint training exercise",
+    "casualties": "None reported",
+    "description": "The annual Freedom Shield 26 combined exercise ran March 9-19, validating US-ROK combined readiness against threats including cyber warfare, missile defense, and asymmetric tactics. The exercise also assessed the conditions-based transition of wartime operational control.",
+    "sources": [
+      "USFK — https://www.usfk.mil/What-We-Do/Exercises/Freedom-Shield/",
+      "U.S. Army — https://www.army.mil/article/291231/freedom_shield_26_strengthens_rok_us_combined_defense_posture"
+    ],
+    "theater": "korea",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Freedom_Shield_26-_Wet_Gap_Crossing_%289566564%29.jpg/960px-Freedom_Shield_26-_Wet_Gap_Crossing_%289566564%29.jpg"
+  },
+  {
+    "id": "dprk-kn25-barrage-mar-2026",
+    "name": "KN-25 10-Missile Barrage During Freedom Shield",
+    "lat": 39.224,
+    "lon": 125.67,
+    "type": "missile",
+    "date": "2026-03-14T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "Island target in Sea of Japan at 360 km range",
+    "casualties": "None reported",
+    "description": "North Korea fired 10 ballistic missiles from KN-25 multiple rocket launchers, striking an island target approximately 360 km away in the Sea of Japan. Two artillery companies and 12 launchers were mobilized. The barrage coincided with the ongoing US-ROK Freedom Shield 26 exercise.",
+    "sources": [
+      "USNI News — https://news.usni.org/2026/03/16/north-korea-fires-10-missiles-over-sea-of-japan-in-latest-multiple-rocket-launcher-system-test",
+      "The Diplomat — https://thediplomat.com/2026/03/north-korea-launches-massive-ballistic-missile-barrage-amid-south-korea-us-drills/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-choe-hyon-missile-test-apr-2026",
+    "name": "Choe Hyon Destroyer Cruise and Anti-Ship Missile Tests",
+    "lat": 38.737,
+    "lon": 125.405,
+    "type": "naval",
+    "date": "2026-04-12T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "Sea targets in Yellow Sea",
+    "casualties": "None reported",
+    "description": "The 5,000-ton destroyer Choe Hyon launched two cruise missiles and three anti-ship missiles in its first weapons trials, observed by Kim Jong Un. Cruise missiles flew over two hours and anti-ship missiles over 30 minutes along pre-set trajectories before striking targets in the western seas.",
+    "sources": [
+      "USNI News — https://news.usni.org/2026/04/15/north-korea-test-launches-anti-ship-cruise-missiles-from-first-in-class-destroyer",
+      "Stars and Stripes — https://www.stripes.com/theaters/asia_pacific/2026-04-14/north-korea-destroyer-missile-test-21370381.html"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "lazarus-kelpdao-heist-apr-2026",
+    "name": "Lazarus Group KelpDAO $292M Cryptocurrency Theft",
+    "lat": 39.034,
+    "lon": 125.754,
+    "type": "cyber",
+    "date": "2026-04-18T00:00:00Z",
+    "operation": "TraderTraitor",
+    "parties": [
+      "DPRK Lazarus Group"
+    ],
+    "target": "KelpDAO / LayerZero cross-chain bridge",
+    "casualties": "None — $292 million in crypto stolen",
+    "description": "North Korea's Lazarus Group TraderTraitor subunit compromised two RPC nodes used by LayerZero's Decentralized Verifier Network, then DDoS'd legitimate nodes to force failover to poisoned ones, enabling a fraudulent cross-chain message draining approximately $292 million. DPRK cumulative crypto theft now exceeds $6 billion since 2017.",
+    "sources": [
+      "TRM Labs — https://www.trmlabs.com/resources/blog/north-korea-stole-76-of-all-crypto-hack-value-in-2026-with-just-two-attacks",
+      "UPI — https://www.upi.com/Top_News/World-News/2026/04/22/KelpDAO-LayerZero-North-Korea-crypto-hack-theft-Lazarus-Group/6151776848419/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-cluster-srbm-apr-2026",
+    "name": "DPRK Cluster Munition SRBM Test",
+    "lat": 39.224,
+    "lon": 125.67,
+    "type": "missile",
+    "date": "2026-04-19T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "Island target in Sea of Japan",
+    "casualties": "None reported",
+    "description": "North Korea launched five short-range ballistic missiles armed with cluster and fragmentation warheads against an island target in the Sea of Japan, overseen by Kim Jong Un. ROK JCS assessed the missiles flew approximately 140 km.",
+    "sources": [
+      "USNI News — https://news.usni.org/2026/04/24/north-korea-test-launches-short-range-ballistic-missiles-with-cluster-munitions",
+      "NPR — https://www.npr.org/2026/04/18/nx-s1-5789939/north-korea-ballistic-missiles"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-lightweight-launcher-may-2026",
+    "name": "New Lightweight Launch System and Cruise Missile Test",
+    "lat": 39.034,
+    "lon": 125.754,
+    "type": "missile",
+    "date": "2026-05-26T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "Test targets in western sea area",
+    "casualties": "None reported",
+    "description": "North Korea tested a newly developed lightweight multi-purpose missile launching system and a multiple tactical cruise missile weapon system. State media reported Kim Jong Un oversaw the tests, which were aimed at diversifying mobile launch platforms.",
+    "sources": [
+      "USNI News — https://news.usni.org/2026/05/27/north-korea-tests-new-lightweight-launch-system-and-tactical-cruise-missiles"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-choe-hyon-commissioned-jun-2026",
+    "name": "Destroyer Choe Hyon Enters Service",
+    "lat": 38.737,
+    "lon": 125.405,
+    "type": "naval",
+    "date": "2026-06-23T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "N/A — ship commissioning",
+    "casualties": "N/A",
+    "description": "The 5,000-ton Choe Hyon, lead ship of its class and the Korean People's Navy's first destroyer, was formally commissioned. The warship carries 88 VLS cells, anti-ship missiles, a 127/130mm naval gun, a Pantsir-ME CIWS, and torpedo tubes. A sister ship, Kang Kon, is undergoing sea trials after a capsizing accident during its May 2025 launch.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/North_Korean_destroyer_Choe_Hyon",
+      "Meta-Defense — https://meta-defense.fr/en/2026/06/25/choe-hyon-destroyer-relaunched-after-capsize/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-kursk-casualties-report-jun-2026",
+    "name": "HUR Reports 7,000+ DPRK Casualties in Kursk Oblast",
+    "lat": 51.737,
+    "lon": 36.187,
+    "type": "ground",
+    "date": "2026-06-29T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK",
+      "Russian Federation",
+      "Ukraine"
+    ],
+    "target": "Intelligence assessment of DPRK troop losses",
+    "casualties": "7,000+ DPRK troops killed or wounded (HUR claim, unverified)",
+    "description": "Ukraine's military intelligence (HUR) reported North Korean forces had suffered over 7,000 casualties in Kursk Oblast since their late 2024 deployment. South Korean and British intelligence separately assessed approximately 6,000 killed or wounded. More than 20,000 DPRK troops have been deployed to Russia in total.",
+    "sources": [
+      "Kyiv Independent — https://kyivindependent.com/north-korean-troops-took-over-7-000-casualties-in-russias-kursk-oblast-hur-claims/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "putin-choe-son-hui-meeting-jul-2026",
+    "name": "Putin Meets DPRK Foreign Minister in Moscow",
+    "lat": 55.752,
+    "lon": 37.6175,
+    "type": "political",
+    "date": "2026-07-19T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "Russian Federation",
+      "DPRK"
+    ],
+    "target": "N/A — diplomatic meeting",
+    "casualties": "N/A",
+    "description": "President Putin received DPRK Foreign Minister Choe Son Hui at the Kremlin, continuing high-level diplomatic engagement between Moscow and Pyongyang amid the ongoing military partnership in Ukraine.",
+    "sources": [
+      "NPR — https://www.npr.org/2026/07/20/g-s1-134555/putin-meets-north-korean-foreign-minister-in-diplomatic-push",
+      "Washington Post — https://www.washingtonpost.com/world/2026/07/20/north-korea-russia-putin-kim-jong-un/b7e30c88-83f4-11f1-9cec-0fb26676f07e_story.html"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-srbm-wonsan-aug-2026",
+    "name": "DPRK Short-Range Ballistic Missile from Wonsan",
+    "lat": 39.154,
+    "lon": 127.446,
+    "type": "missile",
+    "date": "2026-08-06T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "Sea of Japan",
+    "casualties": "None reported",
+    "description": "North Korea launched a short-range ballistic missile from the Wonsan area into the Sea of Japan, its first ballistic missile test since April 19. The test came days before the scheduled start of US-ROK Ulchi Freedom Shield exercises.",
+    "sources": [
+      "Stars and Stripes — https://www.stripes.com/theaters/asia_pacific/2026-08-06/north-korea-ballistic-missile-launch-22478338.html",
+      "Bloomberg — https://www.bloomberg.com/news/articles/2026-08-06/north-korea-fires-unidentified-projectile-south-korea-says"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-srbm-pre-ufs-aug-2026",
+    "name": "DPRK Missile Launch Ahead of Ulchi Freedom Shield",
+    "lat": 39.154,
+    "lon": 127.446,
+    "type": "missile",
+    "date": "2026-08-12T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "East Sea at 700+ km range",
+    "casualties": "None reported",
+    "description": "North Korea launched a ballistic missile from the Wonsan area that traveled over 700 km into the East Sea. ROK JCS confirmed the launch at approximately 6:00 AM local time. This was the DPRK's 11th suspected ballistic missile test of 2026, five days before Ulchi Freedom Shield.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/8/12/n-korea-launches-ballistic-missile-as-s-korea-us-plan-military-drills"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "ulchi-freedom-shield-26",
+    "name": "Ulchi Freedom Shield 2026 Exercise",
+    "lat": 36.967,
+    "lon": 127.033,
+    "type": "ground",
+    "date": "2026-08-17T00:00:00Z",
+    "operation": "Ulchi Freedom Shield 26",
+    "parties": [
+      "United States",
+      "Republic of Korea"
+    ],
+    "target": "N/A — joint training exercise",
+    "casualties": "None reported",
+    "description": "The annual Ulchi Freedom Shield exercise began August 17 with approximately 18,000 ROK troops and personnel from 11 UNC member states. Scheduled to run to August 27, it was cut to five days and ended August 21 after Trump ordered the Pentagon to 'substantially reduce' US involvement, citing Seoul's refusal to help in the Iran war. Scenarios incorporated DPRK combat lessons from Ukraine and addressed drones, GPS disruption, and cyberattacks.",
+    "sources": [
+      "Korea Times — https://www.koreatimes.co.kr/amp/southkorea/defense/20260810/s-korea-us-to-hold-ufs-exercise-from-aug-17",
+      "UPI — https://www.upi.com/Top_News/World-News/2026/08/10/korea-Ulchi-Freedom-Shield-26-US-South-Korea-joint-military-exercise-launch/3191786354705/",
+      "Korea JoongAng Daily — https://www.koreajoongangdaily.com/korea/koreaus-joint-drill-to-end-friday-after-trump-orders-cutback/12836251",
+      "Times of Israel — https://www.timesofisrael.com/liveblog_entry/trump-tells-pentagon-to-scale-back-joint-exercises-with-south-korea-citing-anger-over-iran-war/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "trump-kim-diplomacy-signal-aug-2026",
+    "name": "Trump Signals Plans for Kim Jong Un Meeting",
+    "lat": 39.02,
+    "lon": 125.753,
+    "type": "political",
+    "date": "2026-08-19T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "United States",
+      "DPRK"
+    ],
+    "target": "N/A — diplomatic signal",
+    "casualties": "N/A",
+    "description": "President Trump stated publicly that he expects to meet Kim Jong Un later in 2026, reportedly targeting the November APEC summit. Kim Yo Jong responded that while the personal relationship remains excellent, scaling back exercises has not changed what Pyongyang views as US hostile policy. North Korea set demanding preconditions for any talks.",
+    "sources": [
+      "Washington Post — https://www.washingtonpost.com/politics/2026/08/19/trump-says-he-expects-meet-with-north-koreas-kim-jong-un-later-this-year/",
+      "Korea Herald — https://www.koreaherald.com/article/10844783"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-kn25-barrage-ufs-aug-2026",
+    "name": "KN-25 Barrage as Ulchi Freedom Shield Concludes",
+    "lat": 39.224,
+    "lon": 125.67,
+    "type": "missile",
+    "date": "2026-08-20T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "East Sea at approximately 300 km range",
+    "casualties": "None reported",
+    "description": "North Korea fired more than 10 short-range ballistic missiles from 600mm KN-25 multiple rocket launchers, traveling approximately 300 km toward the East Sea. The ROK presidential office convened an emergency security meeting. ROK Defense Minister Ahn Gyu-back assessed DPRK possesses 80-120 nuclear warheads and noted KN-25 systems are capable of delivering tactical nuclear weapons.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/8/20/north-korea-launches-ballistic-missiles-as-us-south-korea-drills-end"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "freedom-edge-26-sep-2026",
+    "name": "Freedom Edge 2026 Trilateral Exercise Off Jeju",
+    "lat": 33.0,
+    "lon": 127.0,
+    "type": "naval",
+    "date": "2026-09-07T00:00:00Z",
+    "operation": "Freedom Edge 26",
+    "parties": [
+      "United States",
+      "Republic of Korea",
+      "Japan"
+    ],
+    "target": "N/A — trilateral multi-domain exercise",
+    "casualties": "None reported",
+    "description": "The fourth Freedom Edge exercise ran September 7-11 in international waters east and south of Jeju, opening at Yokota Air Base, adding air-defense, medevac and maritime-interdiction serials. It went ahead at full scope weeks after Trump ordered Ulchi Freedom Shield cut short. North Korea fired SRBMs the day after it ended.",
+    "sources": [
+      "Korea Times — https://koreatimes.co.kr/southkorea/defense/20260907/s-korea-us-japan-highlight-firm-3-way-security-cooperation-as-joint-drills-kick-off",
+      "Nippon.com (Jiji) — https://www.nippon.com/en/news/yjj2026090700739/"
+    ],
+    "theater": "korea",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Freedom_Edge_2026_Opening_Ceremony_Marks_Start_of_Trilateral_Exercise_%289917058%29.jpg/960px-Freedom_Edge_2026_Opening_Ceremony_Marks_Start_of_Trilateral_Exercise_%289917058%29.jpg"
+  },
+  {
+    "id": "dprk-joint-firepower-drill-sep-2026",
+    "name": "DPRK SRBMs in 'Joint Firepower Attack' Drill From Wonsan",
+    "lat": 39.154,
+    "lon": 127.446,
+    "type": "missile",
+    "date": "2026-09-11T20:20:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "East Sea at approximately 250 km range",
+    "casualties": "None reported",
+    "description": "South Korea's JCS detected multiple short-range ballistic missiles fired from the Wonsan area at about 05:20 KST on September 12, flying about 250 km into the East Sea, a day after Freedom Edge ended. KCNA called it a joint firepower attack drill involving attack drones, tactical cruise missiles, a large-caliber thermobaric multiple rocket launcher and tactical ballistic missiles. Date given in UTC (Sept 11, 20:20Z).",
+    "sources": [
+      "Oman Observer (AFP) — https://www.omanobserver.om/article/1196038/world/asia/north-korea-fires-multiple-ballistic-missiles",
+      "Stars and Stripes — https://www.stripes.com/theaters/asia_pacific/2026-09-20/north-korea-missiles-sept-20-22907123.html"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-new-type-weapon-sep-2026",
+    "name": "DPRK Tests 'New-Type Weapon' With Two Ballistic Missiles",
+    "lat": 39.154,
+    "lon": 127.446,
+    "type": "missile",
+    "date": "2026-09-20T06:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "East Sea, outside Japan's EEZ",
+    "casualties": "None reported",
+    "description": "North Korea fired a ballistic missile from the Wonsan area around 15:00 KST and a second about three hours later; ROK JCS put the ranges at about 450 km and more than 600 km, both falling outside Japan's EEZ. KCNA said Kim Jong Un, with Kim Ju Ae, supervised a test of an 'ultra-modern' new-type weapon system and showed a trajectory display of over 900 km, which Seoul said 'cannot be 100% trusted'. The launch came as Pyongyang denounced an IAEA General Conference resolution.",
+    "sources": [
+      "Oman Observer (Reuters) — https://www.omanobserver.om/article/1196482/world/asia/north-korea-fires-ballistic-missile-off-east-coast-seoul-says",
+      "Stars and Stripes — https://www.stripes.com/theaters/asia_pacific/2026-09-22/north-korea-ultra-modern-combat-weapon-22926868.html"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dmz-mine-blast-sep-2026",
+    "name": "DMZ Mine Blast Wounds Three ROK Soldiers; Mines Ruled North Korean",
+    "lat": 37.97,
+    "lon": 126.9,
+    "type": "ground",
+    "date": "2026-09-21T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Republic of Korea Army",
+      "DPRK",
+      "United Nations Command"
+    ],
+    "target": "ROK 25th Infantry Division troops clearing a patrol route in the western DMZ",
+    "casualties": "3 ROK soldiers wounded (2 seriously, incl. a battalion commander)",
+    "description": "Two mines exploded about 10 m south of the Military Demarcation Line while 25th Infantry Division soldiers cleared a new search route, wounding three. On October 5 the JCS said a joint probe with UN Command found North Korean troops had crossed the MDL and deliberately buried at least four mines more than a year earlier; two unexploded mines were removed. Pyongyang denies responsibility. Seoul counts about 50 DPRK MDL crossings so far in 2026 versus 17 in 2025. Plotted point is approximate (25th Division sector). Update (Dec 2026): A joint ROK–UNC probe formally ruled DPRK deliberately planted active anti-personnel mines south of the MDL; ROK intelligence reported in October that North Korea has laid ~960,000 mines along the DMZ since 2024.",
+    "sources": [
+      "Stars and Stripes — https://www.stripes.com/theaters/asia_pacific/2026-09-29/north-korea-dmz-landmines-23000457.html",
+      "Stars and Stripes — https://www.stripes.com/theaters/asia_pacific/2026-10-06/north-korea-landmines-dmz-border-23069075.html",
+      "Korea Times — https://www.koreatimes.co.kr/southkorea/defense/20260928/soldiers-statement-points-to-possible-unexploded-land-mine-at-dmz-blast-site",
+      "Washington Times — https://www.washingtontimes.com/news/2026/oct/23/north-korea-laid-almost-1-million-mines-along-dmz-since-2024-says/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "lee-unga-address-sep-2026",
+    "name": "Lee Jae-myung UN Address Urges US-DPRK Talks, Phased Denuclearization",
+    "lat": 40.7489,
+    "lon": -73.968,
+    "type": "political",
+    "date": "2026-09-22T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Republic of Korea",
+      "United States",
+      "DPRK"
+    ],
+    "target": "N/A — diplomatic initiative",
+    "casualties": "N/A",
+    "description": "At the 81st UN General Assembly, President Lee Jae-myung called for long-suspended US-North Korea dialogue to resume 'without delay', leading to a formal end of the Korean War and a peace regime. He proposed a phased approach: freeze, then reduce, then eliminate the North's nuclear and missile capabilities. US, ROK and Japanese foreign ministers met in New York the day before and reaffirmed 'complete denuclearization'.",
+    "sources": [
+      "Korea Herald — https://www.koreaherald.com/article/10882970",
+      "Stars and Stripes — https://www.stripes.com/theaters/asia_pacific/2026-09-22/north-korea-ultra-modern-combat-weapon-22926868.html"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-pows-transferred-to-rok-sep-2026",
+    "name": "Two North Korean POWs Transferred From Ukraine to South Korea",
+    "lat": 37.5665,
+    "lon": 126.978,
+    "type": "political",
+    "date": "2026-09-23T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Ukraine",
+      "Republic of Korea",
+      "DPRK",
+      "Russia"
+    ],
+    "target": "Two DPRK soldiers captured fighting for Russia",
+    "casualties": "N/A",
+    "description": "President Zelensky announced that two North Korean soldiers captured while fighting for Russia, held for over a year, had been transferred to South Korea, an arrival Seoul had kept out of public view. The disclosure sparked a diplomatic feud between Seoul and Kyiv. Update (Dec 2026): President Zelenskyy's public disclosure at UNGA triggered a sharp Seoul–Kyiv diplomatic row over an alleged confidentiality understanding, contributing to Seoul's 23 November security reshuffle.",
+    "sources": [
+      "NK News — https://www.nknews.org/2026/10/north-korean-pows-face-uncertain-future-after-ukraine-transfer-sparks-feud/",
+      "BBC (cited via Wikipedia, not fetched) — https://www.bbc.com/news/articles/c8ly40xx0dr0o",
+      "Asia Times — https://asiatimes.com/2026/12/south-koreas-foreign-policy-reshuffle-puts-us-alliance-first/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "russia-invites-kim-visit-sep-2026",
+    "name": "Russia Formally Invites Kim Jong Un to Visit",
+    "lat": 55.752,
+    "lon": 37.6175,
+    "type": "political",
+    "date": "2026-09-24T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Russia",
+      "DPRK"
+    ],
+    "target": "Russia-DPRK summitry",
+    "casualties": "N/A",
+    "description": "Russian Deputy Foreign Minister Andrey Rudenko told TASS that Kim Jong Un has been invited to visit Russia, with dates being arranged through diplomatic channels. Kim has never visited Moscow; the invitation follows FM Choe Son Hui's July trip and rests on the 2024 mutual-defense treaty.",
+    "sources": [
+      "Asia Business Daily — https://view.asiae.co.kr/en/article/2026092420065022780",
+      "Korea JoongAng Daily — https://www.koreajoongangdaily.com/korea/russia-invites-north-koreas-kim-jongun-for-possible-visit/12891299"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-hypersonic-irbm-oct-2026",
+    "name": "DPRK Hypersonic Intermediate-Range Missile Launch From Wonsan",
+    "lat": 39.154,
+    "lon": 127.446,
+    "type": "missile",
+    "date": "2026-10-02T21:30:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "East Sea, outside Japan's EEZ (700+ km)",
+    "casualties": "None reported",
+    "description": "North Korea fired one ballistic missile northeast from the Wonsan area around 06:30 KST on October 3; ROK JCS said it flew over 700 km and Japan put the apogee near 90 km. KCNA called it an intermediate-range 'hypersonic strategic weapon system' drill hitting a target 1,000 km away, overseen by Kim Jong Un; analysts suggest a Hwasong-16B-class system. Japan protested a UNSC violation. Update (Dec 2026): KCNA and Kim Yo-jong later disputed ROK and Japanese tracking, claiming a 1,000 km flight with skip-glide maneuvers.",
+    "sources": [
+      "Telangana Today (Reuters/KCNA) — https://telanganatoday.com/north-koreas-kim-oversees-hypersonic-missile-launch-calls-for-bolstering-war-deterrent",
+      "Stars and Stripes — https://www.stripes.com/theaters/asia_pacific/2026-10-02/north-korea-suspected-missile-launch-23038623.html",
+      "Arms Control Today — https://www.armscontrol.org/act/2026-11/news/north-korea-and-south-korea-launch-missiles-amid-tensions"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "rok-hgv-first-test-oct-2026",
+    "name": "South Korea's First Successful Hypersonic Glide Vehicle Test",
+    "lat": 36.68,
+    "lon": 126.16,
+    "type": "missile",
+    "date": "2026-10-08T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Republic of Korea",
+      "Agency for Defense Development"
+    ],
+    "target": "Test range — domestic HGV",
+    "casualties": "None reported",
+    "description": "President Lee Jae-myung watched the Agency for Defense Development's first successful test of a domestically developed hypersonic glide vehicle at the Anheung test facility in Taean. The Blue House called it a significant step toward a new deterrent, weeks after two DPRK launches billed as hypersonic.",
+    "sources": [
+      "NK News — https://www.nknews.org/2026/10/south-korea-tests-hypersonic-missile-for-first-time-weeks-after-north/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-defense-museum-party-81st-oct-2026",
+    "name": "Kim Opens Weapons Museum as WPK Marks 81st Anniversary",
+    "lat": 39.0392,
+    "lon": 125.7625,
+    "type": "political",
+    "date": "2026-10-11T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK",
+      "Workers' Party of Korea"
+    ],
+    "target": "N/A — commemorative and propaganda event",
+    "casualties": "N/A",
+    "description": "North Korea marked the WPK's 81st anniversary on October 10 with a low-key concert and no military parade or speech by Kim. On October 11 Kim opened a 'National Defense Revolution Museum' displaying Hwasong-20 and Hwasong-17 ICBMs, hypersonic IRBMs, SLBMs and drones, vowing weapons development 'in a more strenuous manner'. Its location was not disclosed.",
+    "sources": [
+      "NK News — https://www.nknews.org/2026/10/kim-jong-un-opens-new-weapons-museum-as-north-korea-claims-missile-test-success/",
+      "Korea JoongAng Daily — https://www.koreajoongangdaily.com/korea/north-marks-party-anniversary-on-modest-scale/12913430"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "russia-emercom-kurenkov-pyongyang-oct-2026",
+    "name": "Russian Emergencies Minister Kurenkov Visits Pyongyang",
+    "lat": 39.2241,
+    "lon": 125.67,
+    "type": "political",
+    "date": "2026-10-11T13:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Russia",
+      "DPRK"
+    ],
+    "target": "Russia-DPRK civil-defense cooperation",
+    "casualties": "N/A",
+    "description": "EMERCOM head Alexander Kurenkov arrived at Pyongyang Sunan airport late on October 11 on his first DPRK visit; the sides reportedly signed a 2027-2029 action plan, and Pyongyang seeks Russian rescue equipment after an agreement for Russia to train North Korean rescuers.",
+    "sources": [
+      "NK News — https://www.nknews.org/2026/10/russian-emergency-minister-arrives-in-north-korea-to-discuss-joint-projects/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "eu-sanctions-dprk-russia-oct-2026",
+    "name": "EU Sanctions DPRK and Russian Targets Over Weapons Cooperation",
+    "lat": 50.8466,
+    "lon": 4.3528,
+    "type": "economic",
+    "date": "2026-10-12T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "European Union",
+      "DPRK",
+      "Russia"
+    ],
+    "target": "3 individuals and 4 entities supporting DPRK weapons programs",
+    "casualties": "N/A",
+    "description": "The EU added three individuals and four entities to its autonomous DPRK sanctions list as part of its largest sanctions package to date (1,569 listings, mostly Russia's military-industrial complex). The listings include a North Korean missile official sent to help Russia fight in Ukraine and Russian firms accused of labor violations.",
+    "sources": [
+      "NK News — https://www.nknews.org/2026/10/eu-sanctions-north-korean-russian-targets-for-supporting-dprk-weapons-programs/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-tactical-bm-oct-12-2026",
+    "name": "DPRK Fires Two Tactical Ballistic Missiles, One Flies ~910 km",
+    "lat": 39.03,
+    "lon": 125.75,
+    "type": "missile",
+    "date": "2026-10-12T00:19:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "East Sea, outside Japan's EEZ",
+    "casualties": "None reported",
+    "description": "North Korea fired at least two ballistic missiles at about 09:19 and 09:36 KST; Japan said the first flew ~220 km (20 km apogee) and the second ~910 km (70 km apogee) on an 'irregular' trajectory, both landing outside its EEZ. KCNA called it a 'tactical ballistic missile' test; the photographed launcher resembles the Hwasong-11C/11E TEL. Launch site was reported as near Pyongyang (Reuters via Wikipedia, not confirmed); plotted point is approximate. It was the fourth DPRK launch in a month.",
+    "sources": [
+      "Stars and Stripes — https://www.stripes.com/theaters/asia_pacific/2026-10-11/north-korea-missile-launch-23127348.html",
+      "NK News — https://www.nknews.org/2026/10/kim-jong-un-opens-new-weapons-museum-as-north-korea-claims-missile-test-success/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-pulhwasal-slcm-test-oct-2026",
+    "name": "DPRK Test-Fires Two Submarine-Launched Strategic Cruise Missiles",
+    "lat": 40.02,
+    "lon": 128.2,
+    "type": "missile",
+    "date": "2026-10-14T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "East Sea (Sea of Japan) maritime test range",
+    "casualties": "None reported",
+    "description": "On October 14, North Korea test-fired two strategic cruise missiles—including variants identified as the Pulhwasal-3-31—from an underwater platform in the East Sea, assessed by analysts as the modified tactical nuclear attack submarine Hero Kim Kun Ok. State media framed the launch as verifying underwater strike readiness and expanding Pyongyang's sea-based nuclear deterrent. Plotted point is approximate.",
+    "sources": [
+      "ISW — https://understandingwar.org/research/china-taiwan/korean-peninsula-update-october-21-2026/",
+      "The Hindu — https://www.thehindu.com/news/international/north-korea-says-it-tested-cruise-missiles-designed-to-be-fired-from-submarines/article71586524.ece"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "rok-dmz-military-talks-proposal-oct-2026",
+    "name": "Seoul Proposes DMZ Talks After Disclosure of 960,000 DPRK Mines",
+    "lat": 37.956,
+    "lon": 126.677,
+    "type": "political",
+    "date": "2026-10-23T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "South Korea",
+      "DPRK",
+      "United Nations Command"
+    ],
+    "target": "Military Demarcation Line (MDL) verification and deconfliction",
+    "casualties": "None reported",
+    "description": "On October 23, South Korea's Defense Ministry proposed inter-Korean military talks to verify the Military Demarcation Line and restore severed hotlines after a joint ROK–UNC probe ruled North Korea deliberately planted mines south of the MDL in September. ROK military intelligence told lawmakers that Pyongyang laid roughly 960,000 landmines along the DMZ since 2024 and crossed the MDL about 50 times in 2026; Pyongyang ignored Seoul's offer.",
+    "sources": [
+      "New Indian Express — https://www.newindianexpress.com/world/2026/Oct/23/south-korea-proposes-holding-border-talks-with-north",
+      "Washington Times — https://www.washingtontimes.com/news/2026/oct/23/north-korea-laid-almost-1-million-mines-along-dmz-since-2024-says/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "us-rok-58th-scm-postponed-oct-2026",
+    "name": "US and South Korea Postpone 58th SCM to 2027 Amid OPCON Rift",
+    "lat": 10.3157,
+    "lon": 123.8854,
+    "type": "political",
+    "date": "2026-10-28T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "South Korea"
+    ],
+    "target": "US–ROK 58th Security Consultative Meeting and OPCON transfer talks",
+    "casualties": "None reported",
+    "description": "Meeting on October 28 on the sidelines of ADMM-Plus in Cebu, ROK Defense Minister Kang Shin-chul and U.S. Defense Secretary Pete Hegseth postponed the annual 58th Security Consultative Meeting to early 2027—the first cross-year delay since 1998. The postponement followed disagreements over Seoul's push for a fixed wartime operational control (OPCON) handover timeline versus Washington's insistence on meeting agreed conditions first.",
+    "sources": [
+      "Anadolu Agency — https://f.aa.com.tr/en/asia-pacific/skorea-us-delay-key-security-talks-amid-seoul-s-demand-for-return-of-wartime-operational-control/4103791",
+      "Chosun Ilbo — https://www.chosun.com/english/national-en/2026/10/28/HZZU44JRVRFPNHPUU3CFZ53TGY/",
+      "Korea Herald — https://www.koreaherald.com/article/10919129"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "lazarus-binance-6b-heist-oct-2026",
+    "name": "DPRK Hackers Steal Record $6.3 Billion in Binance Crypto Heist",
+    "lat": 39.0392,
+    "lon": 125.7625,
+    "type": "cyber",
+    "date": "2026-10-29T00:00:00Z",
+    "operation": "TraderTraitor / Lazarus Group",
+    "parties": [
+      "DPRK",
+      "Binance",
+      "United States"
+    ],
+    "target": "Binance hot wallets and internal signing infrastructure",
+    "casualties": "None reported",
+    "description": "On October 29, North Korean state-backed hackers (tracked as Lazarus Group / TraderTraitor) drained approximately $6.36 billion from Binance hot wallets in about 20 minutes—the largest cryptocurrency theft in history. FBI and blockchain investigators found operatives used a fake LinkedIn job-interview lure to compromise a DevOps engineer's access to signing infrastructure; Binance and partners froze $2.7–$3 billion while covering remaining user balances.",
+    "sources": [
+      "CSIS — https://www.csis.org/analysis/largest-crypto-heist-history-could-have-been-avoided",
+      "TRM Labs — https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history",
+      "FBI — https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-cluster-warhead-test-oct-2026",
+    "name": "DPRK Tests 'Standard Type 2' Ballistic Missile Cluster Warhead",
+    "lat": 39.03,
+    "lon": 125.75,
+    "type": "missile",
+    "date": "2026-10-31T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "Tactical ballistic missile area-effect test range",
+    "casualties": "None reported",
+    "description": "On October 31, North Korea's Missile Administration conducted a test of a 'Standard Type 2' cluster-bomb warhead for tactical ballistic missiles, claiming submunition dispersion across 12 to 13 hectares. Pyongyang announced plans to deploy four distinct categories of tactical cluster warheads to frontline military units by the end of 2026. Plotted point is approximate.",
+    "sources": [
+      "NK News — https://www.nknews.org/2026/11/north-korea-tests-cluster-warhead-plans-military-use-by-end-of-2026/",
+      "TRT World — https://www.trtworld.com/article/bd9f417dd102"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "doj-facestealer-disruption-binance-seizure-nov-2026",
+    "name": "US DOJ Seizes $1.2B in Stolen Binance Crypto, Disrupts 'FaceStealer'",
+    "lat": 38.8936,
+    "lon": -77.0246,
+    "type": "cyber",
+    "date": "2026-11-12T00:00:00Z",
+    "operation": "FaceStealer disruption",
+    "parties": [
+      "United States",
+      "DPRK"
+    ],
+    "target": "DPRK TraderTraitor crypto assets and FaceStealer cloud infrastructure",
+    "casualties": "None reported",
+    "description": "On November 12, the U.S. Department of Justice and FBI announced court-authorized seizures of more than $1.2 billion in cryptocurrency linked to North Korea's October Binance heist. In a parallel takedown, U.S. authorities dismantled cloud infrastructure behind Pyongyang's 'FaceStealer' deepfake interview-lure campaign, which stole over $400 million from developers and crypto holders over 18 months.",
+    "sources": [
+      "U.S. Department of Justice — https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
+      "Cybersecurity Dive — https://www.cybersecuritydive.com/news/north-korea-cyberattacks-cryptocurrency-seizure-seizure-facestealer-binance/874622/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "lee-national-security-reshuffle-nov-2026",
+    "name": "Lee Jae-myung Overhauls Foreign Policy, NIS, and Unification Chiefs",
+    "lat": 37.5326,
+    "lon": 126.979,
+    "type": "political",
+    "date": "2026-11-23T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "South Korea",
+      "United States"
+    ],
+    "target": "ROK foreign affairs, intelligence, and unification leadership",
+    "casualties": "None reported",
+    "description": "On November 23, South Korean President Lee Jae-myung carried out a sweeping national security reshuffle, nominating Deputy National Security Adviser Lim Woong-soon as Foreign Minister, former Justice Minister Kang Geum-sil as NIS Director, and Hong Ik-pyo as Unification Minister. The overhaul followed alliance friction with Washington—including the SCM delay and a public Seoul–Kyiv spat over North Korean POW disclosures—signaling a recalibration toward closer U.S. coordination.",
+    "sources": [
+      "Asia Times — https://asiatimes.com/2026/12/south-koreas-foreign-policy-reshuffle-puts-us-alliance-first/",
+      "Korea Pro — https://koreapro.org/2026/12/south-koreas-military-reshuffle-moves-ahead-of-lees-broader-defense-reforms/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "kim-nuclear-enrichment-reactor-inspection-nov-2026",
+    "name": "Kim Inspects Uranium Enrichment and Naval Reactor Sites, Vows Buildup",
+    "lat": 39.795,
+    "lon": 125.755,
+    "type": "nuclear",
+    "date": "2026-11-26T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "DPRK uranium enrichment, weapons institute, and naval nuclear facilities",
+    "casualties": "None reported",
+    "description": "North Korean state media reported on November 26 that Kim Jong Un inspected uranium enrichment facilities, a nuclear weapons institute, and what analysts identified as a naval nuclear reactor equipment plant. Kim demanded expanded tactical nuclear weapon production and declared Pyongyang's constitutional nuclear status permanent and nonnegotiable, rejecting future denuclearization talks. Plotted point is approximate.",
+    "sources": [
+      "CNN — https://www.cnn.com/2026/11/25/asia/north-korea-nuclear-weapons-latam-intl",
+      "Korea JoongAng Daily — https://www.koreajoongangdaily.com/korea/north-korea-unveils-apparent-submarine-reactor-as-kim-declares-nuclear-status-nonnegotiable/12992734",
+      "The War Zone — https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "yongbyon-5mw-reactor-expansion-dec-2026",
+    "name": "Satellite Imagery Reveals Major New Construction Next to Yongbyon 5MW",
+    "lat": 39.7956,
+    "lon": 125.7553,
+    "type": "nuclear",
+    "date": "2026-12-01T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK"
+    ],
+    "target": "5MW(e) plutonium production reactor compound, Yongbyon",
+    "casualties": "None reported",
+    "description": "Commercial satellite imagery from Planet Labs dated December 1, analyzed by NK Pro, revealed roughly 150-meter parallel foundation outlines for at least one large new building directly adjacent to Yongbyon's 5MW(e) plutonium production reactor. Preparatory roadwork began between November 9 and 15 around the time of Kim Jong Un's site visit, aligning with his directive to expand weapons-grade fissile material output.",
+    "sources": [
+      "NK News — https://www.nknews.org/pro/north-korea-starts-large-new-construction-project-at-yongbyon-nuclear-complex/"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "dprk-8700-ton-nuclear-sub-hull-dec-2026",
+    "name": "ROK DIA: DPRK's 8,700-Ton Nuclear Submarine Reaches Final Hull Stage",
+    "lat": 40.025,
+    "lon": 128.195,
+    "type": "nuclear",
+    "date": "2026-12-04T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK",
+      "South Korea",
+      "Russia"
+    ],
+    "target": "DPRK 8,700-ton nuclear-powered strategic guided-missile submarine (SSGN)",
+    "casualties": "None reported",
+    "description": "On December 4, South Korea's Defense Intelligence Agency briefed lawmakers that North Korea's first 8,700-ton nuclear-powered strategic guided-missile submarine has reached the final stages of exterior hull construction. U.S. and ROK intelligence are monitoring whether a functioning naval nuclear reactor has been installed and whether Russia transferred propulsion technology in exchange for DPRK war support. Plotted point is approximate (Sinpo South Shipyard).",
+    "sources": [
+      "Korea Times — https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261204/n-korea-appears-to-be-nearing-exterior-completion-of-nuclear-powered-sub-lawmaker",
+      "The Defense Post — https://thedefensepost.com/2026/12/05/north-korea-nuclear-powered-submarine/amp/",
+      "Army Recognition — https://www.armyrecognition.com/news/navy-news/2026/north-korea-nears-completion-of-its-first-8700-ton-nuclear-powered-strategic-missile-submarine"
+    ],
+    "theater": "korea"
+  },
+  {
+    "id": "zelenskyy-50000-dprk-troops-warning-dec-2026",
+    "name": "Zelenskyy Warns Russia Plans Deployment of 50,000 More DPRK Troops",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "type": "political",
+    "date": "2026-12-08T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPRK",
+      "Russia",
+      "Ukraine"
+    ],
+    "target": "Russian war effort against Ukraine",
+    "casualties": "None reported",
+    "description": "On December 8, Ukrainian President Volodymyr Zelenskyy stated that Russia plans to deploy an additional 50,000 North Korean troops to reinforce its war against Ukraine, following an earlier rotation of roughly 10,000 North Korean soldiers trained in Russia who returned home. The warning highlighted deepening Moscow–Pyongyang military integration amid ongoing diplomatic talks on the Ukraine war.",
+    "sources": [
+      "UNITED24 Media — https://united24media.com/war-in-ukraine/russia-plans-to-add-50000-north-korean-troops-to-its-war-effort-zelenskyy-says-25042",
+      "Anadolu Agency — https://www.aa.com.tr/en/politics/zelenskyy-claims-russia-plans-to-deploy-50-000-additional-north-korean-troops/4151900"
+    ],
+    "theater": "korea"
+  }
+]

@@ -1,0 +1,1568 @@
+[
+  {
+    "id": "niger-coup-2023",
+    "name": "Niger Military Coup",
+    "lat": 13.5137,
+    "lon": 2.1098,
+    "type": "political",
+    "theater": "sahel",
+    "date": "2023-07-26T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Presidential Guard (CNSP)",
+      "President Mohamed Bazoum"
+    ],
+    "target": "Nigerien government / President Bazoum",
+    "casualties": "No reported combat casualties",
+    "description": "Presidential guard led by Gen. Tchiani detained President Bazoum and seized power, forming the CNSP. Bazoum remains detained at the presidential palace.",
+    "sources": [
+      "Al Jazeera",
+      "NPR",
+      "BBC",
+      "France 24"
+    ]
+  },
+  {
+    "id": "ecowas-standby-force-activation",
+    "name": "ECOWAS Standby Force Activation Against Niger",
+    "lat": 6.4541,
+    "lon": 3.3947,
+    "type": "political",
+    "theater": "sahel",
+    "date": "2023-08-10T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "ECOWAS",
+      "Niger CNSP junta",
+      "Mali junta",
+      "Burkina Faso junta"
+    ],
+    "target": "Niger military junta",
+    "casualties": "N/A",
+    "description": "ECOWAS ordered activation of standby force after Niger junta ignored ultimatum. Mali and Burkina Faso warned intervention would be a 'declaration of war.'",
+    "sources": [
+      "Al Jazeera",
+      "CNN",
+      "Foreign Policy"
+    ]
+  },
+  {
+    "id": "timbuktu-blockade-jnim",
+    "name": "JNIM Blockade of Timbuktu",
+    "lat": 16.7735,
+    "lon": -3.0074,
+    "type": "blockade",
+    "theater": "sahel",
+    "date": "2023-08-08T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "JNIM",
+      "Malian Armed Forces"
+    ],
+    "target": "City of Timbuktu, supply routes",
+    "casualties": "33,000 displaced",
+    "description": "JNIM imposed a complete blockade on Timbuktu, cutting off food supplies, humanitarian aid, and commercial flights. Food prices doubled.",
+    "sources": [
+      "NPR",
+      "The New Humanitarian",
+      "Africa Defense Forum"
+    ]
+  },
+  {
+    "id": "gabon-coup-2023",
+    "name": "Gabon Military Coup",
+    "lat": 0.3924,
+    "lon": 9.4536,
+    "type": "political",
+    "theater": "sahel",
+    "date": "2023-08-30T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "CTRI",
+      "President Ali Bongo Ondimba"
+    ],
+    "target": "Gabonese government / Bongo dynasty",
+    "casualties": "Minimal reported",
+    "description": "Military officers seized power minutes after Ali Bongo was declared election winner, ending the Bongo family's 56-year rule.",
+    "sources": [
+      "CNN",
+      "Al Jazeera",
+      "NPR",
+      "USIP"
+    ]
+  },
+  {
+    "id": "aes-formation-liptako-gourma",
+    "name": "Alliance of Sahel States (AES) Formation",
+    "lat": 12.6392,
+    "lon": -8.0029,
+    "type": "political",
+    "theater": "sahel",
+    "date": "2023-09-16T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Mali",
+      "Burkina Faso",
+      "Niger"
+    ],
+    "target": "N/A - mutual defense pact",
+    "casualties": "N/A",
+    "description": "Mali, Burkina Faso, and Niger signed the Charter of Liptako-Gourma establishing a mutual defense alliance. Article VI: attack on one is attack on all.",
+    "sources": [
+      "Peoples Dispatch",
+      "The Conversation",
+      "Al Jazeera"
+    ]
+  },
+  {
+    "id": "mali-kidal-capture-2023",
+    "name": "Malian Army / Wagner Capture of Kidal",
+    "lat": 18.4411,
+    "lon": 1.4078,
+    "type": "ground",
+    "theater": "sahel",
+    "date": "2023-11-14T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Malian Armed Forces",
+      "Wagner Group",
+      "Tuareg separatist groups (CMA/CSP)"
+    ],
+    "target": "City of Kidal, Tuareg rebel stronghold",
+    "casualties": "Unknown",
+    "description": "Malian army backed by Wagner mercenaries captured Kidal, ending over a decade of Tuareg rebel control. Wagner flew their flag over the fort on November 22.",
+    "sources": [
+      "France 24",
+      "Al Jazeera",
+      "BBC"
+    ]
+  },
+  {
+    "id": "burkina-zaongo-massacre",
+    "name": "Zaongo Village Massacre by Burkinabe Army",
+    "lat": 13.58,
+    "lon": -2.42,
+    "type": "ground",
+    "theater": "sahel",
+    "date": "2023-11-05T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Burkinabe Armed Forces",
+      "Civilians"
+    ],
+    "target": "Zaongo village civilians",
+    "casualties": "70-200+ killed",
+    "description": "The Burkinabe army massacred at least 70 people in Zaongo village in Yatenga Province. Reports range from 70 to over 200 killed.",
+    "sources": [
+      "Associated Press",
+      "Human Rights Watch",
+      "PBS"
+    ]
+  },
+  {
+    "id": "plateau-state-christmas-massacre",
+    "name": "Plateau State Christmas Eve Massacres",
+    "lat": 9.2993,
+    "lon": 8.9949,
+    "type": "ground",
+    "theater": "sahel",
+    "date": "2023-12-24T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Suspected Fulani militias",
+      "Civilian communities"
+    ],
+    "target": "17+ rural communities in Bokkos and Barkin Ladi",
+    "casualties": "195 killed, 500+ injured, 200+ houses burned",
+    "description": "Armed attackers systematically attacked villages across Plateau State on Christmas Eve in one of Nigeria's worst sectarian attacks.",
+    "sources": [
+      "Vatican News",
+      "Vanguard Nigeria",
+      "Amnesty International"
+    ]
+  },
+  {
+    "id": "french-withdrawal-niger-complete",
+    "name": "Last French Troops Leave Niger",
+    "lat": 13.5137,
+    "lon": 2.1098,
+    "type": "political",
+    "theater": "sahel",
+    "date": "2023-12-22T00:00:00Z",
+    "operation": "End of Operation Barkhane (Niger)",
+    "parties": [
+      "France",
+      "Niger CNSP junta"
+    ],
+    "target": "N/A - military withdrawal",
+    "casualties": "N/A",
+    "description": "The last 1,500 French soldiers departed Niger, ending a decade of French counterterrorism operations in the Sahel. France also closed its embassy.",
+    "sources": [
+      "Al Jazeera",
+      "France 24",
+      "Washington Post"
+    ]
+  },
+  {
+    "id": "minusma-withdrawal-complete",
+    "name": "MINUSMA Completes Withdrawal from Mali",
+    "lat": 12.6392,
+    "lon": -8.0029,
+    "type": "political",
+    "theater": "sahel",
+    "date": "2023-12-31T00:00:00Z",
+    "operation": "MINUSMA liquidation",
+    "parties": [
+      "United Nations",
+      "Mali transitional government"
+    ],
+    "target": "N/A - peacekeeping withdrawal",
+    "casualties": "311 MINUSMA personnel killed over 10 years",
+    "description": "The UN completed its full withdrawal from Mali per Security Council Resolution 2690, ending 10 years of peacekeeping operations.",
+    "sources": [
+      "UN News",
+      "House of Commons Library",
+      "Wilson Center"
+    ]
+  },
+  {
+    "id": "africa-corps-burkina-deployment",
+    "name": "Russia's Africa Corps Deploys to Burkina Faso",
+    "lat": 12.49,
+    "lon": -1.4,
+    "type": "political",
+    "theater": "sahel",
+    "date": "2024-01-24T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Russia (Africa Corps)",
+      "Burkina Faso transitional government"
+    ],
+    "target": "N/A - security deployment",
+    "casualties": "N/A",
+    "description": "Russia's Africa Corps deployed 100 military personnel with plans to expand to 300. Base established at Loumbila, 20 km northeast of Ouagadougou.",
+    "sources": [
+      "Stratfor/RANE",
+      "Nordsint OSINT"
+    ]
+  },
+  {
+    "id": "aes-ecowas-withdrawal-announcement",
+    "name": "AES States Announce ECOWAS Withdrawal",
+    "lat": 13.5137,
+    "lon": 2.1098,
+    "type": "political",
+    "theater": "sahel",
+    "date": "2024-01-28T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Mali",
+      "Burkina Faso",
+      "Niger",
+      "ECOWAS"
+    ],
+    "target": "ECOWAS membership",
+    "casualties": "N/A",
+    "description": "The three AES juntas jointly announced ECOWAS withdrawal, citing sanctions and intervention threats. Withdrawal became effective January 29, 2025.",
+    "sources": [
+      "Al Jazeera",
+      "Human Rights Watch",
+      "VOA"
+    ]
+  },
+  {
+    "id": "burkina-nondin-soro-massacre",
+    "name": "Nondin and Soro Village Massacres",
+    "lat": 13.82,
+    "lon": -2.15,
+    "type": "ground",
+    "theater": "sahel",
+    "date": "2024-02-25T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Burkinabe Armed Forces",
+      "Civilians"
+    ],
+    "target": "Nondin and Soro villages, Yatenga Province",
+    "casualties": "223 killed including 56 children",
+    "description": "Burkinabe soldiers summarily executed at least 223 civilians, including 56 children. Human Rights Watch described it as the worst army abuse since 2015, possibly crimes against humanity.",
+    "sources": [
+      "Human Rights Watch",
+      "PBS",
+      "CBC",
+      "Associated Press"
+    ]
+  },
+  {
+    "id": "kuriga-school-kidnapping",
+    "name": "Kuriga School Mass Kidnapping",
+    "lat": 10.42,
+    "lon": 7.58,
+    "type": "ground",
+    "theater": "sahel",
+    "date": "2024-03-07T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Armed bandits",
+      "Nigerian security forces"
+    ],
+    "target": "Students at Kuriga schools, Kaduna State",
+    "casualties": "287 students abducted (all freed March 24)",
+    "description": "Armed men abducted 287 students aged 8-15 from schools in Kuriga, demanding 1 billion naira ransom. All freed after 17 days.",
+    "sources": [
+      "Al Jazeera",
+      "NPR",
+      "CBS News",
+      "Human Rights Watch"
+    ]
+  },
+  {
+    "id": "africa-corps-niger-deployment",
+    "name": "Russia's Africa Corps Arrives in Niger",
+    "lat": 13.5137,
+    "lon": 2.1098,
+    "type": "political",
+    "theater": "sahel",
+    "date": "2024-04-12T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Russia (Africa Corps)",
+      "Niger CNSP junta"
+    ],
+    "target": "N/A - military cooperation",
+    "casualties": "N/A",
+    "description": "One hundred Africa Corps troops arrived in Niamey with a 'latest generation' air defense system to train Nigerien forces.",
+    "sources": [
+      "France 24",
+      "CNN",
+      "VOA",
+      "Critical Threats"
+    ]
+  },
+  {
+    "id": "orano-imouraren-license-revoked",
+    "name": "Niger Revokes Orano Uranium Mining License",
+    "lat": 18.7333,
+    "lon": 7.3833,
+    "type": "economic",
+    "theater": "sahel",
+    "date": "2024-06-21T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Niger military government",
+      "Orano (France)"
+    ],
+    "target": "Imouraren uranium mine",
+    "casualties": "N/A",
+    "description": "Niger revoked Orano's license at the Imouraren mine (200,000 tonnes uranium). Orano halted all production at Arlit by October 31.",
+    "sources": [
+      "Al Jazeera",
+      "World Nuclear News",
+      "VOA"
+    ]
+  },
+  {
+    "id": "aes-confederation-niamey-summit",
+    "name": "AES Confederation Treaty Signed",
+    "lat": 13.5137,
+    "lon": 2.1098,
+    "type": "political",
+    "theater": "sahel",
+    "date": "2024-07-06T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Mali",
+      "Burkina Faso",
+      "Niger"
+    ],
+    "target": "N/A - confederation formation",
+    "casualties": "N/A",
+    "description": "AES leaders signed a confederation treaty transforming the mutual defense pact into a full confederation with economic integration goals, free from Western influence.",
+    "sources": [
+      "Katoikos",
+      "Modern Diplomacy",
+      "Peoples Dispatch"
+    ]
+  },
+  {
+    "id": "us-withdrawal-niamey-ab101",
+    "name": "US Forces Withdraw from Niamey Air Base 101",
+    "lat": 13.4814,
+    "lon": 2.1834,
+    "type": "political",
+    "theater": "sahel",
+    "date": "2024-07-07T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States (AFRICOM)",
+      "Niger military government"
+    ],
+    "target": "N/A - military withdrawal",
+    "casualties": "N/A",
+    "description": "US forces completed withdrawal from Air Base 101 in Niamey following Niger's termination of the bilateral defense agreement.",
+    "sources": [
+      "AFRICOM",
+      "Washington Post",
+      "Stars and Stripes"
+    ],
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/3rd_AS_and_Total_Force_partners_enable_Air_Base_101_withdrawal_%288576225%29.jpg/960px-3rd_AS_and_Total_Force_partners_enable_Air_Base_101_withdrawal_%288576225%29.jpg"
+  },
+  {
+    "id": "battle-tinzaouaten",
+    "name": "Battle of Tinzaouaten",
+    "lat": 19.9333,
+    "lon": 2.9167,
+    "type": "ground",
+    "theater": "sahel",
+    "date": "2024-07-25T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Malian Armed Forces",
+      "Wagner Group",
+      "CSP-DPA (Tuareg rebels)",
+      "JNIM"
+    ],
+    "target": "Malian-Wagner convoy near Algerian border",
+    "casualties": "47-84 Wagner killed, 40-47 Malian soldiers killed",
+    "description": "Tuareg rebels ambushed a Malian-Wagner convoy in a three-day battle. Wagner's largest known loss of life in Africa, with possibly only three Russian fighters surviving.",
+    "sources": [
+      "CBS News",
+      "VOA",
+      "BBC",
+      "Africanews"
+    ]
+  },
+  {
+    "id": "us-withdrawal-agadez-ab201",
+    "name": "US Completes Withdrawal from Agadez Air Base 201",
+    "lat": 16.9556,
+    "lon": 8.0181,
+    "type": "political",
+    "theater": "sahel",
+    "date": "2024-08-05T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States (AFRICOM)",
+      "Niger military government"
+    ],
+    "target": "N/A - base handover",
+    "casualties": "N/A",
+    "description": "US completed withdrawal from Air Base 201 near Agadez, a $110 million drone base and the largest USAF-led construction project in history.",
+    "sources": [
+      "AFRICOM",
+      "Washington Post",
+      "CNN",
+      "Stars and Stripes"
+    ],
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Final_members_of_409th_AEG_return_from_AB_201_%288578373%29.jpg/960px-Final_members_of_409th_AEG_return_from_AB_201_%288578373%29.jpg"
+  },
+  {
+    "id": "barsalogho-massacre",
+    "name": "Barsalogho Massacre",
+    "lat": 13.4108,
+    "lon": -1.0522,
+    "type": "ground",
+    "theater": "sahel",
+    "date": "2024-08-24T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "JNIM",
+      "Burkinabe Armed Forces",
+      "Civilians"
+    ],
+    "target": "Civilians digging military trenches",
+    "casualties": "400-600 killed",
+    "description": "JNIM attacked hundreds of civilians forced by the military to dig defensive trenches. The deadliest massacre in Burkinabe history and deadliest single attack of the Sahel insurgency.",
+    "sources": [
+      "CNN",
+      "Human Rights Watch",
+      "Bellingcat",
+      "The New Humanitarian"
+    ]
+  },
+  {
+    "id": "djibo-siege-humanitarian-crisis",
+    "name": "Djibo Siege Humanitarian Emergency",
+    "lat": 14.0994,
+    "lon": -1.6255,
+    "type": "blockade",
+    "theater": "sahel",
+    "date": "2024-10-21T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "JNIM",
+      "Ansarul Islam",
+      "Burkinabe Armed Forces"
+    ],
+    "target": "City of Djibo and 300,000 residents",
+    "casualties": "Near-famine conditions (IPC Phase 5 risk)",
+    "description": "MSF suspended operations in Djibo after recurrent attacks. Residents had less than 3L of water per day, resorted to eating leaves.",
+    "sources": [
+      "MSF",
+      "ACAPS",
+      "FEWS NET",
+      "Norwegian Refugee Council"
+    ]
+  },
+  {
+    "id": "ndjamena-presidential-palace-attack",
+    "name": "Attack on Chad Presidential Palace",
+    "lat": 12.1067,
+    "lon": 15.0444,
+    "type": "ground",
+    "theater": "sahel",
+    "date": "2025-01-08T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Unknown attackers",
+      "Chad Presidential Guard"
+    ],
+    "target": "Presidential palace, N'Djamena",
+    "casualties": "20 killed (18 attackers, 2 guards)",
+    "description": "24 attackers armed with knives and machetes attempted to storm the presidential complex. President Deby was inside but unharmed.",
+    "sources": [
+      "Al Jazeera",
+      "Bloomberg",
+      "Xinhua",
+      "Africanews"
+    ]
+  },
+  {
+    "id": "aes-ecowas-formal-exit",
+    "name": "AES States Formally Leave ECOWAS",
+    "lat": 13.5137,
+    "lon": 2.1098,
+    "type": "political",
+    "theater": "sahel",
+    "date": "2025-01-29T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Mali",
+      "Burkina Faso",
+      "Niger",
+      "ECOWAS"
+    ],
+    "target": "ECOWAS membership",
+    "casualties": "N/A",
+    "description": "Niger, Mali, and Burkina Faso officially left ECOWAS after a one-year notice period.",
+    "sources": [
+      "VOA",
+      "Al Jazeera",
+      "JURIST"
+    ]
+  },
+  {
+    "id": "aes-operation-yereko-2",
+    "name": "AES Joint Operation Yereko 2",
+    "lat": 14.5,
+    "lon": 0.5,
+    "type": "ground",
+    "theater": "sahel",
+    "date": "2025-02-15T00:00:00Z",
+    "operation": "Operation Yereko 2",
+    "parties": [
+      "Mali Armed Forces",
+      "Burkina Faso Armed Forces",
+      "Niger Armed Forces"
+    ],
+    "target": "Jihadist groups in Liptako-Gourma tri-border area",
+    "casualties": "Multiple terrorist leaders neutralized",
+    "description": "The three AES armies conducted a tripartite joint operation targeting jihadist sanctuaries in the tri-border area.",
+    "sources": [
+      "Peoples Dispatch",
+      "Military Africa",
+      "ISS Africa"
+    ]
+  },
+  {
+    "id": "mali-fuel-blockade-jnim",
+    "name": "JNIM Fuel Blockade of Southern Mali",
+    "lat": 12.26,
+    "lon": -10.95,
+    "type": "blockade",
+    "theater": "sahel",
+    "date": "2025-09-03T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "JNIM",
+      "Malian Armed Forces"
+    ],
+    "target": "Fuel supply routes from Senegal, Guinea, Ivory Coast",
+    "casualties": "300+ fuel tankers destroyed",
+    "description": "JNIM announced a fuel blockade destroying over 300 tankers on national roads, crippling 95% of Mali's fuel imports.",
+    "sources": [
+      "Bellingcat",
+      "Al Jazeera",
+      "Janes",
+      "The Soufan Center"
+    ]
+  },
+  {
+    "id": "aes-unified-force-launch",
+    "name": "AES Launches Unified Military Force (FU-AES)",
+    "lat": 12.6392,
+    "lon": -8.0029,
+    "type": "political",
+    "theater": "sahel",
+    "date": "2025-12-20T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Mali",
+      "Burkina Faso",
+      "Niger"
+    ],
+    "target": "N/A - military force establishment",
+    "casualties": "N/A",
+    "description": "The AES inaugurated a 5,000-strong unified military force with headquarters in Niamey, integrating air power, intelligence sharing, and coordinated ground operations.",
+    "sources": [
+      "Peoples Dispatch",
+      "TRT Afrika",
+      "Military Africa"
+    ]
+  },
+  {
+    "id": "niamey-airport-attack-jan-2026",
+    "name": "ISSP/ISWAP Assault on Niamey Airport & Air Base 101",
+    "lat": 13.4815,
+    "lon": 2.1836,
+    "type": "ground",
+    "date": "2026-01-29T03:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "Islamic State Sahel Province",
+      "Islamic State West Africa Province",
+      "Niger Armed Forces",
+      "Africa Corps"
+    ],
+    "target": "Diori Hamani International Airport and Air Base 101, Niamey",
+    "casualties": "Niger: 20 attackers killed, 11 captured, 4 soldiers wounded (official); unconfirmed reports of 24 Nigerien soldiers and 3–4 Russian personnel killed",
+    "description": "30+ Islamic State militants on motorcycles, using drones and mortars, attacked Niamey's airport and the adjoining Air Base 101 in the early hours, destroying at least five military aircraft including a helicopter and damaging Air Côte d'Ivoire and Asky airliners. Gen. Tiani accused France, Benin and Côte d'Ivoire of sponsoring the attack without presenting evidence; the US moved Niger to Level 4 'Do Not Travel' the next day.",
+    "sources": [
+      "Semafor — https://www.semafor.com/article/01/30/2026/niger-leader-blames-france-benin-cte-divoire-for-airport-attack",
+      "Wikipedia (Al Jazeera / France 24 / AP / Long War Journal citations) — https://en.wikipedia.org/wiki/January_2026_Diori_Hamani_International_Airport_attack"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "mali-coordinated-attacks-kati",
+    "name": "JNIM/FLA Coordinated Attack on Kati Military Base",
+    "lat": 12.7454,
+    "lon": -8.0738,
+    "type": "ground",
+    "theater": "sahel",
+    "date": "2026-04-25T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "JNIM",
+      "Azawad Liberation Front",
+      "Malian Armed Forces",
+      "Russia Africa Corps"
+    ],
+    "target": "Kati military base, Defense Minister Sadio Camara",
+    "casualties": "Defense Minister Camara killed; Intelligence Chief Kone killed April 26; Army Chief Diarra wounded",
+    "description": "JNIM drove a car bomb into the Defense Minister's house. President Goita evacuated. Part of the largest coordinated offensive since the 2012 northern Mali capture.",
+    "sources": [
+      "Al Jazeera",
+      "NPR",
+      "FDD Long War Journal"
+    ]
+  },
+  {
+    "id": "mali-coordinated-attacks-sevare",
+    "name": "JNIM Attack on Sevare Airfield",
+    "lat": 14.5224,
+    "lon": -4.0921,
+    "type": "ground",
+    "theater": "sahel",
+    "date": "2026-04-25T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "JNIM",
+      "Malian Armed Forces",
+      "Russia Africa Corps"
+    ],
+    "target": "Sevare military airfield and Mopti area",
+    "casualties": "Unknown; city split between government and rebel control",
+    "description": "JNIM attacked the strategic Sevare airfield hosting Mali Air Force and Russian forces. The city was split under dual control.",
+    "sources": [
+      "Al Jazeera",
+      "FDD Long War Journal",
+      "NPR"
+    ]
+  },
+  {
+    "id": "kidal-rebel-recapture-2026",
+    "name": "Tuareg/JNIM Alliance Recaptures Kidal",
+    "lat": 18.4411,
+    "lon": 1.4078,
+    "type": "ground",
+    "theater": "sahel",
+    "date": "2026-04-25T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Azawad Liberation Front",
+      "JNIM",
+      "Malian Armed Forces",
+      "Russia Africa Corps"
+    ],
+    "target": "City of Kidal",
+    "casualties": "Unknown",
+    "description": "In unprecedented alliance, Tuareg separatists and JNIM jointly recaptured Kidal, reversing the November 2023 victory. Africa Corps confirmed withdrawal on April 27. Update: the Malian army, with Africa Corps, re-entered Kidal on 6 Oct 2026 after the FLA announced a 'strategic withdrawal'; the town is back under government control.",
+    "sources": [
+      "France 24",
+      "Al Jazeera",
+      "FDD",
+      "The New Arab",
+      "Al Jazeera — https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali"
+    ]
+  },
+  {
+    "id": "issp-labbezanga-capture",
+    "name": "ISSP Seizes Labbezanga Border Post",
+    "lat": 14.9333,
+    "lon": 0.2833,
+    "type": "ground",
+    "date": "2026-04-27T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "Islamic State Sahel Province",
+      "Malian Armed Forces",
+      "Russia Africa Corps"
+    ],
+    "target": "Labbezanga border post on Mali-Niger frontier",
+    "casualties": "Unknown",
+    "description": "ISSP forces captured Labbezanga, a key post on the Mali-Niger border, after Malian and Russian forces withdrew during the broader April 25 offensive. ISSP subsequently began probing military positions around the regional capital Menaka.",
+    "sources": [
+      "Critical Threats — https://www.criticalthreats.org/analysis/fall-of-northern-mali-jnim-fla-offensive-russia-issp-camara",
+      "Wikipedia — https://en.wikipedia.org/wiki/2026_Mali_offensives"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "jnim-bamako-blockade-reimposed",
+    "name": "JNIM Reimpose Full Blockade on Bamako",
+    "lat": 12.6392,
+    "lon": -8.0029,
+    "type": "blockade",
+    "date": "2026-04-28T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "JNIM",
+      "Malian Armed Forces"
+    ],
+    "target": "Bamako supply routes and 4 million residents",
+    "casualties": "N/A",
+    "description": "Two days after the April 25 offensive, JNIM announced a full blockade of Bamako, establishing checkpoints on all approaches and halting incoming and outgoing traffic. By April 30 over 250 vehicles were stranded on blocked roads.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/5/6/al-qaeda-linked-fighters-storm-mali-prison-block-food-supplies-to-bamako",
+      "Critical Threats — https://www.criticalthreats.org/analysis/mali-jnim-fla-somalia-shabaab-houthi-sudan-rsf-saf-nile-mozambique-prc-drc-m23-africa-file-april-30-2026"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "fla-jnim-tessalit-capture",
+    "name": "FLA and JNIM Capture Tessalit Military Base",
+    "lat": 20.2,
+    "lon": 0.9833,
+    "type": "ground",
+    "date": "2026-05-01T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "Azawad Liberation Front",
+      "JNIM",
+      "Malian Armed Forces",
+      "Russia Africa Corps"
+    ],
+    "target": "Tessalit military base near Algerian border",
+    "casualties": "Unknown",
+    "description": "FLA and JNIM seized the Tessalit military base after Malian and Russian forces withdrew southward. The capture completed rebel consolidation of the entire Kidal Region including Aguelhok and Anefis. Update: Malian army convoys reoccupied Anefis and Aguelhok on 3–5 Oct 2026; Tessalit's status was unconfirmed as of 13 Oct.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/2026_Mali_offensives",
+      "Critical Threats — https://www.criticalthreats.org/analysis/fall-of-northern-mali-jnim-fla-offensive-russia-issp-camara",
+      "RFI — https://www.rfi.fr/fr/afrique/20261005-mali-l-arm%C3%A9e-en-mouvement-dans-la-r%C3%A9gion-de-kidal"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "goita-defense-minister-self-appointment",
+    "name": "Goita Assumes Defense Ministry After Camara Death",
+    "lat": 12.6392,
+    "lon": -8.0029,
+    "type": "political",
+    "date": "2026-05-04T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Assimi Goita",
+      "Malian transitional government"
+    ],
+    "target": "N/A - leadership restructuring",
+    "casualties": "N/A",
+    "description": "President Assimi Goita appointed himself Defense Minister following Sadio Camara's death in the April 25 attacks. The move consolidated all political and military authority under Goita as the junta faced its gravest crisis.",
+    "sources": [
+      "Washington Post — https://www.washingtonpost.com/world/2026/05/04/mali-defense-minister-junta-assimi-goita/93d2e596-47dd-11f1-a119-857cd2bf4fd4_story.html",
+      "Al Jazeera — https://www.aljazeera.com/news/2026/4/26/mali-rattled-by-ongoing-armed-attacks-what-to-know"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "jnim-kenieroba-prison-attack",
+    "name": "JNIM Storms Kenieroba Central Prison",
+    "lat": 12.1,
+    "lon": -8.32,
+    "type": "ground",
+    "date": "2026-05-06T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "JNIM",
+      "Malian Armed Forces"
+    ],
+    "target": "Kenieroba Central Prison housing 2,500 inmates",
+    "casualties": "Unknown",
+    "description": "JNIM fighters stormed Kenieroba Central Prison, dubbed Africa's Alcatraz, located 60 km southwest of Bamako. The facility held 2,500 prisoners including 72 high-value detainees and captured JNIM fighters. Attackers set vehicles ablaze inside the compound.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/5/6/al-qaeda-linked-fighters-storm-mali-prison-block-food-supplies-to-bamako",
+      "Africa Center — https://africacenter.org/daily-media-review/africa-media-review-for-may-7-2026/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "jnim-mopti-village-massacres-may",
+    "name": "JNIM Village Attacks Kill 70+ in Mopti Region",
+    "lat": 14.35,
+    "lon": -3.61,
+    "type": "ground",
+    "date": "2026-05-07T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "JNIM",
+      "Dan Na Ambassagou militia",
+      "Civilians"
+    ],
+    "target": "Villages of Korikori, Gomossogou, Kouroude, and Dougara",
+    "casualties": "70+ killed over two days",
+    "description": "JNIM attacked multiple villages in Mopti Region over two days. On May 7 fighters killed over 30 in Korikori and Gomossogou in apparent retaliation against Dan Na Ambassagou militia. On May 8, 40 more were killed in Kouroude and Dougara.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/2026_Mali_offensives"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "jnim-bamako-kayes-bus-mine",
+    "name": "JNIM Landmine Kills 8 on Bamako-Kayes Highway",
+    "lat": 12.6392,
+    "lon": -8.0029,
+    "type": "ground",
+    "date": "2026-06-01T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "JNIM",
+      "Civilians"
+    ],
+    "target": "Civilian bus on Bamako-Kayes highway",
+    "casualties": "8 killed, 42 injured",
+    "description": "A JNIM landmine detonated under a civilian bus on the Bamako-Kayes highway, killing eight and injuring 42. The attack illustrated JNIM's ability to disrupt transport corridors across southern Mali during the ongoing blockade.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/2026_Mali_offensives"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "jnim-fla-second-offensive-july",
+    "name": "Second Coordinated FLA/JNIM Offensive Across Mali",
+    "lat": 15.8833,
+    "lon": 2.0333,
+    "type": "ground",
+    "date": "2026-07-04T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "JNIM",
+      "Azawad Liberation Front",
+      "Malian Armed Forces",
+      "Russia Africa Corps"
+    ],
+    "target": "Anefis, Gao, Aguelhok, Bandiagara, Kati, Kenieroba prison",
+    "casualties": "30+ soldiers killed; Mali claimed 100 militants killed",
+    "description": "FLA and JNIM launched a second coordinated offensive after a two-month operational pause, simultaneously attacking Anefis, Gao, Aguelhok, Bandiagara, Kati, and again the Kenieroba prison. Anefis was the primary target with FLA claiming control of the town.",
+    "sources": [
+      "France 24 — https://www.france24.com/en/live-news/20260704-mali-hit-by-new-wave-of-coordinated-attacks",
+      "Critical Threats — https://www.criticalthreats.org/analysis/jnim-fla-mali-sudan-rsf-saf-car-russia-burundi-drc-m23"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "fla-russian-helicopter-shootdown-anefis",
+    "name": "FLA Shoots Down Russian Mi-24 Near Anefis",
+    "lat": 15.8833,
+    "lon": 2.0333,
+    "type": "ground",
+    "date": "2026-07-05T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "Azawad Liberation Front",
+      "Russia Africa Corps"
+    ],
+    "target": "Africa Corps Mi-24P helicopter and relief convoy",
+    "casualties": "Helicopter crew killed; additional convoy casualties unknown",
+    "description": "FLA fighters ambushed an Africa Corps relief convoy moving from Gao toward Anefis and shot down a Mi-24P attack helicopter near Tabrichat. The shootdown was verified by OSINT analysts and marked a significant escalation in rebel anti-aircraft capability.",
+    "sources": [
+      "The Insider — https://theins.press/en/news/294511",
+      "Defence Blog — https://defence-blog.com/tuareg-fighters-shoot-down-russian-helicopter-in-mali/",
+      "The Deep Dive — https://thedeepdive.ca/tuareg-rebels-claim-to-have-shot-down-a-russian-helicopter-in-mali-as-fighting-rages-over-anefis/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "niger-tillaberi-ambush-july",
+    "name": "Jihadist Ambush Kills 16 Niger Soldiers in Tillaberi",
+    "lat": 14.3,
+    "lon": 0.73,
+    "type": "ground",
+    "date": "2026-07-17T00:00:00Z",
+    "operation": "Operation Niyya",
+    "parties": [
+      "Jihadist fighters",
+      "Niger Armed Forces"
+    ],
+    "target": "Niger military liaison detachment on Bankilare-Tera axis",
+    "casualties": "16 soldiers killed, 23 wounded; 15 attackers reportedly killed",
+    "description": "Jihadist fighters ambushed a Niger military liaison mission near Doungouro village on the Bankilare-Tera axis in Tillaberi Region. Reinforcements from Tera and air support forced the attackers to retreat. The AU Commission condemned the attack.",
+    "sources": [
+      "GAT Report — https://www.gat.report/87678/terrorist-ambush-kills-16-soldiers-in-nigers-tillaberi/",
+      "Advocate Nigeria — https://advocatengr.com/2026/07/19/terrorists-kill-16-soldiers-in-niger-republic/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "fla-anefis-convoy-ambush-july",
+    "name": "FLA Ambushes Mali Convoy Near Anefis",
+    "lat": 16.0,
+    "lon": 1.5,
+    "type": "ground",
+    "date": "2026-07-17T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "Azawad Liberation Front",
+      "Malian Armed Forces",
+      "Russia Africa Corps"
+    ],
+    "target": "Malian-Africa Corps relief convoy returning from Anefis",
+    "casualties": "50 soldiers killed, 20 captured (FLA claim)",
+    "description": "FLA fighters ambushed a Malian-Africa Corps convoy on the return route from Anefis, where government forces had briefly recaptured the town on July 9. The FLA claimed 50 soldiers killed and 20 captured.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/2026_Mali_offensives"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "jnim-kouakourou-capture",
+    "name": "JNIM Overruns Kouakourou, Shoots Down Helicopter",
+    "lat": 14.02,
+    "lon": -4.74,
+    "type": "ground",
+    "date": "2026-07-18T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "JNIM",
+      "Malian Armed Forces"
+    ],
+    "target": "Kouakourou military camp and town in Mopti Region",
+    "casualties": "Multiple soldiers killed; Mi-24 helicopter crew killed",
+    "description": "JNIM overran the military camp in Kouakourou in the Cercle de Djenne, forcing the population to flee. When three helicopters were dispatched the next day to evacuate casualties, JNIM fighters shot down and destroyed one Mi-24, killing its crew.",
+    "sources": [
+      "Critical Threats — https://www.criticalthreats.org/analysis/jnim-fla-mali-sudan-rsf-saf-car-russia-burundi-drc-m23",
+      "Wikipedia — https://en.wikipedia.org/wiki/2026_Mali_offensives"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "jnim-san-barracks-attack",
+    "name": "JNIM Attacks San Barracks in Segou Region",
+    "lat": 13.3,
+    "lon": -4.9,
+    "type": "ground",
+    "date": "2026-08-09T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "JNIM",
+      "Malian Armed Forces"
+    ],
+    "target": "San military barracks in Segou Region",
+    "casualties": "10 soldiers and 40 militants killed (Malian army figures)",
+    "description": "JNIM claimed full control of the army barracks in San, Segou Region, releasing video of fighters inside the base. The Malian army disputed this, stating the attack was repelled and the facility remained under government control.",
+    "sources": [
+      "Arab News — https://www.arabnews.com/node/2654037/world",
+      "West African Voice Network — https://www.wavn.org/mali-army-says-san-military-base-attack-repelled-as-jnim-claims-victory/",
+      "BBC — https://www.bbc.com/news/articles/cly8j7ygwvlo"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "mali-pm-algiers-visit-aug2026",
+    "name": "Mali PM Maiga in Algiers as Ties Thaw",
+    "lat": 36.7538,
+    "lon": 3.0588,
+    "type": "political",
+    "date": "2026-08-24T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "Mali",
+      "Algeria"
+    ],
+    "target": "Mali-Algeria relations",
+    "casualties": "N/A",
+    "description": "Prime Minister Abdoulaye Maiga met President Tebboune in Algiers after the two states restored diplomatic ties in July 2026, ending more than a year of rupture. The visit produced an invitation for Goita to visit Algeria, and Algeria's PM went to Bamako in mid-September. AFP sources later said Algeria may have asked Tuareg rebels not to resist the army's October push on Kidal.",
+    "sources": [
+      "CTP Africa File, Aug 27 2026 — https://www.criticalthreats.org/analysis/ethiopia-tplf-fano-libya-lna-mali-fla-algeria-morocco-togo-congo-russia-africa-file-august-27-2026",
+      "The Sahel Brief, Sep 15 2026 — https://buttondown.com/TheSahelBrief/archive/sahel-morning-brief-15-september-2026/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "niamey-mutiny-aug2026",
+    "name": "Army Mutiny Hits Niamey Airport Base and Palace Area",
+    "lat": 13.4815,
+    "lon": 2.1836,
+    "type": "political",
+    "date": "2026-08-29T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Niger mutineers",
+      "Niger junta (CNSP)"
+    ],
+    "target": "Air Base 101 at Diori Hamani airport, presidential palace area, state broadcaster RTN",
+    "casualties": "Dozens of soldiers reported killed or arrested",
+    "description": "Soldiers, reportedly from Ouallam, Tera and Dosso units that had suffered heavy losses to IS-Sahel, detained comrades and opened fire at sensitive sites after midnight. The state broadcaster went off air. The junta said it regained control within hours, and the AES called it a destabilisation plot. Two weeks later Tiani replaced the army chief of staff.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/8/30/nigers-military-led-government-says-it-contained-mutiny-what-next",
+      "Sahara Reporters — https://saharareporters.com/2026/08/29/explosions-rock-niger-republic-capital-niamey-gunmen-target-airport-military-base"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "jnim-dioura-camp-attack-sep2026",
+    "name": "JNIM Overruns Dioura Camp, ~100 Soldiers Killed",
+    "lat": 14.82,
+    "lon": -5.27,
+    "type": "ground",
+    "date": "2026-09-10T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "JNIM",
+      "Malian Armed Forces",
+      "Africa Corps"
+    ],
+    "target": "Malian army camp at Dioura, central Mali",
+    "casualties": "At least 100 soldiers and 5 Africa Corps personnel killed; dozens captured (AFP/RFI sources; unconfirmed by army)",
+    "description": "JNIM stormed and claimed full control of the Dioura camp. First AFP tolls of at least 50 soldiers roughly doubled within days, and JNIM videos showed dozens of prisoners. The army said only that it neutralised dozens of attackers. It is the deadliest single attack on the army in this window. Approximate coordinates.",
+    "sources": [
+      "Le Guide/AFP — https://leguide.ma/au-mali-au-moins-50-militaires-et-cinq-mercenaires-russes-tues-jeudi-dans-une-attaque-djihadiste/",
+      "Arab News/AFP — https://www.arabnews.com/world/death-toll-passes-100-soldiers-in-mali-attack-last-week-sources-3002283",
+      "RFI via AllAfrica — https://fr.allafrica.com/stories/202609190066.html"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "niger-army-chief-replaced-sep2026",
+    "name": "Tiani Replaces Niger Army Chief After Mutiny",
+    "lat": 13.5116,
+    "lon": 2.1254,
+    "type": "political",
+    "date": "2026-09-11T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Niger junta (CNSP)"
+    ],
+    "target": "Chief of staff of the armed forces",
+    "casualties": "N/A",
+    "description": "General Tiani replaced chief of staff Moussa Salaou Barmou with Mamane Sani Kiaou without giving a reason, two weeks after the Aug 29 mutiny in Niamey.",
+    "sources": [
+      "AP — https://apnews.com/article/niger-new-military-chief-mutiny-12ecef2a363e00f825274ca712ef948b",
+      "Wikipedia, 2026 in Niger — https://en.wikipedia.org/wiki/2026_in_Niger"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "jnim-fuel-convoys-kolokani-sep2026",
+    "name": "JNIM Burns Fuel Convoys on Senegal-Bamako Route",
+    "lat": 13.57,
+    "lon": -8.03,
+    "type": "blockade",
+    "date": "2026-09-13T00:00:00Z",
+    "operation": "JNIM blockade of Bamako",
+    "parties": [
+      "JNIM",
+      "Malian Armed Forces"
+    ],
+    "target": "Army-escorted fuel convoys from Senegal (Diedieni-Kolokani, Sep 13; Kaniera-Lakamane, Sep 14)",
+    "casualties": "About 20 trucks burned; some escort soldiers killed or captured (RFI local sources)",
+    "description": "JNIM hit an escorted fuel convoy about 100 km from Bamako on Sep 13, and the next day a convoy of more than 80 tankers near Kaniera-Lakamane. This showed the fuel blockade on the capital still enforced in mid-September. The army said only that it had responded vigorously.",
+    "sources": [
+      "The Sahel Brief (citing RFI/AFP), Sep 15 2026 — https://buttondown.com/TheSahelBrief/archive/sahel-morning-brief-15-september-2026/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "us-dfc-dasa-uranium-sep2026",
+    "name": "US DFC Approves $414M for Niger's Dasa Uranium Mine",
+    "lat": 17.95,
+    "lon": 7.95,
+    "type": "economic",
+    "date": "2026-09-17T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "US International Development Finance Corporation",
+      "Global Atomic",
+      "Niger"
+    ],
+    "target": "Dasa uranium project, Agadez region",
+    "casualties": "N/A",
+    "description": "The US DFC approved a debt facility of up to $414 million for Global Atomic's Dasa project, two years after US troops left Niger. A week later Niamey raised its stake in the Madaouela uranium project from 10% to 40%. The pair marks a re-opening of Niger's uranium sector to Western capital on junta terms. Approximate coordinates.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/9/17/us-approves-414m-uranium-investment-in-niger-two-years-after-troops-left",
+      "World Nuclear News — https://www.world-nuclear-news.org/articles/atomic-eagle-reaches-agreement-on-niger-uranium-project"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "kassela-checkpoint-attack-sep2026",
+    "name": "Militants Hit Kassela Checkpoint Near Bamako",
+    "lat": 12.57,
+    "lon": -7.7,
+    "type": "ground",
+    "date": "2026-09-18T00:00:00Z",
+    "operation": "JNIM blockade of Bamako",
+    "parties": [
+      "JNIM (reported)",
+      "Malian Armed Forces"
+    ],
+    "target": "Kassela checkpoint, about 36 km from Bamako",
+    "casualties": "Unconfirmed",
+    "description": "On the night of Sep 18–19, militants struck a checkpoint on the capital's eastern approach while a drone hit a hangar at the Sevare base in central Mali. Both came days before Mali's 66th independence anniversary, at which Goita acknowledged the violence. Approximate coordinates.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/9/22/mali-marks-independence-amid-a-worsening-security-crisis",
+      "Arab News/AFP — https://www.arabnews.com/world/death-toll-passes-100-soldiers-in-mali-attack-last-week-sources-3002283"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "issp-dabagu-base-attack-sep2026",
+    "name": "IS-Sahel Attack on Dabagu Base Kills 38 Soldiers",
+    "lat": 16.13,
+    "lon": 4.79,
+    "type": "ground",
+    "date": "2026-09-23T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Islamic State Sahel Province",
+      "Niger Armed Forces"
+    ],
+    "target": "Dabagu military base, Tahoua region, near the Malian border",
+    "casualties": "38 soldiers killed, several missing (Niger Ministry of Defence)",
+    "description": "IS-Sahel attacked the Dabagu base, about 450 km from Niamey, on Wednesday Sep 23. The Defence Ministry announced it the next day alongside a same-day attack at Abala. Together they are the deadliest day for Niger's forces in this window. Approximate coordinates (Tillia area); the base was not precisely located in reporting.",
+    "sources": [
+      "GNA/AFP — https://gna.org.gh/2026/09/at-least-57-security-personnel-killed-in-is-attacks-in-niger/",
+      "DH/Belga — https://www.dhnet.be/dernieres-depeches/2026/09/25/niger-57-morts-lors-de-deux-offensives-de-letat-islamique-VBSDYEAJ5BHDTDMV7DAPISUP3U/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "issp-abala-attack-sep2026",
+    "name": "IS-Sahel Attack at Abala Kills 19 Gendarmes",
+    "lat": 14.93,
+    "lon": 3.43,
+    "type": "ground",
+    "date": "2026-09-23T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Islamic State Sahel Province",
+      "Niger security forces"
+    ],
+    "target": "Security post at Abala, Filingue department, Tillaberi region",
+    "casualties": "19 military police or gendarmes killed (Niger Ministry of Defence)",
+    "description": "This was the second IS-Sahel attack of Sep 23, about 250 km from Niamey, bringing the day's toll to at least 57 security personnel. English wires say military police; Belga says gendarmes.",
+    "sources": [
+      "Newcastle Herald/AAP — https://www.newcastleherald.com.au/story/9357196/fifty-seven-security-personnel-killed-in-niger-attacks/",
+      "DH/Belga — https://www.dhnet.be/dernieres-depeches/2026/09/25/niger-57-morts-lors-de-deux-offensives-de-letat-islamique-VBSDYEAJ5BHDTDMV7DAPISUP3U/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "mali-airstrikes-anefis-tinzaouaten-oct2026",
+    "name": "Malian Drone Strikes Ahead of Kidal Push",
+    "lat": 18.06,
+    "lon": 0.6,
+    "type": "airstrike",
+    "date": "2026-10-04T00:00:00Z",
+    "operation": "Kidal recapture offensive",
+    "parties": [
+      "Malian Armed Forces",
+      "Africa Corps",
+      "FLA",
+      "JNIM"
+    ],
+    "target": "FLA and JNIM positions near Anefis, Kidal and Tinzaouaten",
+    "casualties": "At least 10 militants killed (Malian officials); FLA alleges civilian casualties",
+    "description": "On Oct 4–6, Malian forces struck FLA and JNIM positions near Anefis, Kidal town and Tinzaouaten, reportedly with Turkish TB2 and Akinci drones. This followed an Oct 3 convoy of nearly 300 vehicles from Gao to the Anefis bases, then convoys to Aguelhok and Kidal.",
+    "sources": [
+      "CTP Africa File, Oct 8 2026 — https://www.criticalthreats.org/analysis/Ethiopia-eritrea-tigray-tplf-egypt-somalia-sudan-saf-mali-fla-jnim",
+      "RFI — https://www.rfi.fr/fr/afrique/20261005-mali-l-arm%C3%A9e-en-mouvement-dans-la-r%C3%A9gion-de-kidal",
+      "Abamako — https://news.abamako.com/h/305970.html"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "mali-army-retakes-kidal-oct2026",
+    "name": "Malian Army Retakes Kidal as FLA Withdraws",
+    "lat": 18.4411,
+    "lon": 1.4078,
+    "type": "ground",
+    "date": "2026-10-06T00:00:00Z",
+    "operation": "Kidal recapture offensive",
+    "parties": [
+      "Malian Armed Forces",
+      "Africa Corps",
+      "FLA"
+    ],
+    "target": "Kidal town",
+    "casualties": "None reported",
+    "description": "Malian troops backed by Africa Corps entered Kidal five months after FLA and JNIM took it in April. The FLA called it a temporary, controlled withdrawal under Russian air attack. It said the army entered without a fight, while the government described intense air-ground operations. The army then announced an offensive in the In-Tassik, Tin-Assalak and Abeibara sectors.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali",
+      "Reuters — https://www.reuters.com/world/mali-separatists-announce-withdrawal-strategic-northern-mali-town-2026-10-06/",
+      "Arab News — https://www.arabnews.com/world/what-changes-with-malis-recapture-of-kidal-3005115"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "niger-imf-staff-level-deal-oct2026",
+    "name": "Niger Reaches $203M IMF Staff-Level Deal",
+    "lat": 13.5116,
+    "lon": 2.1254,
+    "type": "economic",
+    "date": "2026-10-09T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "IMF",
+      "Niger"
+    ],
+    "target": "38-month Extended Credit Facility",
+    "casualties": "N/A",
+    "description": "The IMF reached a staff-level agreement with Niger on a $203 million, 38-month Extended Credit Facility, pending Executive Board approval in December. It is the junta's main external financing lifeline in the window. Update (Dec 2026): On 2 December the IMF Executive Board completed Niger's final 2021–2026 ECF review ($33M disbursement) and approved a new 38-month, $203M ECF arrangement (announced 8 December).",
+    "sources": [
+      "Africanews — https://www.africanews.com/2026/10/09/niger-set-for-200-million-financial-package-from-imf/",
+      "Ecofin Agency — https://www.ecofinagency.com/news/0910-59600-niger-reaches-imf-staff-level-deal-on-203-million-financing-programme",
+      "IMF — https://www.imf.org/en/news/articles/2026/12/08/pr26397-niger-imf-executive-board-approves-203-m-under-extended-credit-facility"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "aes-ecowas-dakar-talks-oct2026",
+    "name": "AES and ECOWAS Hold First Formal Talks in Dakar",
+    "lat": 14.7167,
+    "lon": -17.4677,
+    "type": "political",
+    "date": "2026-10-17T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Alliance of Sahel States (AES)",
+      "ECOWAS"
+    ],
+    "target": "Post-exit regional trade, transit, and free-movement framework",
+    "casualties": "None reported",
+    "description": "Delegations from the Alliance of Sahel States (Mali, Burkina Faso, and Niger) and ECOWAS held their first formal high-level talks in Dakar since the trio formally exited the regional bloc in January 2025. Both sides formed joint working groups to draft a cooperation framework covering trade corridors and temporary visa-free movement, while the AES ruled out reintegration and insisted on strictly entity-to-entity ties.",
+    "sources": [
+      "Sahel Watch — https://sahel.watch/en/ecowas-aes-negotiations-dakar-october-2026/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "issp-tagadayat-massacre-menaka-oct2026",
+    "name": "IS-Sahel Massacre in Tagadayat Kills 54 Civilians",
+    "lat": 15.62,
+    "lon": 2.52,
+    "type": "ground",
+    "date": "2026-10-18T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Islamic State Sahel Province (ISSP)",
+      "Idaksahak civilians",
+      "Malian Armed Forces"
+    ],
+    "target": "Pastoralist camps in Tagadayat, Menaka region",
+    "casualties": "54 civilians killed",
+    "description": "Overnight October 18-19, fighters attributed to the Islamic State Sahel Province arrived on motorcycles and raided pastoralist Idaksahak camps at Tagadayat, roughly 35-40 km south-southeast of Menaka town. Community leaders initially reported 48-50 dead before Malian military patrols updated the toll to 54 bodies recovered. Locals said the militants retaliated over accusations that residents had tipped off the army ahead of a drone strike, triggering mass flight toward Menaka.",
+    "sources": [
+      "Associated Press — https://apnews.com/article/mali-attack-menaka-deaths-sahel-tuareg-issp-b65482e0b8f3b814e2465ab61c41ee1f",
+      "APA News — https://apanews.net/mali-48-civilians-killed-in-suspected-is-massacre/",
+      "Washington Post — https://www.washingtonpost.com/world/2026/10/20/mali-attack-menaka-deaths-sahel-tuareg-issp/eba6d9c2-cc98-11f1-ac04-9f58578a68b4_story.html",
+      "Africanews — https://www.africanews.com/2026/10/20/more-than-40-civilians-killed-in-mali-attack-blamed-on-islamic-state/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "salvador-pass-drone-strike-niger-oct2026",
+    "name": "Drone Strike Hits Northern Niger Salvador Pass; Niamey Blames Chad",
+    "lat": 23.2811,
+    "lon": 12.1947,
+    "type": "airstrike",
+    "date": "2026-10-24T01:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Niger",
+      "Chad",
+      "France"
+    ],
+    "target": "Civilian vehicles in Emi Lulu area of Salvador Pass, Agadez region",
+    "casualties": "2 civilians killed, several injured",
+    "description": "Around 01:00 local time on October 24, a drone strike hit the Emi Lulu area of northern Niger's Salvador Pass near the Libyan and Algerian borders, killing two civilians and damaging vehicles. On October 26, Niger's junta condemned the strike as an act of aggression by Chad with French backing, summoned the Chadian ambassador, and vowed to take the case to the UN Security Council and African Union. N'Djamena denied any involvement and welcomed an independent probe.",
+    "sources": [
+      "Africanews — https://www.africanews.com/2026/10/27/niger-accuses-chad-of-drone-attack-that-killed-two-civilians/",
+      "Military Africa — https://www.military.africa/2026/11/niger-accuses-chad-france-deadly-drone-strike/",
+      "Channel Africa — https://www.channelafrica.co.za/channelafrica/news/niger-chad-trade-accusations-over-border-drone-strike/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "algeria-deploys-troops-northern-niger-oct2026",
+    "name": "Algeria Authorizes First Foreign Troop Deployment Since 1973 to Niger",
+    "lat": 18.7369,
+    "lon": 7.3853,
+    "type": "ground",
+    "date": "2026-10-26T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Algeria (People's National Army)",
+      "Niger"
+    ],
+    "target": "Northern Niger border security, Arlit-Agadez corridor, and energy assets",
+    "casualties": "None reported",
+    "description": "Both chambers of Algeria's parliament voted overwhelmingly on October 25-26 to approve President Abdelmadjid Tebboune's proposal to deploy People's National Army ground units into northern Niger, breaking a 53-year non-intervention doctrine under Article 91 of the 2020 constitution. Ground detachments reached Arlit and began escorting fuel convoys toward Agadez by late October and early November to counter border militancy and protect the Kafra oil block and planned Trans-Saharan gas pipeline.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/10/26/algerias-military-deployment-to-niger-whats-behind-the-move",
+      "Critical Threats Project — https://www.criticalthreats.org/analysis/al-shabaab-somalia-algeria-niger-libya-morocco-haftar",
+      "The Guardian Nigeria — https://guardian.ng/news/world/africa/algeria-deploys-troops-to-niger-in-strategic-shift-towards-sahel/",
+      "Defence24 — https://defence24.com/geopolitics/algeria-sends-troops-to-niger-what-about-russia"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "burkina-kills-jnim-commander-konga-oct2026",
+    "name": "Burkinabe Forces Kill JNIM Commander Saidou Diallo in Konga Forest",
+    "lat": 13.005,
+    "lon": -2.852,
+    "type": "ground",
+    "date": "2026-10-29T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Burkina Faso Armed Forces (FORSATEC/BIR)",
+      "JNIM"
+    ],
+    "target": "JNIM command base in Konga forest, Sourou province",
+    "casualties": "JNIM commander Saidou Diallo and several militants killed",
+    "description": "Specialized Burkinabe counter-terrorism units killed senior JNIM commander and logistics deputy Saidou Diallo (alias Djabiri Mangan) alongside several fighters during a raid in the Konga forest in Sourou province on October 29. Concurrent late-October sweeps by Rapid Intervention Battalions in the eastern Noaho forest also reportedly destroyed militant bases and killed at least ten suspected JNIM fighters.",
+    "sources": [
+      "APA News — https://fr.apanews.net/news/burkina-un-chef-terroriste-tue-dans-le-sourou/",
+      "International Crisis Group (CrisisWatch) — https://www.crisisgroup.org/africa/sahel/burkina-faso"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "guinea-mining-crackdown-mali-influx-nov2026",
+    "name": "Guinea Gold Mining Crackdown Drives 160,000 Displaced into Mali",
+    "lat": 11.9589,
+    "lon": -8.785,
+    "type": "economic",
+    "date": "2026-11-02T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Guinea",
+      "Mali",
+      "Burkina Faso"
+    ],
+    "target": "Artisanal gold mining sites in Siguiri and Mali-Guinea border at Kouremale",
+    "casualties": "None reported; ~160,000 displaced and over 1,200 arrested",
+    "description": "Enforcement of Guinea's November 2 ban on unauthorized artisanal gold mining in northeastern Siguiri—involving security raids and over 1,200 arrests—drove roughly 160,000 miners and families across the border into Mali, according to Malian authorities and WHO estimates. About 60,000 massed at the border town of Kouremale while 100,000 moved toward Bamako, prompting Mali to declare a humanitarian emergency amid regional friction and militant infiltration fears.",
+    "sources": [
+      "The Guardian — https://www.theguardian.com/world/2026/nov/17/guinea-mining-crackdown-illgal-exodus-sahel",
+      "Africanews — https://www.africanews.com/2026/11/11/gold-miners-expelled-by-guinea-start-leaving-assembly-site-in-mali/",
+      "APA News — https://apanews.net/mali-reports-nearly-160000-arrivals-from-guinea-increases-assistance/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "mali-army-fulani-executions-koulikoro-nov2026",
+    "name": "Malian Soldiers Execute and Mutilate Five Fulani Civilians in Daba",
+    "lat": 12.8627,
+    "lon": -7.5599,
+    "type": "ground",
+    "date": "2026-11-05T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Malian Armed Forces",
+      "Fulani civilians"
+    ],
+    "target": "Fulani hamlet of Daba, Koulikoro region",
+    "casualties": "5 civilians executed",
+    "description": "During a counter-insurgency sweep in the Fulani hamlet of Daba in Mali's Koulikoro region on November 5, Malian soldiers detained, tortured, summarily executed, and mutilated five civilians—four men and a 16-year-old boy from the same family—while looting homes and burning property, Human Rights Watch reported in December. The killings highlighted continued state reprisal abuses against Fulani communities near the approaches to Bamako.",
+    "sources": [
+      "Human Rights Watch — https://www.hrw.org/news/2026/12/08/mali-military-killed-mutilated-civilians-on-ethnic-basis",
+      "Arab News — https://www.arabnews.com/world/hrw-says-mali-military-killed-civilians-because-of-ethnicity-3015695",
+      "AllAfrica — https://allafrica.com/view/group/main/main/id/00099086.html"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "aes-ministers-ouagadougou-joint-force-nov2026",
+    "name": "AES Council of Ministers Meets in Ouagadougou on Joint Force",
+    "lat": 12.3714,
+    "lon": -1.5197,
+    "type": "political",
+    "date": "2026-11-11T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Alliance of Sahel States (AES)",
+      "Burkina Faso",
+      "Mali",
+      "Niger"
+    ],
+    "target": "AES Unified Military Force (FU-AES) and Year II Roadmap",
+    "casualties": "None reported",
+    "description": "Ministers from Burkina Faso, Mali, and Niger convened in Ouagadougou on November 11-12 under Burkinabe Defense Minister Maj. Gen. Celestin Simpore to evaluate the confederation's Year II Roadmap and expand the operational autonomy of the AES Unified Military Force. On December 7, AES justice ministers also met in Ouagadougou to align confederal counter-terrorism jurisdictions ahead of the Third AES Heads of State Summit set for December 23.",
+    "sources": [
+      "Benin Web TV — https://beninwebtv.com/en/aes-burkina-faso-mali-and-niger-review-the-texts-of-their-future-jurisdictions/",
+      "AfricaNews.it — https://www.africanews.it/english/burkina-faso-alliance-of-sahel-states-aes-confederation-a-joint-council-of-ministers-to-assess-the-implementation-of-the-second-year-roadmap/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "jnim-fada-ngourma-balga-attacks-nov2026",
+    "name": "JNIM Strikes Fada N'Gourma Base by Drone, Claims Balga and North Posts",
+    "lat": 12.0616,
+    "lon": 0.3584,
+    "type": "ground",
+    "date": "2026-11-13T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "JNIM",
+      "Burkina Faso Armed Forces",
+      "Volunteers for the Defense of the Homeland (VDP)"
+    ],
+    "target": "Military bases in Fada N'Gourma, Balga, Bango, and Sabce",
+    "casualties": "At least 4 soldiers killed in Fada N'Gourma; further losses unknown",
+    "description": "In a mid-November escalation across eastern and northern Burkina Faso, JNIM launched a drone strike on a military base in the eastern regional capital of Fada N'Gourma on November 13, killing at least four soldiers while tightening pressure around the city. Between November 13 and 15, militants also claimed control of army posts in Bango (Yatenga) and Sabce (Centre-Nord) as well as a joint military-VDP base in Balga.",
+    "sources": [
+      "International Crisis Group (CrisisWatch) — https://www.crisisgroup.org/africa/sahel/burkina-faso",
+      "TRAC — https://trackingterrorism.org/chatter/jnim-army-vdp-balga-fada-ngourma-gourma-burkina-faso-trac/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "boko-haram-baroua-ambush-diffa-nov2026",
+    "name": "Boko Haram Ambush Near Baroua Kills 11 Nigerien Soldiers",
+    "lat": 13.8617,
+    "lon": 13.1117,
+    "type": "ground",
+    "date": "2026-11-24T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Boko Haram",
+      "Nigerien Armed Forces"
+    ],
+    "target": "Nigerien military patrol near Baroua, Diffa region",
+    "casualties": "11 soldiers killed, 5 wounded; 22 militants claimed killed",
+    "description": "Boko Haram fighters ambushed a Nigerien army patrol near Baroua in southeastern Niger's Diffa region along the Lake Chad basin on November 24. Niger's Ministry of Defense confirmed 11 soldiers killed and five wounded, while stating that 22 militants were neutralized during the clash.",
+    "sources": [
+      "CGTN — https://newsaf.cgtn.com/news/2026-11-25/Attackers-kill-11-Niger-soldiers-in-Diffa-region-1SmkwArRw88/p.html",
+      "International Crisis Group (CrisisWatch) — https://www.crisisgroup.org/africa/sahel/niger"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "issp-sanam-national-guard-attack-nov2026",
+    "name": "IS-Sahel Pre-Dawn Raid on Sanam Post Kills 13 Nigerien Soldiers",
+    "lat": 14.7028,
+    "lon": 3.9722,
+    "type": "ground",
+    "date": "2026-11-26T04:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Islamic State Sahel Province (ISSP)",
+      "Nigerien National Guard"
+    ],
+    "target": "National Guard outpost in Sanam, Tillaberi region",
+    "casualties": "At least 13 soldiers killed, 20 wounded; several attackers killed",
+    "description": "Heavily armed assailants attributed to the Islamic State Sahel Province launched a pre-dawn assault on a Nigerien National Guard compound in Sanam, Tillaberi region, near the Malian border. Niger's Defense Ministry reported at least 13 National Guard members killed and 20 wounded—striking days after the lethal Baroua ambush in Diffa and adding to mounting casualties across General Abdourahamane Tiani's forces.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack",
+      "Associated Press — https://apnews.com/article/niger-soldiers-killed-attack-fab7f1520d4fab4ec10b2575ddfdab03",
+      "Daily News Egypt — https://africa.dailynewsegypt.com/niger-sanam-attack/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "nigeria-borno-iswap-clashes-dec2026",
+    "name": "Nigerian Forces Repel ISWAP Attacks Across Borno, Kill Commanders",
+    "lat": 12.2547,
+    "lon": 13.1067,
+    "type": "ground",
+    "date": "2026-12-01T00:00:00Z",
+    "operation": "Operation Hadin Kai",
+    "parties": [
+      "Nigerian Armed Forces",
+      "Islamic State West Africa Province (ISWAP)"
+    ],
+    "target": "ISWAP assault forces at Gajiganna, Damboa, and Wulgo in Borno State",
+    "casualties": "14 ISWAP fighters killed (late Nov-Dec 1); 223 militants claimed killed in Nov",
+    "description": "Nigerian ground and air units under Operation Hadin Kai repelled ISWAP attacks on military positions in Gajiganna and Damboa between late November and December 1, killing 14 militants including senior commanders Ibunu Abbas and Abdullahi Guraba. Troops also beat back an ISWAP assault on the Wulgo forward operating base on December 7-8, after reporting 223 insurgents killed across Borno during November.",
+    "sources": [
+      "Voice of Nigeria — https://von.gov.ng/nigerian-troops-repel-iswap-attack-neutralise-two-militants/",
+      "Truth Nigeria — https://truthnigeria.com/2026/12/military-says-troops-killed-223-terrorists-in-november-as-operations-are-reported-in-borno-and-imo/",
+      "The Guardian Nigeria — https://guardian.ng/news/nigeria/metro/army-targets-iswap-commanders-ied-network-in-borno-airstrikes/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "imf-approves-niger-203m-ecf-dec2026",
+    "name": "IMF Board Disburses $33M and Approves New $203M Niger Program",
+    "lat": 13.5116,
+    "lon": 2.1254,
+    "type": "economic",
+    "date": "2026-12-02T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "International Monetary Fund (IMF)",
+      "Niger"
+    ],
+    "target": "Niger Extended Credit Facility (ECF) and Article IV program",
+    "casualties": "None reported",
+    "description": "The IMF Executive Board completed the tenth and final review of Niger's 2021-2026 Extended Credit Facility on December 2, unlocking an immediate $33 million disbursement alongside the 2026 Article IV Consultation. In a follow-up announcement published December 8, the Board confirmed approval of a successor 38-month, $203 million ECF arrangement taking effect after the prior facility expired, locking in Niamey's primary multilateral financing channel.",
+    "sources": [
+      "IMF — https://www.imf.org/en/news/articles/2026/12/02/pr26390-niger-imf-completes-10th-rev-under-ecf-arrangement-concludes-2026-aiv-consultation",
+      "IMF — https://www.imf.org/en/news/articles/2026/12/08/pr26397-niger-imf-executive-board-approves-203-m-under-extended-credit-facility",
+      "Les Afriques — https://lesafriques.com/en/2026/12/niger-imf-unlocks-33-million-new-203-million-facility/"
+    ],
+    "theater": "sahel"
+  },
+  {
+    "id": "burkina-faso-exits-eiti-dec2026",
+    "name": "Burkina Faso Withdraws from EITI After 17 Years",
+    "lat": 12.3714,
+    "lon": -1.5197,
+    "type": "economic",
+    "date": "2026-12-03T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Burkina Faso",
+      "Extractive Industries Transparency Initiative (EITI)"
+    ],
+    "target": "Mining governance and extractive revenue transparency oversight",
+    "casualties": "None reported",
+    "description": "Following a Council of Ministers decision on December 3, Burkina Faso sent a formal letter withdrawing from the Extractive Industries Transparency Initiative after 17 years of membership. Economy Minister Aboubakar Nacanabo announced a decree creating a domestic Permanent Secretariat for Transparency in the Extractive Sector, further consolidating military junta control over gold revenues.",
+    "sources": [
+      "EITI — https://eiti.org/news/burkina-faso-withdraws-eiti",
+      "Business Insider Africa — https://africa.businessinsider.com/local/markets/gold-rich-burkina-faso-quits-global-mining-watchdog-after-17-years-as-it-tightens/0s1j46e",
+      "Financial Afrik — https://www.financialafrik.com/en/2026/12/03/mining-burkina-faso-withdraws-from-the-eiti-amid-divergences/"
+    ],
+    "theater": "sahel"
+  }
+]

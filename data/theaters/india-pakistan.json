@@ -1,0 +1,803 @@
+[
+  {
+    "id": "pahalgam-terrorist-attack",
+    "name": "Pahalgam Tourist Massacre",
+    "lat": 34.016,
+    "lon": 75.315,
+    "type": "ground",
+    "date": "2025-04-22T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "Militant Group (suspected TRF/LeT)",
+      "Indian Security Forces"
+    ],
+    "target": "Hindu and Christian tourists in Baisaran Valley, Pahalgam",
+    "casualties": "26 killed, 20+ wounded",
+    "description": "Gunmen attacked a group of tourists in Baisaran Valley near Pahalgam, killing 26 (25 Hindu, 1 Christian). The attack triggered the most severe India-Pakistan crisis since 1971 and led directly to Operation Sindoor. Follow-up: Indian forces reported killing three of the attackers near Dachigam on 28 Jul 2025, and on 30 Sep 2026 reported killing LeT commander Hashim Moosa, named as a key suspect, in Budgam.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/2025_Pahalgam_attack",
+      "Al Jazeera — https://www.aljazeera.com/news/2025/7/29/rebels-behind-kashmir-attack-that-led-to-pakistan-tensions-killed-india",
+      "The Week — https://www.theweek.in/news/india/2026/09/30/pahalgam-attack-pakistan-terrorist-killed-budgam-encounter.html"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "india-diplomatic-retaliation",
+    "name": "India Suspends Indus Waters Treaty",
+    "lat": 28.614,
+    "lon": 77.209,
+    "type": "political",
+    "date": "2025-04-23T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "India",
+      "Pakistan"
+    ],
+    "target": "Bilateral relations and Indus Waters Treaty",
+    "casualties": "N/A",
+    "description": "India suspended the Indus Waters Treaty, closed the Attari-Wagah border crossing, expelled Pakistani diplomats, and reduced High Commission staff. These were the most severe diplomatic measures between the two countries in decades. Update: on 31 Aug 2026 the Court of Arbitration ruled the abeyance impermissible and the treaty in force; India rejected the award on 2 Sep and keeps the treaty in abeyance.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_crisis",
+      "Deccan Herald — https://www.deccanherald.com/india/pahalgam-terror-attack-india-informs-pakistan-of-its-decision-to-keep-indus-waters-treaty-in-abeyance-3509539",
+      "Kashmir Life — https://kashmirlife.net/india-rejects-iwt-tribunal-award-says-decision-has-no-effect-on-kashmirs-ratle-project-449914/"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "uri-dam-water-release",
+    "name": "Uri Dam Unannounced Water Release",
+    "lat": 34.371,
+    "lon": 73.472,
+    "type": "political",
+    "date": "2025-04-26T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "India",
+      "Pakistan"
+    ],
+    "target": "Muzaffarabad and downstream Pakistan-administered Kashmir communities",
+    "casualties": "None reported",
+    "description": "India released Uri Dam water without warning, causing flooding in Muzaffarabad in Pakistan-administered Kashmir. Pakistan viewed this as weaponization of water resources under the suspended Indus Waters Treaty.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_crisis"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "operation-sindoor-launch",
+    "name": "Operation Sindoor: India Strikes 9 Targets",
+    "lat": 31.802,
+    "lon": 74.256,
+    "type": "airstrike",
+    "date": "2025-05-07T00:00:00Z",
+    "operation": "Operation Sindoor",
+    "parties": [
+      "Indian Air Force",
+      "Pakistan Air Force"
+    ],
+    "target": "Muridke (Markaz-e-Taiba), Bahawalpur, Muzaffarabad, Kotli, Sialkot militant infrastructure",
+    "casualties": "India claims 100+ militants killed; Pakistan claims 31 civilians killed",
+    "description": "India launched Operation Sindoor, striking 9 targets across Pakistan-administered Kashmir and Pakistani Punjab. 72 IAF and 42 PAF aircraft engaged in the largest beyond-visual-range air combat on this border. Targets included LeT and JeM facilities.",
+    "sources": [
+      "MEA India — https://www.mea.gov.in/operation-sindoor",
+      "PIB India — https://www.pib.gov.in/PressReleasePage.aspx?PRID=2127370",
+      "War on the Rocks — https://warontherocks.com/deep-learning-from-operation-sindoor-five-takeaways-from-a-four-day-war/"
+    ],
+    "theater": "india-pakistan",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Operation_Sindoor_Press_Briefing.jpg/960px-Operation_Sindoor_Press_Briefing.jpg"
+  },
+  {
+    "id": "pakistan-poonch-retaliation",
+    "name": "Pakistan Retaliatory Shelling on Poonch",
+    "lat": 33.773,
+    "lon": 74.093,
+    "type": "retaliation",
+    "date": "2025-05-07T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "Pakistan Army",
+      "Indian civilians in Poonch"
+    ],
+    "target": "Poonch district, J&K — schools, temple, residential areas",
+    "casualties": "16 civilians killed, 43 wounded",
+    "description": "Pakistan responded to Operation Sindoor with the heaviest mortar and artillery shelling of Poonch since the 1971 war. 31 schools were destroyed and a Sikh temple was damaged. The bombardment targeted civilian areas.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "drone-missile-escalation",
+    "name": "Drone and Missile Escalation: S-400 and J-10 First Combat",
+    "lat": 31.434,
+    "lon": 75.759,
+    "type": "missile",
+    "date": "2025-05-08T00:00:00Z",
+    "operation": "Operation Sindoor",
+    "parties": [
+      "Indian Air Force",
+      "Pakistan Air Force"
+    ],
+    "target": "Air defense and strike assets on both sides",
+    "casualties": "Not tallied separately from overall conflict",
+    "description": "India deployed S-400 air defense systems in combat for the first time at Adampur air base. Pakistan fielded Chinese-supplied J-10CE fighters with PL-15 missiles. Both sides used armed drones extensively, making this the first drone war between nuclear-armed nations.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict"
+    ],
+    "theater": "india-pakistan",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Director_General_Air_Operations_%28DGAO%29_Sh._A.K._Bharti_briefing_the_media_on_%E2%80%98Operation_Sindoor%E2%80%99_showing_shotdown_Lotering_Munitions_and_UAV%27s.jpg/960px-Director_General_Air_Operations_%28DGAO%29_Sh._A.K._Bharti_briefing_the_media_on_%E2%80%98Operation_Sindoor%E2%80%99_showing_shotdown_Lotering_Munitions_and_UAV%27s.jpg"
+  },
+  {
+    "id": "india-strikes-pak-airbases",
+    "name": "India Strikes Pakistani Air Bases with BrahMos",
+    "lat": 33.601,
+    "lon": 73.068,
+    "type": "missile",
+    "date": "2025-05-10T00:00:00Z",
+    "operation": "Operation Sindoor",
+    "parties": [
+      "Indian Air Force",
+      "Pakistan Air Force"
+    ],
+    "target": "Nur Khan/Rawalpindi, Rafiqui, Bholari, Mushaf, Sukkur air bases",
+    "casualties": "6 PAF airmen killed, 9 injured",
+    "description": "India struck multiple Pakistani air bases with BrahMos and SCALP cruise missiles, marking a significant escalation to strategic military infrastructure targeting. Six PAF personnel were killed at the bases.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict"
+    ],
+    "theater": "india-pakistan",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Director_General_Air_Operations_%28DGAO%29_Sh._A.K._Bharti_briefing_the_media_on_%E2%80%98Operation_Sindoor%E2%80%99_showing_attack_on_Nur_Khan_Airbase.jpg/960px-Director_General_Air_Operations_%28DGAO%29_Sh._A.K._Bharti_briefing_the_media_on_%E2%80%98Operation_Sindoor%E2%80%99_showing_attack_on_Nur_Khan_Airbase.jpg"
+  },
+  {
+    "id": "pakistan-bunyan-um-marsoos",
+    "name": "Pakistan Op Bunyan-um-Marsoos: 34 Indian Targets",
+    "lat": 32.276,
+    "lon": 75.652,
+    "type": "retaliation",
+    "date": "2025-05-10T06:00:00Z",
+    "operation": "Operation Bunyan-um-Marsoos",
+    "parties": [
+      "Pakistan Air Force",
+      "Indian Air Force"
+    ],
+    "target": "Adampur, Pathankot, Udhampur air bases; Indian air defense systems",
+    "casualties": "1 IAF soldier killed at Udhampur; Pakistan claims S-400 destruction",
+    "description": "Pakistan launched Operation Bunyan-um-Marsoos, striking 34 Indian military targets including Adampur, Pathankot, and Udhampur air bases. Pakistan claimed destruction of an S-400 battery. A simultaneous cyberattack involved 1.5 million+ intrusion attempts.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "us-brokered-ceasefire",
+    "name": "US-Brokered Ceasefire Ends Four-Day War",
+    "lat": 28.614,
+    "lon": 77.209,
+    "type": "political",
+    "date": "2025-05-10T12:30:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "India",
+      "Pakistan",
+      "United States",
+      "Saudi Arabia",
+      "UAE",
+      "UK"
+    ],
+    "target": "Cessation of hostilities along LOC and international border",
+    "casualties": "Total war: ~29 Indian, ~53 Pakistani killed",
+    "description": "A US-brokered ceasefire took effect at 17:00 IST, ending 88 hours of combat. President Trump announced via social media; confirmed by Indian and Pakistani foreign ministries. Saudi Arabia, Iran, UAE, and UK also played roles in de-escalation.",
+    "sources": [
+      "Wikipedia — https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict",
+      "Time — https://time.com/article/2026/06/26/peace-conflict-india-modi-munir-pakistan/"
+    ],
+    "theater": "india-pakistan",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Foreign_Secretary_Shri_Vikram_Misri.jpg/960px-Foreign_Secretary_Shri_Vikram_Misri.jpg"
+  },
+  {
+    "id": "track-2-diplomacy",
+    "name": "Track 2 Talks in Sri Lanka and Thailand",
+    "lat": 6.9271,
+    "lon": 79.8612,
+    "type": "political",
+    "date": "2026-06-01T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "Indian retired diplomats/military",
+      "Pakistani retired diplomats/military"
+    ],
+    "target": "Back-channel de-escalation and confidence building",
+    "casualties": "N/A",
+    "description": "Retired Indian and Pakistani diplomats and military officers conducted Track 2 talks in Colombo and Bangkok, the first sustained back-channel engagement since the May 2025 war. Official diplomatic relations remain frozen.",
+    "sources": [
+      "Time — https://time.com/article/2026/06/26/peace-conflict-india-modi-munir-pakistan/"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "turkey-saudi-pakistan-pact",
+    "name": "Turkey-Saudi-Pakistan Mutual Defense Pact",
+    "lat": 39.934,
+    "lon": 32.86,
+    "type": "political",
+    "date": "2026-08-07T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "Turkey",
+      "Saudi Arabia",
+      "Pakistan"
+    ],
+    "target": "Collective defense framework — attack on one equals attack on all",
+    "casualties": "N/A",
+    "description": "Turkey, Saudi Arabia, and Pakistan signed a mutual defense pact establishing that an attack on any signatory constitutes an attack on all. The agreement includes joint defense projects and counterterrorism operations, representing a significant geopolitical realignment.",
+    "sources": [
+      "CFR Conflict Tracker — https://www.cfr.org/global-conflict-tracker/conflict/conflict-between-india-and-pakistan"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "ajk-elections-violence",
+    "name": "Pakistan-Administered Kashmir Elections Amid Violence",
+    "lat": 34.371,
+    "lon": 73.472,
+    "type": "political",
+    "date": "2026-08-12T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "Pakistan government",
+      "Kashmiri protesters"
+    ],
+    "target": "Assembly elections in Pakistan-administered Kashmir",
+    "casualties": "24+ killed in election-related protests",
+    "description": "Pakistan-administered Kashmir held assembly elections under heavy security with road closures and internet blackouts. At least 24 people were killed in related protests and violence, underscoring the region's volatility one year after the war.",
+    "sources": [
+      "CFR Conflict Tracker — https://www.cfr.org/global-conflict-tracker/conflict/conflict-between-india-and-pakistan"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "iwt-coa-abeyance-award-2026",
+    "name": "Arbitration Court Rules IWT Abeyance Unlawful",
+    "lat": 52.0866,
+    "lon": 4.2955,
+    "type": "political",
+    "date": "2026-08-31T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Pakistan",
+      "India",
+      "Court of Arbitration (PCA)"
+    ],
+    "target": "Indus Waters Treaty; Ratle hydro project on the Chenab",
+    "casualties": "N/A",
+    "description": "The Court of Arbitration at the Permanent Court of Arbitration held that India's April 2025 decision to hold the Indus Waters Treaty in abeyance is not permitted under the treaty, which remains in force, and imposed interim limits on certain concreting at the Ratle project pending the Neutral Expert. India rejected the award on 2 September as from an \"illegally constituted\" tribunal and said abeyance continues; Pakistan welcomed it. Update (Dec 2026): India maintained IWT abeyance unchanged through 8 December despite the PCA award, rejecting tribunal jurisdiction during Minister Musadik Malik's November SCO visit and at the 8 December UN Water Conference in Abu Dhabi.",
+    "sources": [
+      "Kashmir Life — https://kashmirlife.net/india-rejects-iwt-tribunal-award-says-decision-has-no-effect-on-kashmirs-ratle-project-449914/",
+      "Express Tribune — https://tribune.com.pk/story/2626816/hague-court-upends-indias-iwt-move",
+      "Drishti IAS (2 Sep 2026) — https://www.drishtiias.com/daily-updates/daily-news-analysis/india-rejects-hague-courts-ruling-on-indus-waters-treaty/print_manually",
+      "Arab News Pakistan — https://www.arabnews.pk/pakistan/pakistan-to-spotlight-indus-waters-treaty-at-un-water-conference-in-abu-dhabi-3009333"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "bla-ziarat-surab-attacks-2026",
+    "name": "BLA Ambush at Ziarat Cross and Surab VBIED",
+    "lat": 30.3816,
+    "lon": 67.7258,
+    "type": "ground",
+    "date": "2026-09-03T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Balochistan Liberation Army",
+      "Pakistan Army"
+    ],
+    "target": "Military convoy at Ziarat Cross; forces in Hajika, Surab (vehicle bomb)",
+    "casualties": "BLA claims 25 soldiers killed (unverified); military claims ~48 militants killed in follow-up raids",
+    "description": "The BLA claimed a convoy ambush at Ziarat Cross and a remotely detonated vehicle bomb in Surab (dated 3 or 4 September by different outlets). Pakistani forces responded with operations in Mastung, Sibi, Quetta and Kalat. Casualty figures on both sides are claims, not independently verified.",
+    "sources": [
+      "Swarajya — https://swarajyamag.com/world/balochistan-bla-claims-25-pakistani-soldiers-killed-in-two-attacks-vows-to-expand-highway-blockades",
+      "Patrika — https://www.patrika.com/en/world-news/bla-attacks-pakistan-army-convoy-balochistan-20882878"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "india-pakistan-naval-collision-2026",
+    "name": "Pakistani and Indian Warships Collide, Arabian Sea",
+    "lat": 24.0,
+    "lon": 61.5,
+    "type": "naval",
+    "date": "2026-09-15T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Pakistan Navy",
+      "Indian Navy"
+    ],
+    "target": "PNS Hunain (F-273) and an Indian destroyer on surveillance patrol, North Arabian Sea",
+    "casualties": "None reported",
+    "description": "A Pakistani corvette and an Indian destroyer collided on the evening of 15 September; Indian officials called the Pakistani manoeuvre unsafe and unprofessional, and reports said PNS Hunain returned to Karachi with hull damage. India summoned Pakistan's chargé d'affaires and Pakistan summoned India's; reporting called it the closest military face-off since May 2025. Position approximate (reports place it near Gwadar or ~220 km east of Oman).",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/9/17/india-pakistan-navy-ship-collision-sparks-alarm-over-unintended-escalation",
+      "Business Today — https://businesstoday.in/india/story/unacceptable-unprofessional-conduct-india-summons-envoy-after-pakistani-ship-collides-with-indian-warship-555867-2026-09-16"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "kohat-police-hq-attack-2026",
+    "name": "Suicide and Gun Attack on Kohat Police HQ",
+    "lat": 33.5869,
+    "lon": 71.4429,
+    "type": "ground",
+    "date": "2026-09-18T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Ittehad-ul-Mujahideen Pakistan (TTP-linked)",
+      "Khyber Pakhtunkhwa Police"
+    ],
+    "target": "District police headquarters complex (CTD, Special Branch, mosque), Kohat",
+    "casualties": "At least 31 killed incl. 16–17 police, 100+ wounded (AFP, 19 Sep); earlier counts 16–24; at least 7 attackers killed",
+    "description": "Militants struck the Kohat police complex with a suicide blast at its mosque followed by an armed assault, with attackers holding out in the Special Branch section into the next day. The attack was claimed by Ittehad-ul-Mujahideen Pakistan (some reports name Hafiz Gul Bahadur's faction). Pakistan blamed militants based in Afghanistan, and the attack triggered three rounds of Pakistani airstrikes there.",
+    "sources": [
+      "La Libre (AFP) — https://www.lalibre.be/dernieres-depeches/2026/09/19/attaque-dun-poste-de-police-au-pakistan-31-morts-TYWG5CDQWNFCVAGR2I3747BEKA/",
+      "Reuters — https://www.reuters.com/world/asia-pacific/least-16-killed-suicide-attack-police-facility-in-northwest-pakistan-2026-09-18/",
+      "Times of Israel liveblog — https://www.timesofisrael.com/liveblog_entry/at-least-31-said-killed-in-bombing-and-gun-attack-in-pakistan-police-station-fighting-ongoing/"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "pakistan-strikes-kunar-paktika-sep21-2026",
+    "name": "Pakistani Airstrikes Hit Kunar and Paktika",
+    "lat": 34.63,
+    "lon": 70.78,
+    "type": "airstrike",
+    "date": "2026-09-21T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Pakistan Air Force",
+      "Afghan Taliban",
+      "TTP"
+    ],
+    "target": "Alleged militant hideouts in Nurgal (Kunar) and Barmal (Paktika) districts",
+    "casualties": "Pakistan claims 28 militants killed; Kabul says 3 civilians of one family killed",
+    "description": "Pakistan struck what it called militant hideouts in Afghanistan days after the Kohat attack. Afghan officials said the strikes hit Nurgal in Kunar and Barmal in Paktika and killed a villager and two relatives; neither side's figures could be verified. Point placed at Nurgal.",
+    "sources": [
+      "AP via Local10 — https://www.local10.com/news/world/2026/09/21/pakistan-says-airstrikes-target-militant-hideouts-in-afghanistan-killing-28-kabul-says-3-killed",
+      "Arab News — https://www.arabnews.com/world/pakistan-says-airstrikes-target-militant-hideouts-in-afghanistan-3002522"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "afghan-drones-torkham-kohat-2026",
+    "name": "Pakistan Downs Eight Afghan Drones at Torkham, Kohat",
+    "lat": 34.1,
+    "lon": 71.09,
+    "type": "retaliation",
+    "date": "2026-09-23T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Afghan Taliban",
+      "Pakistan Army"
+    ],
+    "target": "Pakistani positions near Torkham crossing and Kohat",
+    "casualties": "None reported",
+    "description": "Pakistani security sources said air defences shot down eight drones launched from Afghanistan, four near Torkham and four near Kohat, after Pakistani forces hit Taliban positions in the Kurram sector the previous night. Taliban spokesman Zabihullah Mujahid denied the drone launches. Single-side security-source reporting.",
+    "sources": [
+      "ARY News — https://arynews.tv/pakistan-shoots-down-eight-afghan-drones-near-torkham-kohat",
+      "Asia News Network — https://asianews.network/?p=303235"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "pakistan-strikes-10-sites-sep24-2026",
+    "name": "Pakistan Strikes 10 Sites Across Afghanistan",
+    "lat": 33.3395,
+    "lon": 69.9204,
+    "type": "airstrike",
+    "date": "2026-09-24T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Pakistan Air Force",
+      "Afghan Taliban"
+    ],
+    "target": "Taliban positions in Kandahar, Khost, Paktia and Paktika",
+    "casualties": "Reports cite at least 40 fighters killed (unverified); Taliban say 4 civilians killed",
+    "description": "Pakistan's information minister said overnight strikes hit 10 locations in Afghanistan, framed as a response to Taliban drone attacks. The Taliban said four civilians died and vowed to respond. Point placed at Khost.",
+    "sources": [
+      "GNA (dpa) — https://gna.org.gh/2026/09/pakistan-hits-afghan-targets-in-retaliation-for-taliban-drone-strikes/",
+      "Ground News — https://ground.news/article/3bbd99a9-a626-411b-a417-16f240b54244",
+      "BBC — https://bbc.com/news/articles/cm86xn0nnw58o"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "dera-ismail-khan-blast-2026",
+    "name": "TTP Bomb Attack in Dera Ismail Khan",
+    "lat": 31.8314,
+    "lon": 70.9019,
+    "type": "ground",
+    "date": "2026-09-26T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "TTP",
+      "Pakistan"
+    ],
+    "target": "Dera Ismail Khan, Khyber Pakhtunkhwa",
+    "casualties": "11 killed, 30 injured",
+    "description": "A bomb blast in Dera Ismail Khan killed 11 and injured 30; the attack was claimed by the TTP. It came amid the escalation with Kabul that followed the Kohat attack. Single source retrieved (via Wikipedia citation; not fetched directly).",
+    "sources": [
+      "Reuters — https://www.reuters.com/world/asia-pacific/blast-pakistans-dera-ismail-khan-kills-11-injures-30-2026-09-26/"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "hashim-moosa-killed-budgam-2026",
+    "name": "LeT Commander Linked to Pahalgam Killed in Budgam",
+    "lat": 33.83,
+    "lon": 74.66,
+    "type": "ground",
+    "date": "2026-09-30T00:00:00Z",
+    "operation": "Operation Korag",
+    "parties": [
+      "Indian Army",
+      "J&K Police",
+      "Lashkar-e-Taiba"
+    ],
+    "target": "Mohammad Asif alias Hashim Moosa, Yousmarg/Doodhpathri area, Budgam district",
+    "casualties": "1 militant killed",
+    "description": "Security forces launched Operation Korag in the Yousmarg area of Budgam on 29 September and said they had killed LeT commander Mohammad Asif alias Hashim Moosa, whom they named among the three key suspects in the April 2025 Pahalgam massacre; his body was recovered on 30 September. Indian authorities had earlier announced that three Pakistani militants behind the attack were killed near Dachigam on 28 July 2025, so how the two operations' identifications relate is not settled in the reporting.",
+    "sources": [
+      "The Week — https://www.theweek.in/news/india/2026/09/30/pahalgam-attack-pakistan-terrorist-killed-budgam-encounter.html",
+      "India TV — https://www.indiatvnews.com/jammu-and-kashmir/pahalgam-terror-attack-wanted-hashim-moosa-killed-in-budgam-had-guarded-musharraf-2026-09-30-1055746",
+      "Swarajya — https://swarajyamag.com/defence/top-let-terrorist-linked-to-pahalgam-terror-attack-gunned-down-by-security-forces-in-budgam-encounter",
+      "Al Jazeera — https://www.aljazeera.com/news/2025/7/29/rebels-behind-kashmir-attack-that-led-to-pakistan-tensions-killed-india"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "pakistan-strikes-kunar-helmand-oct-2026",
+    "name": "Third Round of Pakistani Strikes, Kunar and Helmand",
+    "lat": 34.87,
+    "lon": 71.15,
+    "type": "airstrike",
+    "date": "2026-10-01T00:00:00Z",
+    "operation": "Ghazab lil Haq",
+    "parties": [
+      "Pakistan Air Force",
+      "Afghan Taliban",
+      "TTP"
+    ],
+    "target": "Sites Pakistan called terrorist camps in Kunar and Helmand",
+    "casualties": "Pakistan claims 22 militants killed; Taliban say 9 killed, 11 injured; UNAMA: 10 civilians killed (mostly children), 9 injured",
+    "description": "Pakistan carried out what it called \"planned, calibrated\" strikes overnight 30 Sep–1 Oct, the third round since the Kohat attack, which Long War Journal described as a conflict persisting into its third week. UNAMA reported 10 civilian deaths, most of them children. Point placed at Asadabad, Kunar. Update (Dec 2026): Cross-border air hostilities escalated sharply after the 4–5 December Reko Diq raid, with Pakistani airstrikes in Nimroz on 7–8 December and an Afghan Defense Ministry claim of retaliatory strikes on Nushki on 8 December.",
+    "sources": [
+      "Khaleej Times — https://www.khaleejtimes.com/world/asia/afghanistan-pakistani-airstrikes-death-toll-october-1",
+      "ARY News — https://arynews.tv/pakistan-eliminates-22-terrorists-in-calibrated-aerial-strikes-in-afghanistan-info-ministry",
+      "FDD Long War Journal — https://www.fdd.org/analysis/2026/10/05/pakistan-launches-new-strikes-as-conflict-with-taliban-persist-into-third-week/",
+      "Al Jazeera — https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "kp-emergency-governors-rule-2026",
+    "name": "Emergency and Governor's Rule Imposed in Khyber Pakhtunkhwa",
+    "lat": 33.6844,
+    "lon": 73.0479,
+    "type": "political",
+    "date": "2026-10-11T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Pakistan federal government",
+      "PTI provincial government"
+    ],
+    "target": "Khyber Pakhtunkhwa provincial government and assembly",
+    "casualties": "N/A",
+    "description": "President Asif Ali Zardari, on federal cabinet advice, imposed an emergency and governor's rule in Khyber Pakhtunkhwa under Articles 232 and 234, citing the security situation and accusing the PTI government of \"deliberate disengagement\" from counterterrorism. The assembly's powers passed to Parliament amid a PTI march on Islamabad; the provincial government claimed Chief Minister Sohail Afridi was detained, and mobile data was throttled in parts of the province. Update (Dec 2026): Ratified by a joint sitting of Parliament on 15 October and extended on 8 December for two additional months through 11 February 2027.",
+    "sources": [
+      "ProPakistani — https://propakistani.pk/2026/10/11/emergency-imposed-in-kp/",
+      "Republic World — https://www.republicworld.com/world-news/pakistan-imposes-emergency-governor-s-rule-in-pti-led-khyber-pakhtunkhwa-2026-10-11-138718",
+      "Reuters — https://www.reuters.com/world/asia-pacific/pakistan-president-imposes-emergency-province-ruled-by-ex-pm-imran-khans-party-2026-10-11/",
+      "Express Tribune — https://tribune.com.pk/story/2644641/parliament-extends-governors-rule-in-k-p"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "pakistan-parliament-ratifies-kp-emergency-oct15",
+    "name": "Pakistan Parliament Ratifies KP Emergency and Governor's Rule",
+    "lat": 33.7308,
+    "lon": 73.0956,
+    "type": "political",
+    "date": "2026-10-15T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Pakistan federal government",
+      "Parliament of Pakistan",
+      "PTI"
+    ],
+    "target": "Khyber Pakhtunkhwa provincial governance under Articles 232 and 234",
+    "casualties": "None reported",
+    "description": "A joint sitting of Pakistan's Parliament ratified President Asif Ali Zardari's October 11 proclamation imposing an emergency and governor's rule in Khyber Pakhtunkhwa under Articles 232 and 234 of the Constitution. Ruling coalition lawmakers defended the suspension of the PTI provincial administration as necessary for counterterrorism coordination amid surging militancy, while PTI legislators staged protests and walkouts.",
+    "sources": [
+      "The Hindu — https://www.thehindu.com/news/international/pakistan-parliament-endorses-emergency-governors-rule-in-khyber-pakhtunkhwa/article71591206.ece",
+      "National Assembly of Pakistan — https://www.na.gov.pk/uploads/documents/Orders%20of%20The%20Day%20(Joint%20Sitting)%2015-10-26.pdf"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "kupwara-keran-loc-infiltration-foiled-oct17",
+    "name": "Indian Army Foils LoC Infiltration Bid in Kupwara's Keran Sector",
+    "lat": 34.6514,
+    "lon": 73.9569,
+    "type": "ground",
+    "date": "2026-10-17T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Indian Army",
+      "Unidentified militants"
+    ],
+    "target": "Armed infiltration group crossing the LoC near Jumgund, Keran sector, Kupwara",
+    "casualties": "2 militants reported killed",
+    "description": "Indian Army troops intercepted an armed infiltration attempt under cover of darkness near Jumgund in the Keran sector of north Kashmir's Kupwara district around 03:30 IST. A brief firefight left two infiltrators reported killed near the Line of Control as security forces launched wide forest sanitization sweeps ahead of winter snowfall.",
+    "sources": [
+      "The Tribune (India) — https://www.tribuneindia.com/news/j-k/infiltration-bid-foiled-in-kashmirs-kupwara-search-operation-under-way/",
+      "India Today — https://www.indiatoday.in/india/video/infiltration-bid-foiled-in-kupwaras-keran-sector-army-launches-search-ops-ytvd-3019415-2026-10-17"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "torkham-angoor-adda-border-clashes-oct28",
+    "name": "Pakistan-Afghanistan Clashes Erupt at Torkham and Angoor Adda",
+    "lat": 34.1225,
+    "lon": 71.0953,
+    "type": "ground",
+    "date": "2026-10-28T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Pakistan Army",
+      "Afghan Taliban"
+    ],
+    "target": "Border posts and crossings at Torkham and Angoor Adda (Paktika/South Waziristan)",
+    "casualties": "1–2 children killed, 1 humanitarian worker injured at Torkham; civilian casualties reported in cross-border shelling",
+    "description": "Heavy exchanges of light, heavy, and mortar fire broke out between Pakistani border troops and Afghan Taliban forces on October 27–28 near the Torkham crossing and at Angoor Adda on the Paktika–South Waziristan border. UN monitors reported at least one child killed and an aid worker assisting returning Afghan families wounded at Torkham, while Pakistani officials reported Taliban mortar shells hitting residential areas across the frontier; pin placed at Torkham.",
+    "sources": [
+      "Security Council Report — https://www.securitycouncilreport.org/monthly-forecast/2026-12/afghanistan-36.php",
+      "Arab News Pakistan — https://www.arabnews.pk/pakistan/afghan-police-say-two-children-killed-by-pakistani-gunfire-near-border-3005588"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "bla-appoints-rehman-gul-commander-nov14",
+    "name": "BLA Names Former Army Captain Rehman Gul as New Commander",
+    "lat": 30.1798,
+    "lon": 66.975,
+    "type": "political",
+    "date": "2026-11-14T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Balochistan Liberation Army"
+    ],
+    "target": "BLA Senior Command Council leadership",
+    "casualties": "None reported",
+    "description": "The Balochistan Liberation Army announced the appointment of Rehman Gul (alias Ustad Mureed), reportedly a former Pakistan Army captain who defected to the insurgency, as its new Commander-in-Chief alongside a restructured Senior Command Council. He succeeded longtime chief Bashir Zeb Baloch after organizational friction and losses earlier in 2026; pin placed at Quetta, the Balochistan provincial capital, as the announcement venue was undisclosed.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet",
+      "India Today — https://www.indiatoday.in/world/story/rehman-gul-bla-commander-in-chief-former-pakistan-army-captain-3039483-2026-11-15"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "bla-drone-strike-kills-major-mastung-nov14",
+    "name": "BLA Armed Quadcopter Strike Kills Pakistan Army Major in Mastung",
+    "lat": 29.7997,
+    "lon": 66.8455,
+    "type": "ground",
+    "date": "2026-11-14T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Balochistan Liberation Army",
+      "Pakistan Army"
+    ],
+    "target": "Pakistan Army patrol vehicles in the Mastung/Kardegap area, Balochistan",
+    "casualties": "2 Pakistan Army personnel killed (Major Omer Minhas Nasir and Havildar Muhammad Adnan Khan)",
+    "description": "Baloch separatist insurgents used armed quadcopters to strike patrolling Pakistan Army vehicles in the Mastung/Kardegap area of Balochistan, killing Major Omer Minhas Nasir of the 44 Frontier Force and Havildar Muhammad Adnan Khan. ISPR confirmed the drone fatalities and the BLA claimed responsibility, highlighting the growing deployment of tactical armed drones by Baloch insurgents.",
+    "sources": [
+      "The Express Tribune — https://tribune.com.pk/story/2640301/army-officer-and-soldier-martyred-8-terrorists-killed-in-ongoing-balochistan-ibos-ispr",
+      "Arab News Pakistan — https://www.arabnews.pk/pakistan/pakistan-military-says-24-militants-four-soldiers-killed-in-western-provinces-3007029"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "pakistan-ibos-kill-22-ttp-waziristan-nov17",
+    "name": "Pakistan Security Forces Kill 22 TTP Militants Across Southern KP",
+    "lat": 32.3051,
+    "lon": 69.5725,
+    "type": "ground",
+    "date": "2026-11-17T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Pakistan Army",
+      "TTP"
+    ],
+    "target": "TTP cells in South Waziristan, Bannu, and Tank districts, Khyber Pakhtunkhwa",
+    "casualties": "22 TTP militants killed (per ISPR)",
+    "description": "Pakistan security forces conducted a series of intelligence-based operations on November 16–17 across South Waziristan, Bannu, and Tank districts in Khyber Pakhtunkhwa, killing 22 TTP militants—including 15 in a single South Waziristan engagement—according to ISPR. Southern KP remained the epicenter of Pakistan's counterinsurgency under governor's rule; pin placed in South Waziristan.",
+    "sources": [
+      "Afghanistan International — https://www.afintl.com/en/202611193806",
+      "PICSS — https://picss.net/claimed-militant-attacks-in-pakistan-nov-2026/"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "kulgam-encounter-kills-let-chief-bhat-nov18",
+    "name": "Forces Kill LeT Commander Bhat in Kulgam, Called Last Local Militant",
+    "lat": 33.6431,
+    "lon": 75.0194,
+    "type": "ground",
+    "date": "2026-11-18T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Indian Army",
+      "J&K Police",
+      "Lashkar-e-Taiba"
+    ],
+    "target": "LeT local commander Mohammad Lateef Bhat, Zangalpora/Devsar, Kulgam district",
+    "casualties": "1–2 militants killed (incl. Mohammad Lateef Bhat); 3 CRPF personnel injured in preceding Nov 11 attack",
+    "description": "Indian security forces cornered and killed Lashkar-e-Taiba local commander Mohammad Lateef Bhat in an encounter in the Zangalpora area of Devsar, Kulgam district, following a November 11 militant attack on a CRPF checkpost that wounded three personnel. Indian officials including Home Minister Amit Shah described Bhat as the last surviving active local militant from the Kashmir Valley, underscoring a shift toward foreign or underground cadres.",
+    "sources": [
+      "The Hindu — https://www.thehindu.com/news/national/jammu-and-kashmir/let-lateef-bhat-killed-in-kulgam-encounter/article71715240.ece",
+      "Al Jazeera — https://www.aljazeera.com/news/2026/11/28/last-local-militant-india-declares-victory-but-kashmirs-rebels-adapt"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "pakistani-minister-malik-visits-delhi-sco-nov20",
+    "name": "Pakistan Minister Visits Delhi for SCO; India Holds IWT Abeyance",
+    "lat": 28.6096,
+    "lon": 77.2437,
+    "type": "political",
+    "date": "2026-11-20T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Pakistan",
+      "India",
+      "Shanghai Cooperation Organisation"
+    ],
+    "target": "SCO Civilisational Dialogue Forum and Indus Waters Treaty standoff",
+    "casualties": "None reported",
+    "description": "Pakistani Climate Change Minister Musadik Malik arrived in New Delhi for the November 20–22 SCO Civilisational Dialogue Forum at Purana Qila, marking the first visit to India by a Pakistani federal minister since 2023. Despite the rare engagement, India's Ministry of External Affairs quickly ruled out any bilateral thaw, reiterating there was \"absolutely no change\" in New Delhi's decision to keep the 1960 Indus Waters Treaty in abeyance.",
+    "sources": [
+      "The Hindu — https://www.thehindu.com/news/international/pakistan-climate-minister-in-delhi-to-attend-sco-meeting/article71723340.ece",
+      "The Wire — https://m.thewire.in/article/diplomacy/pakistan-will-send-environment-minister-musadik-malik-to-delhi-for-sco-event"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "blf-attack-reko-diq-mine-balochistan-dec4",
+    "name": "BLF Assault on Reko Diq Mining Camp Kills 9, Halts Operations",
+    "lat": 29.1525,
+    "lon": 62.0431,
+    "type": "ground",
+    "date": "2026-12-04T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Balochistan Liberation Front",
+      "Pakistan security forces",
+      "Reko Diq Mining Company"
+    ],
+    "target": "Reko Diq copper-gold mining camp, Chagai District, Balochistan",
+    "casualties": "9 killed (5 Pakistani civilians, 2 South Africans, 1 Australian, and 1 security official); multiple injured",
+    "description": "Balochistan Liberation Front militants launched an armed assault and hostage-taking on December 4–5 at a camp serving the Canadian-operated Reko Diq copper-gold mining project in Chagai District, killing nine people including two South African and one Australian national and a Pakistani security official before a rescue operation ended the siege. Foreign project stakeholders suspended operations and the UN Security Council condemned the attack, while Islamabad blamed Kabul and alleged Indian intelligence backing—claims both Afghanistan and India denied.",
+    "sources": [
+      "CNN — https://www.cnn.com/2026/12/04/asia/pakistan-hostage-balochistan-latam-intl",
+      "UN Press — https://press.un.org/en/2026/sc16528.doc.htm"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "kurram-border-clash-kills-ttp-chief-mukaram-dec7",
+    "name": "Kurram Border Clash Kills 4 Pakistani Soldiers and 11 Militants",
+    "lat": 33.896,
+    "lon": 70.1008,
+    "type": "ground",
+    "date": "2026-12-07T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Pakistan Army",
+      "TTP"
+    ],
+    "target": "TTP infiltration group along the Pakistan-Afghanistan border in Kurram District, KP",
+    "casualties": "4 Pakistan Army soldiers killed; 11 TTP militants killed incl. commander Mukaram Khan",
+    "description": "A 24-hour firefight erupted along the Pakistan-Afghanistan border in Kurram District after troops detected militant movement overnight December 6–7, ISPR announced on December 8. Eleven TTP militants were killed, including wanted commander Mukaram Khan who carried a Rs 15 million bounty, alongside four Pakistan Army soldiers.",
+    "sources": [
+      "The Express Tribune — https://tribune.com.pk/story/2644637/4-soldiers-martyred-in-kurram-clash",
+      "Afghanistan International — https://www.afintl.com/en/202612087653"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "pakistan-airstrikes-nimroz-afghanistan-dec8",
+    "name": "Pakistan Strikes Nimroz After Reko Diq Raid; Afghan Troops Killed",
+    "lat": 30.9596,
+    "lon": 61.8604,
+    "type": "airstrike",
+    "date": "2026-12-08T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Pakistan Air Force",
+      "Afghan Taliban",
+      "Baloch separatists"
+    ],
+    "target": "Alleged militant planning complex / Afghan security checkpoint near Zaranj, Nimroz province",
+    "casualties": "Pakistan claims 36+ militants killed incl. Sudais Baloch; Afghan officials report 3 security personnel killed, 4 wounded",
+    "description": "In retaliation for the Reko Diq mining camp raid, Pakistani aircraft conducted overnight airstrikes on December 7–8 in southwestern Afghanistan's Nimroz province near Zaranj. Information Minister Attaullah Tarar claimed strikes destroyed a terrorist facilitation complex and killed over three dozen militants including alleged plot liaison Sudais Baloch, while Afghan officials said the bombs hit a security checkpoint, killing three personnel and wounding four.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+      "Anadolu Agency — https://aa.com.tr/en/asia-pacific/pakistan-confirms-strikes-in-afghanistan-claims-over-3-dozen-terrorists-neutralized/4151726"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "afghan-retaliatory-airstrikes-nushki-isi-dec8",
+    "name": "Afghanistan Claims Retaliatory Airstrikes on ISI Facility in Nushki",
+    "lat": 29.5522,
+    "lon": 66.0229,
+    "type": "retaliation",
+    "date": "2026-12-08T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Afghan Taliban",
+      "Pakistan Army",
+      "ISI"
+    ],
+    "target": "Alleged ISI-linked facility and military installations in Nushki, Balochistan",
+    "casualties": "Afghanistan claims 24 Pakistani military and intelligence personnel killed or wounded (unverified)",
+    "description": "Hours after Pakistan's Nimroz strikes, Afghanistan's Ministry of Defense announced on December 8 that its forces conducted retaliatory cross-border airstrikes targeting an ISI-linked facility and military installations in Nushki District, Balochistan, claiming 24 Pakistani personnel killed or wounded. Kabul alleged the facility trained Islamic State and anti-Taliban fighters; independent verification was unavailable and Pakistan's military offered no immediate comment, marking an unprecedented direct aerial retaliation claim by Kabul.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+      "Al-Monitor — https://www.al-monitor.com/originals/2026/12/afghanistan-says-retaliatory-strikes-pakistan-intelligence-site-killed-or-wounded"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "pakistan-extends-kp-governors-rule-dec8",
+    "name": "Pakistan Parliament Extends KP Governor's Rule to February 2027",
+    "lat": 33.7308,
+    "lon": 73.0956,
+    "type": "political",
+    "date": "2026-12-08T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Pakistan federal government",
+      "Parliament of Pakistan",
+      "PTI"
+    ],
+    "target": "Khyber Pakhtunkhwa provincial administration",
+    "casualties": "None reported",
+    "description": "A joint session of Pakistan's Parliament approved a resolution extending federal governor's rule and emergency provisions in Khyber Pakhtunkhwa for two additional months, taking effect December 11 and running through February 11, 2027. Ruling coalition partners including the PPP backed the extension on counterterrorism grounds, while the opposition PTI condemned the move as an unconstitutional suspension of its provincial mandate.",
+    "sources": [
+      "The Express Tribune — https://tribune.com.pk/story/2644641/parliament-extends-governors-rule-in-k-p",
+      "The Nation — https://www.nation.com.pk/09-Dec-2026/parliament-approves-resolution-extend-governor-s-rule-kp-amid-opposition-protest"
+    ],
+    "theater": "india-pakistan"
+  },
+  {
+    "id": "pakistan-india-clash-un-water-conference-dec8",
+    "name": "Pakistan Challenges India's IWT Suspension at UN Water Conference",
+    "lat": 24.4539,
+    "lon": 54.3773,
+    "type": "political",
+    "date": "2026-12-08T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Pakistan",
+      "India",
+      "United Nations"
+    ],
+    "target": "Indus Waters Treaty abeyance dispute at UN Water Conference in Abu Dhabi",
+    "casualties": "None reported",
+    "description": "At the opening of the December 8–10 UN Water Conference in Abu Dhabi, Pakistani Climate Change Minister Musadik Malik denounced India's continuing abeyance of the 1960 Indus Waters Treaty as a threat to regional water security and \"the law of the jungle.\" Pakistani diplomats invoked the August 31, 2026 Permanent Court of Arbitration ruling holding that the treaty remains in force, while New Delhi maintained its rejection of the tribunal's jurisdiction.",
+    "sources": [
+      "Arab News Pakistan — https://www.arabnews.pk/pakistan/pakistan-to-spotlight-indus-waters-treaty-at-un-water-conference-in-abu-dhabi-3009333",
+      "Geo News — https://www.geo.tv/latest/694331-pakistan-warns-india-against-turning-shared-rivers-into-a-weapon-says-musadik-malik"
+    ],
+    "theater": "india-pakistan"
+  }
+]

@@ -1,0 +1,1177 @@
+[
+  {
+    "id": "taiwan-presidential-election-2024",
+    "name": "Taiwan Presidential Election - Lai Ching-te Wins",
+    "lat": 25.033,
+    "lon": 121.5654,
+    "type": "political",
+    "theater": "indo-pacific",
+    "date": "2024-01-13T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "DPP (Taiwan)",
+      "KMT (Taiwan)",
+      "TPP (Taiwan)"
+    ],
+    "target": "Taiwan presidency",
+    "casualties": "None",
+    "description": "Lai Ching-te of the Democratic Progressive Party won Taiwan's presidential election with 40% of the vote, defying Beijing's preferred outcome.",
+    "sources": [
+      "NBC News",
+      "Reuters",
+      "BBC News"
+    ]
+  },
+  {
+    "id": "sts-water-cannon-march-5-2024",
+    "name": "China Water Cannon Attack on Philippine Resupply Vessel",
+    "lat": 9.7333,
+    "lon": 115.8667,
+    "type": "naval",
+    "theater": "indo-pacific",
+    "date": "2024-03-05T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "China Coast Guard",
+      "Philippine Navy"
+    ],
+    "target": "Unaizah May 4 (Philippine resupply vessel)",
+    "casualties": "4 Philippine Navy personnel injured",
+    "description": "Two China Coast Guard ships simultaneously fired water cannons at the Philippine Navy-chartered vessel during a routine resupply mission to Second Thomas Shoal, shattering the windshield and injuring four crew members.",
+    "sources": [
+      "Radio Free Asia",
+      "VOA News",
+      "Al Jazeera"
+    ]
+  },
+  {
+    "id": "sts-water-cannon-march-23-2024",
+    "name": "Second Water Cannon Attack at Second Thomas Shoal",
+    "lat": 9.7333,
+    "lon": 115.8667,
+    "type": "naval",
+    "theater": "indo-pacific",
+    "date": "2024-03-23T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "China Coast Guard",
+      "Philippine Navy",
+      "Philippine Coast Guard"
+    ],
+    "target": "Unaizah May 4 and escort vessels",
+    "casualties": "4 Philippine Navy personnel injured; vessel heavily damaged",
+    "description": "China Coast Guard vessels blasted the repaired Unaizah May 4 with water cannons for nearly an hour during another resupply attempt.",
+    "sources": [
+      "CNN",
+      "Al Jazeera",
+      "Rappler"
+    ]
+  },
+  {
+    "id": "typhon-philippines-deployment",
+    "name": "US Typhon Mid-Range Missile System Deployed to Philippines",
+    "lat": 18.179,
+    "lon": 120.594,
+    "type": "missile",
+    "theater": "indo-pacific",
+    "date": "2024-04-15T00:00:00Z",
+    "operation": "Salaknib 2024",
+    "parties": [
+      "United States Army",
+      "Armed Forces of the Philippines"
+    ],
+    "target": "Northern Luzon strategic positioning",
+    "casualties": "None",
+    "description": "The US Army deployed the Typhon missile launcher, capable of firing Tomahawk cruise missiles and SM-6 at ranges of 500-2,000 km, to northern Luzon for the first time.",
+    "sources": [
+      "Naval News",
+      "Defense News",
+      "PBS News"
+    ],
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2024-04-07_Typhon_MRC_Salaknib_001.jpg/960px-2024-04-07_Typhon_MRC_Salaknib_001.jpg"
+  },
+  {
+    "id": "balikatan-2024",
+    "name": "Balikatan 2024 - Largest US-Philippine Joint Exercise",
+    "lat": 20.4502,
+    "lon": 121.9722,
+    "type": "naval",
+    "theater": "indo-pacific",
+    "date": "2024-04-22T00:00:00Z",
+    "operation": "Balikatan 2024",
+    "parties": [
+      "United States",
+      "Philippines",
+      "Australia",
+      "France"
+    ],
+    "target": "Joint interoperability and territorial defense",
+    "casualties": "None",
+    "description": "The 39th iteration of Balikatan included live-fire exercises in the South China Sea and the first-ever joint sinking exercise targeting a decommissioned ship.",
+    "sources": [
+      "Rappler",
+      "Lowy Institute",
+      "PACOM"
+    ],
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Balikatan_24_SOCOM_AFP%2C_1SFG%28A%29_conduct_Joint_Combat_Training_%2810-21%29.jpg/960px-Balikatan_24_SOCOM_AFP%2C_1SFG%28A%29_conduct_Joint_Combat_Training_%2810-21%29.jpg"
+  },
+  {
+    "id": "halsey-fonop-paracels",
+    "name": "USS Halsey FONOP Near Paracel Islands",
+    "lat": 16.5,
+    "lon": 112.33,
+    "type": "naval",
+    "theater": "indo-pacific",
+    "date": "2024-05-10T00:00:00Z",
+    "operation": "Freedom of Navigation Operation",
+    "parties": [
+      "United States Navy",
+      "China (PLA Navy)"
+    ],
+    "target": "China's excessive maritime claims around Paracel Islands",
+    "casualties": "None",
+    "description": "USS Halsey conducted the first publicly announced FONOP of 2024, asserting innocent passage near the Paracel Islands to challenge China's straight baselines declaration.",
+    "sources": [
+      "Stars and Stripes",
+      "USNI News",
+      "US 7th Fleet"
+    ]
+  },
+  {
+    "id": "lai-inauguration",
+    "name": "Lai Ching-te Inaugurated as Taiwan President",
+    "lat": 25.04,
+    "lon": 121.5119,
+    "type": "political",
+    "theater": "indo-pacific",
+    "date": "2024-05-20T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Taiwan (ROC)",
+      "China (PRC)"
+    ],
+    "target": "Cross-strait relations",
+    "casualties": "None",
+    "description": "Lai Ching-te was inaugurated as Taiwan's president. His speech referenced Taiwan as 'a sovereign and independent state,' which Beijing labeled a 'confession of Taiwan independence.'",
+    "sources": [
+      "Asia Society",
+      "Radio Free Asia",
+      "Reuters"
+    ],
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Lai_Ching-te_accepting_the_Seal_of_the_Republic_of_China_from_Han_Kuo-yu_2024-05-20.jpg/960px-Lai_Ching-te_accepting_the_Seal_of_the_Republic_of_China_from_Han_Kuo-yu_2024-05-20.jpg"
+  },
+  {
+    "id": "joint-sword-2024a",
+    "name": "PLA Joint Sword-2024A Exercises Around Taiwan",
+    "lat": 24.15,
+    "lon": 121.75,
+    "type": "naval",
+    "theater": "indo-pacific",
+    "date": "2024-05-23T00:00:00Z",
+    "operation": "Joint Sword-2024A",
+    "parties": [
+      "PLA Eastern Theater Command",
+      "Taiwan (ROC) Armed Forces"
+    ],
+    "target": "Taiwan and outlying islands (Kinmen, Matsu, Wuqiu, Dongyin)",
+    "casualties": "None",
+    "description": "Two days after Lai's inauguration, the PLA launched Joint Sword-2024A, surrounding Taiwan with naval, air, and rocket force drills in six zones simulating precision strikes and joint operations.",
+    "sources": [
+      "Reuters",
+      "BBC News",
+      "Jamestown Foundation"
+    ]
+  },
+  {
+    "id": "fujian-sea-trials-begin",
+    "name": "Aircraft Carrier Fujian Begins Sea Trials",
+    "lat": 31.3227,
+    "lon": 121.54,
+    "type": "naval",
+    "theater": "indo-pacific",
+    "date": "2024-05-01T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "PLA Navy"
+    ],
+    "target": "Carrier qualification and EMALS testing",
+    "casualties": "None",
+    "description": "China's third and most advanced aircraft carrier, the Fujian (Type 003), began sea trials from Shanghai, becoming the first Chinese carrier equipped with electromagnetic aircraft launch systems.",
+    "sources": [
+      "Naval News",
+      "Global Times",
+      "Stars and Stripes"
+    ]
+  },
+  {
+    "id": "sts-june-17-boarding",
+    "name": "China Coast Guard Boards Philippine Navy Boat at Second Thomas Shoal",
+    "lat": 9.7333,
+    "lon": 115.8667,
+    "type": "naval",
+    "theater": "indo-pacific",
+    "date": "2024-06-17T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "China Coast Guard",
+      "PLA Navy",
+      "Chinese Maritime Militia",
+      "Philippine Navy"
+    ],
+    "target": "Philippine Navy inflatable resupply boat",
+    "casualties": "8 Filipino personnel injured; 1 lost a finger",
+    "description": "Chinese forces surrounded, rammed, and boarded a Philippine Navy inflatable boat during a Sierra Madre resupply mission, wielding knives and axes to destroy equipment.",
+    "sources": [
+      "VOA News",
+      "Al Jazeera",
+      "AMTI/CSIS"
+    ],
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/CCG_and_AFP_ship_damage_1.jpg/960px-CCG_and_AFP_ship_damage_1.jpg"
+  },
+  {
+    "id": "sabina-shoal-confrontation-aug-2024",
+    "name": "China-Philippines Confrontation at Sabina Shoal",
+    "lat": 9.75,
+    "lon": 116.4667,
+    "type": "naval",
+    "theater": "indo-pacific",
+    "date": "2024-08-19T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "China Coast Guard",
+      "Philippine Coast Guard"
+    ],
+    "target": "Philippine Coast Guard vessels near Sabina Shoal",
+    "casualties": "Unknown",
+    "description": "Sabina Shoal emerged as a new flashpoint when China surged up to 207 vessels into the area by September 10, the largest maritime militia deployment observed.",
+    "sources": [
+      "Foreign Policy",
+      "SCMP",
+      "CSIS AMTI"
+    ]
+  },
+  {
+    "id": "joint-sword-2024b",
+    "name": "PLA Joint Sword-2024B Exercises Around Taiwan",
+    "lat": 23.5,
+    "lon": 120.5,
+    "type": "naval",
+    "theater": "indo-pacific",
+    "date": "2024-10-14T00:00:00Z",
+    "operation": "Joint Sword-2024B",
+    "parties": [
+      "PLA Eastern Theater Command",
+      "China Coast Guard",
+      "Taiwan (ROC) Armed Forces"
+    ],
+    "target": "Taiwan and outlying islands; key ports and blockade routes",
+    "casualties": "None",
+    "description": "China launched Joint Sword-2024B deploying 125 aircraft sorties, 17 PLAN ships, and 17 Coast Guard ships, featuring unprecedented Coast Guard blockade drills on Taiwan's major ports.",
+    "sources": [
+      "USNI News",
+      "CSIS ChinaPower",
+      "Global Taiwan Institute"
+    ]
+  },
+  {
+    "id": "pla-combat-patrol-jan-2025",
+    "name": "PLA First Combat Patrol of 2025 Around Taiwan",
+    "lat": 24.5,
+    "lon": 121.0,
+    "type": "naval",
+    "theater": "indo-pacific",
+    "date": "2025-01-02T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "PLA Eastern Theater Command",
+      "Taiwan Armed Forces"
+    ],
+    "target": "Taiwan ADIZ and median line",
+    "casualties": "None",
+    "description": "The PRC's first combat patrol of 2025 involved 22 military aircraft, with 18 crossing the Taiwan Strait median line.",
+    "sources": [
+      "CFR",
+      "CommonWealth Magazine Taiwan",
+      "CSIS ChinaPower"
+    ]
+  },
+  {
+    "id": "strait-thunder-2025a",
+    "name": "PLA Strait Thunder-2025A Exercises Around Taiwan",
+    "lat": 24.0,
+    "lon": 120.0,
+    "type": "naval",
+    "theater": "indo-pacific",
+    "date": "2025-04-01T00:00:00Z",
+    "operation": "Strait Thunder-2025A",
+    "parties": [
+      "PLA Eastern Theater Command",
+      "China Coast Guard",
+      "Taiwan Armed Forces"
+    ],
+    "target": "Taiwan; simulated ports and energy infrastructure",
+    "casualties": "None",
+    "description": "The 33-hour exercise deployed 76 PLA aircraft, 15 PLAN ships, and the Shandong carrier strike group, with first-ever boarding inspection drills and live-fire strikes on simulated ports.",
+    "sources": [
+      "USNI News",
+      "The Diplomat",
+      "Global Taiwan Institute"
+    ]
+  },
+  {
+    "id": "shandong-24nm-taiwan",
+    "name": "Carrier Shandong Sails Within 24nm of Taiwan",
+    "lat": 23.0,
+    "lon": 121.5,
+    "type": "naval",
+    "theater": "indo-pacific",
+    "date": "2025-04-01T00:00:00Z",
+    "operation": "Strait Thunder-2025A",
+    "parties": [
+      "PLA Navy",
+      "Taiwan Armed Forces"
+    ],
+    "target": "Taiwan's military response zone",
+    "casualties": "None",
+    "description": "During Strait Thunder-2025A, the carrier Shandong maneuvered to within 24 nautical miles of Taiwan's coast — the closest a Chinese carrier had ever sailed to the island.",
+    "sources": [
+      "USNI News",
+      "The Diplomat",
+      "Jamestown Foundation"
+    ]
+  },
+  {
+    "id": "shandong-near-guam",
+    "name": "Carrier Shandong Approaches Within 600km of Guam",
+    "lat": 15.5,
+    "lon": 142.0,
+    "type": "naval",
+    "theater": "indo-pacific",
+    "date": "2025-04-20T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "PLA Navy",
+      "United States Indo-Pacific Command"
+    ],
+    "target": "Western Pacific power projection near Guam",
+    "casualties": "None",
+    "description": "The Shandong strike group sailed east into the Pacific and came within 600 km of Guam before turning west, marking a significant extension of Chinese carrier operations.",
+    "sources": [
+      "USNI News",
+      "Army Recognition",
+      "Naval News"
+    ]
+  },
+  {
+    "id": "japan-jsdf-joint-operations-command",
+    "name": "Japan Launches Joint Operations Command",
+    "lat": 35.6938,
+    "lon": 139.75,
+    "type": "political",
+    "theater": "indo-pacific",
+    "date": "2025-03-24T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Japan Self-Defense Forces",
+      "United States Forces Japan"
+    ],
+    "target": "Joint operational coordination",
+    "casualties": "None",
+    "description": "Japan launched its new Joint Operations Command, the most significant military command restructuring in decades, aimed at improving allied deterrence.",
+    "sources": [
+      "Defense of Japan Report 2025",
+      "International Crisis Group",
+      "Stars and Stripes"
+    ]
+  },
+  {
+    "id": "scarborough-nature-reserve",
+    "name": "China Declares 'Nature Reserve' at Scarborough Shoal",
+    "lat": 15.15,
+    "lon": 117.76,
+    "type": "political",
+    "theater": "indo-pacific",
+    "date": "2025-09-11T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "China",
+      "Philippines",
+      "United States",
+      "Australia",
+      "Japan",
+      "Canada"
+    ],
+    "target": "Scarborough Shoal sovereignty assertion",
+    "casualties": "None",
+    "description": "China's State Council approved the 'Huangyan Dao National Nature Reserve' covering 3,524 hectares of Scarborough Shoal, within the Philippines' EEZ. Multiple nations rejected the move as 'lawfare.'",
+    "sources": [
+      "Stars and Stripes",
+      "USNI News",
+      "The Diplomat"
+    ]
+  },
+  {
+    "id": "fujian-emals-achievement",
+    "name": "Carrier Fujian Achieves Initial Full-Deck Operational Capability",
+    "lat": 31.3227,
+    "lon": 121.54,
+    "type": "naval",
+    "theater": "indo-pacific",
+    "date": "2025-09-22T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "PLA Navy"
+    ],
+    "target": "Carrier aviation qualification",
+    "casualties": "None",
+    "description": "China released video showing complete electromagnetic catapult launch and recovery of J-15T, J-35 stealth fighters, and KJ-600 AWACS aircraft from the Fujian.",
+    "sources": [
+      "Stars and Stripes",
+      "Army Recognition",
+      "Global Times"
+    ]
+  },
+  {
+    "id": "antelope-reef-dredging",
+    "name": "China Begins Major Island-Building at Antelope Reef",
+    "lat": 16.4625,
+    "lon": 111.5889,
+    "type": "ground",
+    "theater": "indo-pacific",
+    "date": "2025-10-01T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "China",
+      "Vietnam"
+    ],
+    "target": "Antelope Reef, Paracel Islands",
+    "casualties": "None",
+    "description": "China began its first major artificial island-building since 2017, dredging approximately 1,490 acres at Antelope Reef — potentially surpassing Mischief Reef as the largest artificial island in the SCS.",
+    "sources": [
+      "AMTI/CSIS",
+      "Asia Times",
+      "Defense News"
+    ]
+  },
+  {
+    "id": "fujian-commissioning",
+    "name": "Aircraft Carrier Fujian Commissioned into PLA Navy",
+    "lat": 18.2875,
+    "lon": 109.4636,
+    "type": "naval",
+    "theater": "indo-pacific",
+    "date": "2025-11-05T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "PLA Navy"
+    ],
+    "target": "Fleet capability expansion",
+    "casualties": "None",
+    "description": "The Fujian, China's first domestically designed carrier with electromagnetic catapults, was formally commissioned at Sanya with Xi Jinping presiding. China entered a three-carrier operational era.",
+    "sources": [
+      "Naval News",
+      "The War Zone",
+      "Global Times"
+    ]
+  },
+  {
+    "id": "japan-yonaguni-missile-plan",
+    "name": "Japan Announces Missile Deployment to Yonaguni Near Taiwan",
+    "lat": 24.4672,
+    "lon": 122.9427,
+    "type": "missile",
+    "theater": "indo-pacific",
+    "date": "2025-11-23T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Japan Ground Self-Defense Force"
+    ],
+    "target": "Air defense coverage near Taiwan Strait",
+    "casualties": "None",
+    "description": "Japan confirmed plans to deploy Type-03 SAMs on Yonaguni Island, just 70 miles from Taiwan, as part of a 'missile archipelago' buildup across the Nansei chain backed by a record $58B defense budget.",
+    "sources": [
+      "Bloomberg",
+      "Japan Times",
+      "Stars and Stripes"
+    ]
+  },
+  {
+    "id": "scarborough-barrier-april-2026",
+    "name": "China Deploys 352m Floating Barrier at Scarborough Shoal",
+    "lat": 15.15,
+    "lon": 117.76,
+    "type": "blockade",
+    "theater": "indo-pacific",
+    "date": "2026-04-11T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "China Coast Guard",
+      "Chinese Maritime Militia",
+      "Philippine Coast Guard"
+    ],
+    "target": "Scarborough Shoal lagoon access",
+    "casualties": "None confirmed",
+    "description": "China installed a 352-meter floating barrier to block Scarborough Shoal's lagoon entrance, accompanied by maritime militia vessels. The Philippine Coast Guard condemned it as illegal under international law.",
+    "sources": [
+      "Vision Times",
+      "Indo-Pacific Defense Forum",
+      "Yahoo News"
+    ]
+  },
+  {
+    "id": "ikazuchi-taiwan-strait-april-2026",
+    "name": "JS Ikazuchi Transits Taiwan Strait on Treaty Anniversary",
+    "lat": 24.25,
+    "lon": 119.5,
+    "type": "naval",
+    "date": "2026-04-17T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Japan Maritime Self-Defense Force",
+      "PLA Eastern Theater Command"
+    ],
+    "target": "Freedom of navigation in Taiwan Strait",
+    "casualties": "None",
+    "description": "Japanese destroyer JS Ikazuchi made a 14-hour transit of the Taiwan Strait, the fourth JMSDF passage since September 2024 and the first under Prime Minister Takaichi. The timing on the anniversary of the 1895 Treaty of Shimonoseki drew sharp protest from China's Eastern Theater Command, which deployed naval and air forces to track and warn the vessel.",
+    "sources": [
+      "Taipei Times — https://www.taipeitimes.com/News/taiwan/archives/2026/04/18/2003855820",
+      "Focus Taiwan — https://focustaiwan.tw/politics/202604180011"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "liaoning-taiwan-strait-april-2026",
+    "name": "Carrier Liaoning Transits Taiwan Strait",
+    "lat": 24.0,
+    "lon": 119.5,
+    "type": "naval",
+    "date": "2026-04-20T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "PLA Navy",
+      "Taiwan Armed Forces"
+    ],
+    "target": "Strategic signaling in Taiwan Strait",
+    "casualties": "None",
+    "description": "Aircraft carrier Liaoning transited the Taiwan Strait heading south, the first carrier passage since December 2025. The transit came three days after Japan's JS Ikazuchi traversed the waterway, and coincided with the opening of Balikatan 2026 in the Philippines.",
+    "sources": [
+      "Stars and Stripes — https://www.stripes.com/theaters/asia_pacific/2026-04-21/china-aircraft-carrier-taiwan-strait-21440494.html",
+      "Taipei Times — https://www.taipeitimes.com/News/taiwan/archives/2026/04/21/2003855962"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "balikatan-2026",
+    "name": "Balikatan 2026 - Largest Iteration to Date",
+    "lat": 18.179,
+    "lon": 120.594,
+    "type": "naval",
+    "date": "2026-04-20T00:00:00Z",
+    "operation": "Balikatan 2026",
+    "parties": [
+      "United States",
+      "Philippines",
+      "Australia",
+      "Japan",
+      "Canada",
+      "France",
+      "New Zealand"
+    ],
+    "target": "Combined defense readiness and interoperability",
+    "casualties": "None",
+    "description": "The 41st and largest Balikatan ran April 20 to May 8 across the Philippine archipelago with seven nations. Counter-landing live-fire exercises in Palawan and Ilocos Norte integrated HIMARS, air-missile defense, and maritime strike capabilities. INDOPACOM commander Adm. Paparo characterized the exercise as a rehearsal for defense of the Philippines.",
+    "sources": [
+      "USNI News — https://news.usni.org/2026/05/19/balikatan-2026-was-rehearsal-for-defense-of-the-philippines-paparo-says",
+      "The Diplomat — https://thediplomat.com/2026/04/philippines-us-kick-off-largest-ever-balikatan-exercises-close-to-regional-flashpoints/"
+    ],
+    "theater": "indo-pacific",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Balikatan_26-_Exercise_Balikatan_2026_Opening_Ceremony_%289625877%29.jpg/960px-Balikatan_26-_Exercise_Balikatan_2026_Opening_Ceremony_%289625877%29.jpg"
+  },
+  {
+    "id": "trump-xi-beijing-summit-2026",
+    "name": "Trump-Xi Beijing Summit",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "type": "political",
+    "date": "2026-05-14T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "United States",
+      "China"
+    ],
+    "target": "US-China bilateral relations",
+    "casualties": "N/A",
+    "description": "Trump visited Beijing May 13-15, his first China trip since 2017. The summit produced Boeing and agriculture purchase commitments but few strategic breakthroughs. Beijing succeeded in placing Taiwan arms sales on the bilateral agenda. PLA sorties near Taiwan dropped to zero on both summit days before resuming within days of its conclusion.",
+    "sources": [
+      "East Asia Forum — https://eastasiaforum.org/2026/05/31/china-turns-trumps-ill-prepared-summit-towards-taiwan/",
+      "Global Taiwan Institute — https://globaltaiwan.org/2026/05/how-taiwan-fared-during-the-trump-xi-summit/"
+    ],
+    "theater": "indo-pacific",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Welcome_ceremony_of_Trump_by_Xi_Jinping_%282%29-20260514.jpg/960px-Welcome_ceremony_of_Trump_by_Xi_Jinping_%282%29-20260514.jpg"
+  },
+  {
+    "id": "pla-post-summit-patrol-may-2026",
+    "name": "PLA Resumes Combat Patrols After Trump-Xi Summit",
+    "lat": 24.5,
+    "lon": 121.0,
+    "type": "naval",
+    "date": "2026-05-19T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "PLA Eastern Theater Command",
+      "Taiwan Armed Forces"
+    ],
+    "target": "Taiwan ADIZ",
+    "casualties": "None",
+    "description": "Four days after PLA sorties dropped to zero during the Trump-Xi summit, the PLA conducted a joint combat readiness patrol sending 24 military aircraft around Taiwan. The surge restored the four-per-month patrol cadence and signaled that diplomatic courtesies had not altered the military baseline around the island.",
+    "sources": [
+      "Taiwan Security Monitor — https://tsm.schar.gmu.edu/strait-snapshot-may-2026-update/",
+      "Al Jazeera — https://www.aljazeera.com/news/2026/5/26/taiwan-monitors-unprovoked-chinese-combat-patrol-near-island"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "us-pauses-taiwan-arms-sale-2026",
+    "name": "US Pauses $14B Taiwan Arms Sale Over Iran Munitions",
+    "lat": 25.033,
+    "lon": 121.5654,
+    "type": "political",
+    "date": "2026-05-22T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "Taiwan",
+      "China"
+    ],
+    "target": "Taiwan defense modernization",
+    "casualties": "N/A",
+    "description": "Acting Navy Secretary Hung Cao told Congress the US was pausing a $14 billion arms sale to Taiwan to conserve munitions for Operation Epic Fury in Iran. The announcement came one week after the Trump-Xi summit where Beijing pressed on the sale. Taiwan's defense ministry said it had not been officially notified of any delay. Update (Dec 2026): The pending ~$14 billion Taiwan arms package remained stalled through early December ahead of the Florida G20 summit despite Senate pressure.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/5/22/us-pausing-14bn-arms-sale-to-taiwan-due-to-iran-war-navy-chief-says",
+      "The Hill — https://thehill.com/policy/defense/5890471-us-arms-sales-taiwan-paused-iran/",
+      "Focus Taiwan — https://focustaiwan.tw/politics/202612050004"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "aukus-revised-submarine-plan-2026",
+    "name": "AUKUS Partners Revise Submarine Plan at Shangri-La",
+    "lat": 1.305,
+    "lon": 103.825,
+    "type": "political",
+    "date": "2026-05-30T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "Australia",
+      "United States",
+      "United Kingdom"
+    ],
+    "target": "AUKUS submarine pathway",
+    "casualties": "N/A",
+    "description": "At the Shangri-La Dialogue in Singapore, AUKUS defense ministers announced Australia would acquire three used Virginia-class Block IV submarines instead of two used and one new, reflecting US shipyard capacity constraints. The partners also signed a UUV joint development agreement as the first Pillar II signature project, with initial capabilities expected by 2027.",
+    "sources": [
+      "Breaking Defense — https://breakingdefense.com/2026/05/aukus-partners-sign-agreement-on-underwater-drones-speed-up-sub-plan/",
+      "Army Recognition — https://www.armyrecognition.com/news/navy-news/2026/revised-aukus-plan-australia-second-hand-us-submarines"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "scarborough-naval-standoff-june-2026",
+    "name": "China-Philippines Naval Standoff at Scarborough Shoal",
+    "lat": 15.15,
+    "lon": 117.76,
+    "type": "naval",
+    "date": "2026-06-20T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "PLA Navy",
+      "Philippine Navy"
+    ],
+    "target": "BRP Diego Silang near Scarborough Shoal",
+    "casualties": "None reported",
+    "description": "Four Chinese warships confronted the Philippine Navy frigate BRP Diego Silang near Scarborough Shoal in a rare ship-to-ship naval standoff. Both sides issued radio demands to leave the area and the Chinese side accused a Philippine helicopter of entering what it called Chinese airspace. The incident coincided with the close of Salaknib 2026.",
+    "sources": [
+      "SCMP — https://www.scmp.com/news/china/military/article/3358063/china-and-philippines-have-rare-naval-stand-near-disputed-scarborough-shoal",
+      "GMA News — https://www.gmanetwork.com/news/topstories/nation/992166/chinese-warships-shadow-ph-navy-vessel-on-wps-patrol/story/"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "sts-baton-assault-july-2026",
+    "name": "Chinese Coast Guard Strikes Filipino Sailor at Second Thomas",
+    "lat": 9.7333,
+    "lon": 115.8667,
+    "type": "naval",
+    "date": "2026-07-20T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "China Coast Guard",
+      "Philippine Navy"
+    ],
+    "target": "Philippine Navy personnel during Sierra Madre resupply",
+    "casualties": "1 Filipino sailor injured (head wound)",
+    "description": "A Chinese Coast Guard officer struck a Filipino sailor on the head with a wooden baton during a resupply mission to the grounded BRP Sierra Madre. A navy rubber boat was also damaged. The US condemned China's actions as 'dangerous and aggressive,' coinciding with Secretary Rubio's scheduled visit to Manila for ASEAN meetings.",
+    "sources": [
+      "USNI News — https://news.usni.org/2026/07/20/philippine-sailor-injured-in-violent-clash-with-china-coast-guard-off-second-thomas-shoal",
+      "Washington Post — https://www.washingtonpost.com/world/2026/07/20/philippines-south-china-sea-second-thomas-shoal/4733a51e-8427-11f1-9cec-0fb26676f07e_story.html"
+    ],
+    "theater": "indo-pacific",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2026-07-23_%E2%80%93_President_Marcos_honors_wounded_Navy_personnel_in_Ayungin_Shoal_encounter_%2801%29.jpg/960px-2026-07-23_%E2%80%93_President_Marcos_honors_wounded_Navy_personnel_in_Ayungin_Shoal_encounter_%2801%29.jpg"
+  },
+  {
+    "id": "trilateral-scs-drills-july-2026",
+    "name": "US-Philippines-Japan Trilateral South China Sea Drills",
+    "lat": 15.0,
+    "lon": 117.0,
+    "type": "naval",
+    "date": "2026-07-21T00:00:00Z",
+    "operation": "17th Multilateral Maritime Cooperative Activity",
+    "parties": [
+      "United States Navy",
+      "Philippine Navy",
+      "Japan Maritime Self-Defense Force"
+    ],
+    "target": "Maritime interoperability and deterrence",
+    "casualties": "None",
+    "description": "The US, Philippines, and Japan conducted five-day trilateral drills from July 21-25 deploying USS Santa Barbara, JS Yuudachi, and Philippine vessels in the South China Sea. The drills ran concurrently with the ASEAN Foreign Ministers' Meeting in Manila and drew condemnation from the PLA Southern Theater Command.",
+    "sources": [
+      "The Diplomat — https://thediplomat.com/2026/07/philippines-holds-joint-exercises-with-us-japan-in-south-china-sea-amid-tensions-with-china/",
+      "Japan Times — https://www.japantimes.co.jp/news/2026/07/26/japan/south-china-sea-military-exercise/"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "scarborough-water-cannon-july-2026",
+    "name": "China Water Cannons Philippine Vessels at Scarborough",
+    "lat": 15.15,
+    "lon": 117.76,
+    "type": "naval",
+    "date": "2026-07-23T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "China Coast Guard",
+      "Philippine Coast Guard",
+      "Philippine Bureau of Fisheries"
+    ],
+    "target": "Philippine fisheries and coast guard vessels near Scarborough Shoal",
+    "casualties": "None reported",
+    "description": "China Coast Guard vessels fired water cannons at Philippine BFAR ships on July 23, one day after Foreign Minister Wang Yi warned Manila of 'bitter consequences' at the ASEAN meeting. A second attack struck a vessel carrying CNN journalists on July 24. China logged 993 coast guard ship-days at Scarborough in June alone, approaching the total for all of 2025.",
+    "sources": [
+      "CNN — https://www.cnn.com/2026/07/24/asia/china-philippines-south-china-sea-scarborough-intl-hnk",
+      "SCMP — https://www.scmp.com/news/china/diplomacy/article/3361523/after-latest-clash-sea-china-warns-philippines-bitter-consequences"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "japan-defense-white-paper-2026",
+    "name": "Japan Releases 2026 Defense White Paper",
+    "lat": 35.6938,
+    "lon": 139.75,
+    "type": "political",
+    "date": "2026-08-04T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Japan Ministry of Defense"
+    ],
+    "target": "National defense posture assessment",
+    "casualties": "N/A",
+    "description": "Japan released its 2026 Defense White Paper describing China as 'an unprecedented and the greatest strategic challenge' and warning of PLA power projection beyond the First Island Chain. The paper serves as a prelude to the planned revision of Japan's three core security documents by year-end.",
+    "sources": [
+      "USNI News — https://news.usni.org/2026/08/04/japans-2026-defense-white-paper-digest",
+      "The Diplomat — https://thediplomat.com/2026/08/japans-2026-defense-white-paper-warns-of-chinas-expanding-military-reach-in-the-pacific/"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "ph-japan-acsa-in-force-aug-2026",
+    "name": "Philippines-Japan ACSA Logistics Pact Enters Into Force",
+    "lat": 14.5995,
+    "lon": 120.9842,
+    "type": "political",
+    "date": "2026-08-22T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Philippines",
+      "Japan"
+    ],
+    "target": "AFP-JSDF logistics cooperation framework",
+    "casualties": "N/A",
+    "description": "The Philippines-Japan Acquisition and Cross-Servicing Agreement, signed in January 2026, took effect on August 22 after foreign ministers exchanged diplomatic notes at the July ASEAN meetings. It lets the two militaries supply and service each other on a reciprocal basis for exercises and disaster response, building on the 2024 Reciprocal Access Agreement.",
+    "sources": [
+      "Philstar — https://www.philstar.com/headlines/2026/08/23/2551174/philippines-japan-defense-agreement-takes-effect"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "sabina-ccg-rams-bfar-sep-2026",
+    "name": "China Coast Guard Rams Philippine Fisheries Vessel Near Sabina",
+    "lat": 9.75,
+    "lon": 116.47,
+    "type": "naval",
+    "date": "2026-09-18T03:13:00Z",
+    "operation": "N/A",
+    "parties": [
+      "China Coast Guard",
+      "Philippine Bureau of Fisheries and Aquatic Resources",
+      "Philippine Coast Guard"
+    ],
+    "target": "BRP Datu Magat Salamat (BFAR) distributing fuel to Filipino fishermen",
+    "casualties": "None reported (railings and deck damaged)",
+    "description": "A China Coast Guard vessel (CCG-21585 per the PCG) struck the BFAR vessel BRP Datu Magat Salamat about 54 nm off Palawan at 11:13 local time after crossing its stern twice; video shows crew shouting 'brace for impact'. China's coast guard said it was conducting law enforcement near Sabina Shoal and blamed the Philippine vessel for cutting across its bow. It is the first reported collision of the window, following the July baton and water-cannon incidents.",
+    "sources": [
+      "Arab News (Reuters) — https://www.arabnews.com/world/china-vessel-rams-philippine-boat-on-refueling-mission-coast-guard-says-3002302",
+      "ABS-CBN — https://www.abs-cbn.com/news/nation/2026/9/18/china-coast-guard-rams-bfar-vessel-off-palawan-1336",
+      "Baird Maritime — https://www.bairdmaritime.com/security/incidents/video-chinese-ship-rams-philippine-resupply-vessel-in-disputed-waters"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "okinawa-marine-homicide-oct-2026",
+    "name": "US Marine Arrested in Naha Killing; Curfew Imposed on Okinawa",
+    "lat": 26.2124,
+    "lon": 127.6809,
+    "type": "political",
+    "date": "2026-10-03T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States Marine Corps",
+      "Japan",
+      "Okinawa Prefecture"
+    ],
+    "target": "US-Japan alliance / US basing on Okinawa",
+    "casualties": "1 killed (Anna Yagi, 39)",
+    "description": "Okinawa police arrested Lance Cpl. Devin Jacob Ballard, 20, on suspicion of killing and robbing a woman at a Naha hotel early on October 3; he denies the allegations. III MEF imposed a 48-hour alcohol ban and liberty suspension followed by a 30-day midnight-5 a.m. curfew from October 9. PM Sanae Takaichi called the curfew 'insufficient' on October 13, and the Okinawa Prefectural Assembly demanded an apology, compensation and SOFA revision. Update (Dec 2026): Lance Cpl. Devin Jacob Ballard was formally indicted in late October, and US commanders extended Okinawa curfew and off-base alcohol restrictions through 7 December.",
+    "sources": [
+      "Stars and Stripes — https://www.stripes.com/theaters/asia_pacific/2026-10-06/okinawa-homicide-marine-service-record-23068942.html",
+      "Stars and Stripes — https://www.stripes.com/branches/marine_corps/2026-10-13/okinawa-homicide-security-camera-footage-23138627.html",
+      "Military Times — https://www.militarytimes.com/news/your-military/2026/11/06/us-military-extends-restrictions-for-okinawa-personnel-after-marines-indictment/"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "us-army-45th-sustainment-okinawa-oct-2026",
+    "name": "US Army Reactivates 45th Sustainment Brigade on Okinawa",
+    "lat": 26.3756,
+    "lon": 127.7372,
+    "type": "political",
+    "date": "2026-10-06T00:00:00Z",
+    "operation": "US Army Pacific force restructuring",
+    "parties": [
+      "United States Army"
+    ],
+    "target": "Army logistics command in the First Island Chain",
+    "casualties": "N/A",
+    "description": "The US Army reactivated the 45th Sustainment Brigade at Torii Station, replacing the 10th Support Group as its main logistics headquarters on Okinawa and adding about 120 personnel under the 8th Theater Sustainment Command. Officials described it as the only general-support sustainment brigade in the First Island Chain not assigned to a division, part of a wider Indo-Pacific restructuring.",
+    "sources": [
+      "Stars and Stripes — https://www.stripes.com/branches/army/2026-10-06/army-deactivates-okinawa-support-group-23069266.html"
+    ],
+    "theater": "indo-pacific",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/45th_Sustainment_Brigade_Reactivation_Ceremony_on_6_Oct%2C_2026_%289994092%29.jpg/960px-45th_Sustainment_Brigade_Reactivation_Ceremony_on_6_Oct%2C_2026_%289994092%29.jpg"
+  },
+  {
+    "id": "lai-national-day-address-oct-2026",
+    "name": "Lai National Day Address Warns of Chinese Gray-Zone Pressure",
+    "lat": 25.0402,
+    "lon": 121.5119,
+    "type": "political",
+    "date": "2026-10-10T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Taiwan",
+      "China"
+    ],
+    "target": "Cross-strait status quo",
+    "casualties": "N/A",
+    "description": "In his National Day address in Taipei, President Lai Ching-te accused Beijing of using military and gray-zone tactics to alter the Taiwan Strait status quo and framed China as seeking to reshape the world order. Opposition leaders criticized the speech. Beijing announced coastal live-fire drills two days later without explicitly linking them to the address.",
+    "sources": [
+      "Focus Taiwan — https://focustaiwan.tw/video/004356866",
+      "Focus Taiwan — https://focustaiwan.tw/politics/202610100015",
+      "Focus Taiwan — https://focustaiwan.tw/politics/202610100013"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "pla-coastal-live-fire-oct-2026",
+    "name": "PLA Six-Day Live-Fire Drills Across Five Chinese Sea Zones",
+    "lat": 26.3,
+    "lon": 120.6,
+    "type": "naval",
+    "date": "2026-10-12T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "People's Liberation Army",
+      "Taiwan"
+    ],
+    "target": "Closure areas in the Bohai, Yellow, East China and South China seas",
+    "casualties": "None reported",
+    "description": "China's Maritime Safety Administration closed five sea areas for PLA live-fire artillery drills from October 12 to 17, the East China Sea and South China Sea zones lying 159 nm and 588 nm from Taiwan. Taiwan's Defense Minister Wellington Koo assessed the drills would stay off the Chinese coast and not near Taiwan. Beijing described them as deterring 'Taiwan independence' moves, two days after Lai's National Day speech. Plotted point is approximate (East China Sea zone off Zhejiang/Fujian).",
+    "sources": [
+      "Focus Taiwan — https://focustaiwan.tw/politics/202610120006"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "liaoning-basilan-strait-transit-oct-2026",
+    "name": "PLA Carrier Liaoning Strike Group Transits Basilan Strait",
+    "lat": 6.75,
+    "lon": 122.05,
+    "type": "naval",
+    "date": "2026-10-22T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "People's Liberation Army Navy",
+      "Philippines"
+    ],
+    "target": "Basilan Strait maritime corridor into the Sulawesi and Philippine seas",
+    "casualties": "None reported",
+    "description": "Between October 22 and 26, China's aircraft carrier Liaoning and its escort group—including Type 055 and Type 052D guided-missile destroyers—transited the Philippines' Basilan Strait from the South China Sea toward the Sulawesi and Philippine seas. The passage positioned the carrier strike group east of the Philippines and toward Guam ahead of an unannounced multi-theater Western Pacific deployment.",
+    "sources": [
+      "Defence Security Asia — https://defencesecurityasia.com/en/china-liaoning-carrier-basilan-strait-philippines-indo-pacific/",
+      "ISW — https://understandingwar.org/research/china-taiwan/china-taiwan-update-november-6-2026/"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "uss-colorado-hmas-stirling-aukus-oct-2026",
+    "name": "USS Colorado Arrives at HMAS Stirling for First AUKUS Maintenance",
+    "lat": -32.2261,
+    "lon": 115.6881,
+    "type": "naval",
+    "date": "2026-10-27T00:00:00Z",
+    "operation": "AUKUS Submarine Rotational Force-West",
+    "parties": [
+      "United States",
+      "Australia",
+      "United Kingdom"
+    ],
+    "target": "HMAS Stirling submarine maintenance facilities, Western Australia",
+    "casualties": "None reported",
+    "description": "The U.S. Virginia-class attack submarine USS Colorado (SSN 788)—designated the inaugural U.S. boat for Submarine Rotational Force-West (SRF-West)—arrived at HMAS Stirling on October 27 for a 37-day maintenance period ending December 1. For the first time, certified Australian civilian technicians performed hands-on repairs on an operational U.S. nuclear-powered submarine alongside U.S. and UK personnel ahead of permanent 2027 rotations.",
+    "sources": [
+      "U.S. Navy — https://www.cpf.navy.mil/Newsroom/News/Article/4634734/us-navy-submarine-arrives-in-western-australia-for-scheduled-maintenance-period/",
+      "Navy Times — https://www.navytimes.com/news/your-navy/2026/12/01/uss-colorado-completes-maintenance-at-hmas-stirling-paving-way-for-srf-west/",
+      "Australian Department of Defence — https://www.defence.gov.au/news-events/releases/2026-10-27/australia-advances-readiness-submarine-rotational-force-west-2027"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "squad-admm-plus-cebu-ccc-oct-2026",
+    "name": "US, Japan, Australia, Philippines Form Coordination Center in Cebu",
+    "lat": 10.3103,
+    "lon": 123.9494,
+    "type": "political",
+    "date": "2026-10-28T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "Japan",
+      "Australia",
+      "Philippines"
+    ],
+    "target": "Indo-Pacific maritime deterrence and combined command architecture",
+    "casualties": "None reported",
+    "description": "Meeting on the sidelines of the 13th ADMM-Plus in Lapu-Lapu City, Cebu, defense chiefs Pete Hegseth (US), Shinjiro Koizumi (Japan), Richard Marles (Australia), and Gilberto Teodoro Jr. (Philippines) announced plans to establish a Combined Coordination Center (CCC) in the Philippines. The four ministers condemned coercive maneuvers in the South and East China Seas and pledged synchronized defense investments and expanded combined exercises.",
+    "sources": [
+      "U.S. Department of Defense — https://www.war.gov/News/Releases/Release/Article/4646786/joint-statement-on-australia-japan-philippines-us-defense-ministers-meeting/",
+      "Japan Ministry of Defense — https://www.mod.go.jp/en/article/2026/11/e52df2477bcd20e95b37f73f95781be40c3f86aa.html"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "pla-unannounced-western-pacific-surge-nov-2026",
+    "name": "PLA Masses Over 100 Vessels in Unannounced Western Pacific Surge",
+    "lat": 22.5,
+    "lon": 123.5,
+    "type": "naval",
+    "date": "2026-11-03T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "People's Liberation Army",
+      "China Coast Guard",
+      "Taiwan"
+    ],
+    "target": "First Island Chain and sea approaches east of Taiwan",
+    "casualties": "None reported",
+    "description": "Taiwan's National Security Council Secretary-General Joseph Wu disclosed on November 3 that China had deployed more than 100 PLAN and China Coast Guard vessels from the Northern, Eastern, and Southern Theater Commands across the Western Pacific in an unannounced exercise. Taiwan tracked 49 PLA aircraft sorties on November 2 during the surge, which ISW-AEI assessed as a rehearsal for extended naval isolation and area denial against external intervention from Guam. Plotted point is approximate.",
+    "sources": [
+      "ISW — https://understandingwar.org/research/china-taiwan/china-taiwan-update-november-13-2026/",
+      "CSIS — https://www.csis.org/analysis/what-chinas-recent-military-surge-was-and-wasnt"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "malabar-2026-quad-naval-exercise-nov-2026",
+    "name": "Quad Navies Conduct Malabar 2026 Naval Exercise Off Yokosuka",
+    "lat": 35.2815,
+    "lon": 139.6722,
+    "type": "naval",
+    "date": "2026-11-05T00:00:00Z",
+    "operation": "Exercise Malabar 2026",
+    "parties": [
+      "Japan",
+      "United States",
+      "India",
+      "Australia"
+    ],
+    "target": "Western Pacific anti-submarine and surface warfare training areas",
+    "casualties": "None reported",
+    "description": "The 30th edition of Exercise Malabar ran from November 5 to 12, hosted by the Japan Maritime Self-Defense Force in waters south of Tokyo near Yokosuka. Naval forces from Japan, the United States, Australia, and India—including the Indian stealth frigate INS Sahyadri—executed anti-submarine warfare, anti-surface warfare, and maritime interdiction drills amid heightened PLA deployments along the First Island Chain.",
+    "sources": [
+      "U.S. Pacific Fleet — https://www.cpf.navy.mil/Newsroom/News/Article/4642982/funakoshi-hosts-forces-from-australia-india-japan-and-us-for-start-of-exercise/",
+      "Press Information Bureau India — https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335989",
+      "The Hindu — https://www.thehindu.com/news/national/ins-sahyadri-reaches-japan-for-multilateral-naval-exercise-malabar-2026/article71670198.ece"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "japan-philippines-osa-radar-pact-nov-2026",
+    "name": "Japan Signs First Finished Defense Transfer to Philippines Under OSA",
+    "lat": 14.5995,
+    "lon": 120.9842,
+    "type": "political",
+    "date": "2026-11-09T00:00:00Z",
+    "operation": "Official Security Assistance (OSA)",
+    "parties": [
+      "Japan",
+      "Philippines"
+    ],
+    "target": "Philippine coastal maritime domain awareness network",
+    "casualties": "None reported",
+    "description": "Japanese Ambassador Katsuro Kitagawa and Philippine Foreign Affairs Secretary Maria Theresa Lazaro exchanged notes in Manila on November 9 for a ¥4.3 billion (~$27 million) FY2026 grant under Japan's Official Security Assistance program. The agreement marked Japan's first transfer of finished defense equipment under OSA, providing a coastal radar system for the Philippine Navy and surveillance drones for the Philippine Air Force.",
+    "sources": [
+      "Japan Ministry of Foreign Affairs — https://www.mofa.go.jp/press/release/pressite_000001_02832.html",
+      "Philstar — https://www.philstar.com/headlines/2026/11/09/2569010/first-japans-security-aid-philippines-includes-defense-equipment"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "trump-xi-shenzhen-apec-taiwan-arms-nov-2026",
+    "name": "Trump and Xi Meet at Shenzhen APEC as $14B Taiwan Arms Sale Stalls",
+    "lat": 22.5431,
+    "lon": 114.0579,
+    "type": "political",
+    "date": "2026-11-19T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "China",
+      "Taiwan"
+    ],
+    "target": "US–China strategic dialogue and pending $14B Taiwan arms package",
+    "casualties": "None reported",
+    "description": "U.S. President Donald Trump and Chinese President Xi Jinping held a bilateral meeting on November 19 on the sidelines of the 33rd APEC summit in Shenzhen, also joining Vladimir Putin in a trilateral session the same day. Xi pressed Washington to avoid setbacks over Taiwan while a pending $14 billion U.S. arms package—including NASAMS and PAC-3 MSE interceptors—remained held back from congressional notification ahead of their mid-December G20 meeting in Florida.",
+    "sources": [
+      "China Briefing — https://www.china-briefing.com/news/apec-2026-in-shenzhen-what-the-leaders-meeting-and-trump-xi-talks-mean-for-business/",
+      "Washington Times — https://www.washingtontimes.com/news/2026/nov/23/xi-pressed-trump-taiwan-meeting-china-urged-us-halt-arms-sale/",
+      "Focus Taiwan — https://focustaiwan.tw/politics/202612050004"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "plan-osumi-tsushima-strait-transit-nov-2026",
+    "name": "PLAN Destroyer Task Group Transits Osumi and Tsushima Straits",
+    "lat": 30.95,
+    "lon": 130.8,
+    "type": "naval",
+    "date": "2026-11-24T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "People's Liberation Army Navy",
+      "Japan"
+    ],
+    "target": "Osumi and Tsushima maritime chokepoints around Japan",
+    "casualties": "None reported",
+    "description": "A PLA Navy surface action group—comprising a Type 055 guided-missile destroyer, a Type 052D destroyer, and a Type 054A frigate—sailed west through Japan's Osumi Strait on November 24 before turning north through the Tsushima Strait on November 26. Analysts assessed the dual-chokepoint transit as sustained military signaling against Prime Minister Sanae Takaichi's defense buildup and Taiwan policy.",
+    "sources": [
+      "ISW — https://understandingwar.org/research/china-taiwan/china-taiwan-update-december-4-2026/"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "pla-east-china-sea-combat-patrol-dec-2026",
+    "name": "PLA Eastern Theater Launches East China Sea Bomber and Recon Patrol",
+    "lat": 27.5,
+    "lon": 125.5,
+    "type": "naval",
+    "date": "2026-12-02T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "People's Liberation Army",
+      "Japan"
+    ],
+    "target": "Air approaches toward Japan's southwestern (Nansei) islands",
+    "casualties": "None reported",
+    "description": "China's PLA Eastern Theater Command announced combat-readiness air patrols over the East China Sea on December 2 in response to what Beijing termed 'provocative acts' by Tokyo. Japan's Ministry of Defense tracked one H-6 bomber and two Y-9 intelligence aircraft flying toward Japan's southwestern islands without violating Japanese airspace, amid ongoing Beijing–Tokyo friction over Taiwan and Chinese rare-earth export restrictions. Plotted point is approximate.",
+    "sources": [
+      "ISW — https://understandingwar.org/research/china-taiwan/china-taiwan-update-december-4-2026/",
+      "Japan Times — https://www.japantimes.co.jp/news/2026/11/06/japan/politics/takaichi-taiwan-remarks-anniversary/"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "japan-australia-philippines-trilateral-dec-2026",
+    "name": "Japan, Australia, Philippines Hold First Defense Ministerial",
+    "lat": 35.6938,
+    "lon": 139.7267,
+    "type": "political",
+    "date": "2026-12-03T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Japan",
+      "Australia",
+      "Philippines"
+    ],
+    "target": "Trilateral Indo-Pacific maritime interoperability framework",
+    "casualties": "None reported",
+    "description": "On December 3, the defense ministers of Japan, Australia, and the Philippines held their first dedicated trilateral defense conference, building on October's Cebu ADMM-Plus talks. The ministers pledged to link bilateral Reciprocal Access Agreements to deepen operational interoperability and regional deterrence across the First Island Chain and South China Sea.",
+    "sources": [
+      "Nippon.com — https://www.nippon.com/en/articles/-/58392",
+      "Indo-Pacific Record — https://indopacificrecord.org/briefs/japan-australia-philippines-trilateral-agreements-2026.html"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "russian-warship-helicopter-senkaku-dec-2026",
+    "name": "Japan Scrambles Fighters as Russian Ship Launches Helo Near Senkakus",
+    "lat": 25.92,
+    "lon": 123.68,
+    "type": "naval",
+    "date": "2026-12-04T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Russia",
+      "Japan"
+    ],
+    "target": "Contiguous zone airspace between Kuba and Taisho islands, Senkaku Islands",
+    "casualties": "None reported",
+    "description": "On the morning of December 4, Japan Air Self-Defense Force fighters scrambled after a helicopter launched from the Russian Steregushchiy-class corvette Hero of the Russian Federation Aldar Tsydenzhapov (hull 339) while sailing in the contiguous zone between Kuba and Taisho islands in the Senkakus. Defense Minister Shinjiro Koizumi called it Japan's first publicly confirmed Russian helicopter incident near the islands in a decade.",
+    "sources": [
+      "Japan Times — https://www.japantimes.co.jp/news/2026/12/05/japan/japan-russia-helicopter-senkaku/",
+      "The Defense Post — https://thedefensepost.com/2026/12/05/japan-scrambles-jets-after-russian-navy-helicopter-flies-near-senkaku-islands/"
+    ],
+    "theater": "indo-pacific"
+  },
+  {
+    "id": "ilocos-norte-ccg-water-cannon-dec-2026",
+    "name": "China Coast Guard Fires Water Cannons at Philippine Ship Off Luzon",
+    "lat": 18.6,
+    "lon": 118.85,
+    "type": "naval",
+    "date": "2026-12-05T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "China Coast Guard",
+      "Philippine Coast Guard",
+      "China"
+    ],
+    "target": "Philippine Coast Guard flagship BRP Teresa Magbanua",
+    "casualties": "None reported",
+    "description": "On December 5, China Coast Guard ship CCG-4304 crossed the bow of the Philippine Coast Guard flagship BRP Teresa Magbanua at least 11 times—coming within 30 to 73 meters—and blasted it with water cannons twice more than 100 nautical miles off northwestern Luzon inside the Philippine EEZ. The clash occurred as Manila challenged nine days of unauthorized marine research by the Chinese deep-sea vessel Tan Suo Er Hao; Manila lodged a formal diplomatic protest and Washington condemned Beijing's maneuvers. Plotted point is approximate.",
+    "sources": [
+      "BusinessWorld — https://bworldonline.com/the-nation/2026/12/06/798985/philippines-and-us-condemn-china-coast-guard-over-dangerous-maneuvers-in-scs/",
+      "Marine Insight — https://www.marineinsight.com/china-coast-guard-water-cannon-brp-teresa-magbanua/",
+      "Washington Examiner — https://www.washingtonexaminer.com/news/world/4824766/philippines-diplomatic-tensions-china-water-cannon-clash/"
+    ],
+    "theater": "indo-pacific"
+  }
+]

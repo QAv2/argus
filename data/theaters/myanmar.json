@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "myanmar-coup-2021",
+    "name": "Military Coup d'État",
+    "lat": 19.7633,
+    "lon": 96.0785,
+    "type": "political",
+    "theater": "myanmar",
+    "date": "2021-02-01T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Tatmadaw",
+      "NLD Government"
+    ],
+    "target": "Civilian government of Aung San Suu Kyi",
+    "casualties": "Unknown",
+    "description": "Senior General Min Aung Hlaing seized power, detaining State Counsellor Aung San Suu Kyi and President Win Myint, nullifying the November 2020 election results.",
+    "sources": [
+      "Reuters",
+      "BBC News"
+    ],
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Military_blocked_Mandalay_Region_Government_Office.jpg/960px-Military_blocked_Mandalay_Region_Government_Office.jpg"
+  },
+  {
+    "id": "spring-revolution-protests",
+    "name": "Spring Revolution Mass Protests",
+    "lat": 16.8661,
+    "lon": 96.1951,
+    "type": "political",
+    "theater": "myanmar",
+    "date": "2021-02-06T00:00:00Z",
+    "operation": "Civil Disobedience Movement",
+    "parties": [
+      "Myanmar Civilians",
+      "Tatmadaw"
+    ],
+    "target": "Military junta rule",
+    "casualties": "Over 1,000 protesters killed by year's end",
+    "description": "Millions joined nationwide protests and a Civil Disobedience Movement. Security forces responded with lethal force.",
+    "sources": [
+      "AAPP Burma",
+      "The Irrawaddy"
+    ],
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Aung_San_Suu_Kyi_Banner_-_Protestors_at_Hledan_Junction_Yangon.jpg/960px-Aung_San_Suu_Kyi_Banner_-_Protestors_at_Hledan_Junction_Yangon.jpg"
+  },
+  {
+    "id": "nug-formation",
+    "name": "National Unity Government Established",
+    "lat": 19.7633,
+    "lon": 96.0785,
+    "type": "political",
+    "theater": "myanmar",
+    "date": "2021-04-16T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "NUG",
+      "CRPH",
+      "Ethnic Resistance Organizations"
+    ],
+    "target": "Formation of parallel civilian government",
+    "casualties": "N/A",
+    "description": "Ousted lawmakers and ethnic leaders formed the National Unity Government as a parallel administration, declaring the junta illegitimate.",
+    "sources": [
+      "The Irrawaddy",
+      "Al Jazeera"
+    ]
+  },
+  {
+    "id": "pdf-formation",
+    "name": "People's Defence Force Established",
+    "lat": 19.7633,
+    "lon": 96.0785,
+    "type": "political",
+    "theater": "myanmar",
+    "date": "2021-05-05T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "NUG",
+      "People's Defence Force"
+    ],
+    "target": "Armed resistance to military junta",
+    "casualties": "N/A",
+    "description": "The NUG announced formation of the People's Defence Force as its armed wing, marking the transition from peaceful protest to organized armed resistance.",
+    "sources": [
+      "Myanmar Now",
+      "The Irrawaddy"
+    ]
+  },
+  {
+    "id": "sagaing-scorched-earth-2022",
+    "name": "Sagaing Region Scorched Earth Campaign",
+    "lat": 21.8787,
+    "lon": 95.9785,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2022-01-15T00:00:00Z",
+    "operation": "Junta Scorched Earth Operations",
+    "parties": [
+      "Tatmadaw",
+      "PDF Forces",
+      "Civilians"
+    ],
+    "target": "Resistance-held villages in Sagaing Region",
+    "casualties": "Hundreds killed, thousands of structures burned",
+    "description": "The Tatmadaw conducted systematic arson and mass killing across Sagaing Region, burning hundreds of villages to crush PDF resistance strongholds.",
+    "sources": [
+      "UN OHCHR",
+      "Data for Myanmar"
+    ]
+  },
+  {
+    "id": "suu-kyi-sentenced",
+    "name": "Aung San Suu Kyi Sentenced to 27 Years",
+    "lat": 19.7633,
+    "lon": 96.0785,
+    "type": "political",
+    "theater": "myanmar",
+    "date": "2022-12-30T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Tatmadaw Military Court",
+      "Aung San Suu Kyi"
+    ],
+    "target": "Deposed civilian leader",
+    "casualties": "N/A",
+    "description": "The junta court convicted Suu Kyi on multiple charges including corruption, sentencing her to 27 years in proceedings widely condemned as politically motivated.",
+    "sources": [
+      "BBC News",
+      "Reuters"
+    ]
+  },
+  {
+    "id": "magway-airstrikes",
+    "name": "Junta Airstrikes on Pazi Gyi Village",
+    "lat": 20.15,
+    "lon": 94.92,
+    "type": "airstrike",
+    "theater": "myanmar",
+    "date": "2023-04-11T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Tatmadaw Air Force",
+      "Civilians"
+    ],
+    "target": "Pazi Gyi village, Kanbalu Township",
+    "casualties": "Over 170 killed including women and children",
+    "description": "Tatmadaw jets bombed a community gathering, killing over 170 people in one of the deadliest single attacks of the civil war.",
+    "sources": [
+      "AP News",
+      "UN Human Rights Council"
+    ]
+  },
+  {
+    "id": "karenni-loikaw-resistance",
+    "name": "Karenni Resistance Advances on Loikaw",
+    "lat": 19.6748,
+    "lon": 97.2097,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2023-06-01T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "KNPP",
+      "Karenni PDF",
+      "Tatmadaw"
+    ],
+    "target": "Loikaw, Kayah State capital",
+    "casualties": "Unknown",
+    "description": "Karenni resistance forces tightened their siege around Loikaw, controlling most surrounding territory and restricting junta supply lines.",
+    "sources": [
+      "Kantarawaddy Times",
+      "The Irrawaddy"
+    ]
+  },
+  {
+    "id": "operation-1027-launch",
+    "name": "Operation 1027 Launched",
+    "lat": 23.45,
+    "lon": 98.5,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2023-10-27T00:00:00Z",
+    "operation": "Operation 1027",
+    "parties": [
+      "MNDAA",
+      "TNLA",
+      "AA",
+      "Tatmadaw"
+    ],
+    "target": "Junta positions across northern Shan State",
+    "casualties": "Hundreds of junta troops killed or captured",
+    "description": "The Three Brotherhood Alliance launched a coordinated offensive across northern Shan State, rapidly overrunning dozens of outposts in the most significant advance since the coup.",
+    "sources": [
+      "Reuters",
+      "The Irrawaddy"
+    ],
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/TNLA_Capture_Namhsan_and_Namkham_in_Northern_Shan_State.png/960px-TNLA_Capture_Namhsan_and_Namkham_in_Northern_Shan_State.png"
+  },
+  {
+    "id": "laukkai-fall",
+    "name": "Fall of Laukkai to MNDAA",
+    "lat": 23.6839,
+    "lon": 98.7003,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2024-01-05T00:00:00Z",
+    "operation": "Operation 1027",
+    "parties": [
+      "MNDAA",
+      "Tatmadaw"
+    ],
+    "target": "Laukkai, capital of Kokang Self-Administered Zone",
+    "casualties": "Over 2,000 junta troops surrendered",
+    "description": "MNDAA captured Laukkai after a prolonged siege. Over 2,000 soldiers surrendered — the first fall of a regional capital to resistance forces since the coup.",
+    "sources": [
+      "Reuters",
+      "The Irrawaddy"
+    ]
+  },
+  {
+    "id": "china-mediated-ceasefire-shan",
+    "name": "China-Mediated Ceasefire in Northern Shan",
+    "lat": 23.0,
+    "lon": 98.0,
+    "type": "political",
+    "theater": "myanmar",
+    "date": "2024-01-12T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "China",
+      "MNDAA",
+      "TNLA",
+      "AA",
+      "Tatmadaw"
+    ],
+    "target": "Ceasefire along China-Myanmar border",
+    "casualties": "N/A",
+    "description": "China brokered a ceasefire in northern Shan State to protect Chinese border interests. The ceasefire froze territorial gains but did not hold in all areas.",
+    "sources": [
+      "Reuters",
+      "South China Morning Post"
+    ]
+  },
+  {
+    "id": "junta-conscription-law",
+    "name": "Junta Activates Conscription Law",
+    "lat": 19.7633,
+    "lon": 96.0785,
+    "type": "political",
+    "theater": "myanmar",
+    "date": "2024-02-10T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Tatmadaw",
+      "Myanmar Civilians"
+    ],
+    "target": "Male citizens 18-35, female citizens 18-27",
+    "casualties": "N/A",
+    "description": "The junta activated the dormant 2010 conscription law amid severe troop shortages, triggering mass exodus of young people to border areas.",
+    "sources": [
+      "Reuters",
+      "Al Jazeera"
+    ]
+  },
+  {
+    "id": "ann-capture-aa",
+    "name": "Arakan Army Captures Ann Town",
+    "lat": 19.78,
+    "lon": 94.025,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2024-03-15T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "AA",
+      "Tatmadaw"
+    ],
+    "target": "Ann town, Rakhine State",
+    "casualties": "Unknown",
+    "description": "The Arakan Army captured Ann town and its military base as part of its broader campaign to seize all of Rakhine territory.",
+    "sources": [
+      "Development Media Group",
+      "The Irrawaddy"
+    ]
+  },
+  {
+    "id": "myawaddy-offensive-2024",
+    "name": "Battle of Myawaddy Phase 1",
+    "lat": 16.693,
+    "lon": 98.5094,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2024-04-10T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "KNLA",
+      "Karen PDF",
+      "Tatmadaw",
+      "BGF"
+    ],
+    "target": "Myawaddy border town",
+    "casualties": "Unknown",
+    "description": "Karen resistance forces launched an offensive on Myawaddy, Myanmar's major trade gateway to Thailand. Intense fighting with junta and Border Guard Force units.",
+    "sources": [
+      "The Irrawaddy",
+      "Bangkok Post"
+    ],
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Civilians_fleeing_to_Thailand_during_the_siege_of_Myawaddy.png/960px-Civilians_fleeing_to_Thailand_during_the_siege_of_Myawaddy.png"
+  },
+  {
+    "id": "maungdaw-capture-aa",
+    "name": "Arakan Army Captures Maungdaw",
+    "lat": 20.4558,
+    "lon": 92.37,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2024-05-17T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "AA",
+      "Tatmadaw"
+    ],
+    "target": "Maungdaw township, Rakhine State",
+    "casualties": "Unknown",
+    "description": "The Arakan Army captured Maungdaw near the Bangladesh border, a town central to the Rohingya crisis, raising questions about Rohingya protection under AA governance.",
+    "sources": [
+      "Reuters",
+      "The Irrawaddy"
+    ]
+  },
+  {
+    "id": "buthidaung-capture-aa",
+    "name": "Arakan Army Captures Buthidaung",
+    "lat": 20.85,
+    "lon": 92.5333,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2024-05-20T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "AA",
+      "Tatmadaw"
+    ],
+    "target": "Buthidaung township, Rakhine State",
+    "casualties": "Widespread displacement of Rohingya civilians",
+    "description": "The AA took Buthidaung with intense fighting causing massive Rohingya displacement. Accusations of arson and ethnic targeting accompanied the battle.",
+    "sources": [
+      "UN OHCHR",
+      "The Irrawaddy"
+    ]
+  },
+  {
+    "id": "nawnghkio-capture",
+    "name": "Capture of Nawnghkio",
+    "lat": 22.3553,
+    "lon": 96.7547,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2024-06-20T00:00:00Z",
+    "operation": "Operation 1027 Phase 2",
+    "parties": [
+      "TNLA",
+      "Tatmadaw"
+    ],
+    "target": "Nawnghkio (Naungcho) township",
+    "casualties": "Unknown",
+    "description": "TNLA forces seized Nawnghkio, a key junction on the Mandalay-Lashio corridor, cutting a major junta supply line to the northeast.",
+    "sources": [
+      "The Irrawaddy",
+      "Myanmar Now"
+    ]
+  },
+  {
+    "id": "hpakant-jade-mines-capture",
+    "name": "KIA Captures Hpakant Jade Mines",
+    "lat": 25.6219,
+    "lon": 96.3153,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2024-06-25T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "KIA",
+      "Tatmadaw"
+    ],
+    "target": "Hpakant jade mining region",
+    "casualties": "Unknown",
+    "description": "The Kachin Independence Army captured the world's largest jadeite source, a critical revenue stream worth billions annually for the Tatmadaw and connected oligarchs.",
+    "sources": [
+      "The Irrawaddy",
+      "Myanmar Now"
+    ]
+  },
+  {
+    "id": "kyaukme-fall",
+    "name": "Fall of Kyaukme",
+    "lat": 22.0903,
+    "lon": 96.8625,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2024-07-01T00:00:00Z",
+    "operation": "Operation 1027 Phase 2",
+    "parties": [
+      "TNLA",
+      "Tatmadaw"
+    ],
+    "target": "Kyaukme township",
+    "casualties": "Unknown",
+    "description": "TNLA captured Kyaukme, a strategic point along the Mandalay-Lashio highway, further isolating junta positions in northern Shan State.",
+    "sources": [
+      "The Irrawaddy",
+      "Shan Herald"
+    ]
+  },
+  {
+    "id": "hsipaw-capture",
+    "name": "Capture of Hsipaw",
+    "lat": 22.6219,
+    "lon": 97.3006,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2024-07-10T00:00:00Z",
+    "operation": "Operation 1027 Phase 2",
+    "parties": [
+      "TNLA",
+      "Tatmadaw"
+    ],
+    "target": "Hsipaw township",
+    "casualties": "Unknown",
+    "description": "TNLA captured Hsipaw, consolidating control over the central Shan State corridor between Mandalay and Lashio.",
+    "sources": [
+      "The Irrawaddy",
+      "Shan Herald"
+    ]
+  },
+  {
+    "id": "thabeikkyin-capture",
+    "name": "Capture of Thabeikkyin",
+    "lat": 22.48,
+    "lon": 96.03,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2024-07-15T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "TNLA",
+      "PDF Forces",
+      "Tatmadaw"
+    ],
+    "target": "Thabeikkyin, Mandalay Region",
+    "casualties": "Unknown",
+    "description": "Resistance forces captured Thabeikkyin on the Irrawaddy River north of Mandalay, bringing armed resistance closer to Myanmar's second-largest city.",
+    "sources": [
+      "The Irrawaddy",
+      "Myanmar Now"
+    ]
+  },
+  {
+    "id": "lashio-fall",
+    "name": "Fall of Lashio to TNLA",
+    "lat": 22.9362,
+    "lon": 97.7497,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2024-07-25T00:00:00Z",
+    "operation": "Operation 1027 Phase 2",
+    "parties": [
+      "TNLA",
+      "MNDAA",
+      "Tatmadaw"
+    ],
+    "target": "Lashio, HQ of Tatmadaw Northeast Command",
+    "casualties": "Hundreds of junta troops captured",
+    "description": "TNLA-led forces captured Lashio, the largest city in northern Shan State and headquarters of the Tatmadaw's Northeast Regional Military Command — the most strategically significant resistance victory of the war.",
+    "sources": [
+      "Reuters",
+      "The Irrawaddy"
+    ],
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/MNDAA_in_Lashio.png/960px-MNDAA_in_Lashio.png"
+  },
+  {
+    "id": "aa-rakhine-near-complete",
+    "name": "Arakan Army Controls Most of Rakhine State",
+    "lat": 20.15,
+    "lon": 92.9,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2024-12-01T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "AA",
+      "Tatmadaw"
+    ],
+    "target": "Remaining junta positions in Rakhine",
+    "casualties": "Unknown",
+    "description": "By late 2024 the Arakan Army controlled virtually all of Rakhine except capital Sittwe, establishing parallel governance and functioning as a de facto state authority.",
+    "sources": [
+      "International Crisis Group",
+      "The Irrawaddy"
+    ]
+  },
+  {
+    "id": "mandalay-earthquake-2025",
+    "name": "Devastating Mandalay Region Earthquake",
+    "lat": 21.95,
+    "lon": 96.08,
+    "type": "political",
+    "theater": "myanmar",
+    "date": "2025-03-28T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Natural Disaster"
+    ],
+    "target": "Mandalay Region",
+    "casualties": "3,769 killed, 5,106 injured, 107 missing (later junta figures)",
+    "description": "A magnitude 7.7 earthquake struck central Myanmar, killing thousands. The junta's inadequate relief and obstruction of international aid drew widespread condemnation.",
+    "sources": [
+      "USGS",
+      "Reuters",
+      "UN OCHA"
+    ]
+  },
+  {
+    "id": "sham-elections-2025",
+    "name": "Junta Announces Sham Election Plan",
+    "lat": 19.7633,
+    "lon": 96.0785,
+    "type": "political",
+    "theater": "myanmar",
+    "date": "2025-08-01T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Tatmadaw",
+      "USDP"
+    ],
+    "target": "Political legitimization of military rule",
+    "casualties": "N/A",
+    "description": "The junta announced elections under a system designed to favor military-aligned parties, with most opposition banned and vast territory outside junta control.",
+    "sources": [
+      "The Irrawaddy",
+      "Reuters"
+    ]
+  },
+  {
+    "id": "min-aung-hlaing-presidency",
+    "name": "Min Aung Hlaing Assumes Presidency",
+    "lat": 19.7633,
+    "lon": 96.0785,
+    "type": "political",
+    "theater": "myanmar",
+    "date": "2026-04-10T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Min Aung Hlaing",
+      "Tatmadaw",
+      "USDP"
+    ],
+    "target": "Political consolidation",
+    "casualties": "N/A",
+    "description": "Min Aung Hlaing assumed presidency following sham elections, transitioning from military chief to nominal civilian leader while retaining full military command. Rejected by the NUG and international community. Inaugurated 10 April 2026.",
+    "sources": [
+      "Reuters",
+      "BBC News"
+    ]
+  },
+  {
+    "id": "myawaddy-final-capture-2026",
+    "name": "Final Capture of Myawaddy",
+    "lat": 16.693,
+    "lon": 98.5094,
+    "type": "ground",
+    "theater": "myanmar",
+    "date": "2026-04-15T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "KNLA",
+      "Karen PDF",
+      "Tatmadaw"
+    ],
+    "target": "Full control of Myawaddy border town",
+    "casualties": "Unknown",
+    "description": "Karen resistance forces completed capture of Myawaddy, Myanmar's most important trade crossing with Thailand, severing a critical junta revenue and supply line.",
+    "sources": [
+      "The Irrawaddy",
+      "Bangkok Post"
+    ]
+  },
+  {
+    "id": "eu-sanctions-myanmar-2026",
+    "name": "EU Extends Myanmar Sanctions Until 2027",
+    "lat": 19.7633,
+    "lon": 96.0785,
+    "type": "economic",
+    "date": "2026-04-27T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "European Union",
+      "Myanmar Military Government"
+    ],
+    "target": "Myanmar military-linked entities and officials",
+    "casualties": "N/A",
+    "description": "The EU Council extended restrictive measures against Myanmar until April 30, 2027, citing continued undermining of democracy and serious human rights violations by the post-election military-backed government.",
+    "sources": [
+      "The Diplomat — https://thediplomat.com/2026/04/eu-extends-sanctions-against-myanmar-citing-continuing-grave-situation/",
+      "EU Council — https://www.consilium.europa.eu/en/press/press-releases/2026/04/27/myanmar-eu-restrictive-measures-extended-until-april-2027/"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "indaw-junta-recapture-2026",
+    "name": "Junta Recaptures Indaw, Sagaing Region",
+    "lat": 24.06,
+    "lon": 96.14,
+    "type": "ground",
+    "date": "2026-04-30T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "Tatmadaw",
+      "NUG PDF",
+      "KIA"
+    ],
+    "target": "Indaw Township, Sagaing Region",
+    "casualties": "Unknown",
+    "description": "The Myanmar military recaptured Indaw, a logistics hub connecting to Kachin State, after a seven-day counteroffensive beginning April 24. The recapture ended resistance forces' year-long occupation and was part of a broader campaign in which the junta retook 17 towns across Sagaing Region. Update (Dec 2026): On 4 November KIA and PDF forces severed the Indaw–Maw Luu road again after capturing three junta outposts along the Sagaing–Kachin border.",
+    "sources": [
+      "DVB — https://english.dvb.no/military-regains-control-of-sagaing-regions-indaw-in-counteroffensive/",
+      "Myanmar Peace Monitor — https://mmpeacemonitor.org/en/eng-cover-story/the-juntas-campaign-to-recapture-resistance-controlled-towns/",
+      "Myanmar Now — https://myanmar-now.org/en/news/fighting-intensifies-near-sagaing-kachin-border-as-resistance-forces-capture-three-military-outposts/"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "kachin-100-day-offensive-2026",
+    "name": "Junta 100-Day Offensive Targets Kachin State",
+    "lat": 25.3867,
+    "lon": 97.3967,
+    "type": "ground",
+    "date": "2026-05-01T00:00:00Z",
+    "operation": "100-Day Military Initiative",
+    "parties": [
+      "Tatmadaw",
+      "KIA"
+    ],
+    "target": "Five Kachin State townships and rare earth mining areas",
+    "casualties": "Unknown",
+    "description": "New commander-in-chief Ye Win Oo launched a 100-day military initiative targeting five Kachin State townships: Sumprabum, N'Jang Yang, Chipwi, Tsawlaw, and Shwegu. The offensive aimed to recapture rare earth mining areas and strategic territory lost to the Kachin Independence Army, with daily clashes reported across multiple fronts by late May.",
+    "sources": [
+      "BNI — https://www.bnionline.net/en/news/intensified-attacks-kachin-state-rare-earth-sites-amid-juntas-100-day-military-initiative",
+      "ACLED — https://acleddata.com/report/myanmar-outlook-fighting-set-intensify-center-country"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "aa-advances-sittwe-2026",
+    "name": "Arakan Army Advances on Sittwe",
+    "lat": 20.1469,
+    "lon": 92.8987,
+    "type": "ground",
+    "date": "2026-06-10T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "AA",
+      "Tatmadaw"
+    ],
+    "target": "Sittwe, Rakhine State capital",
+    "casualties": "Unknown",
+    "description": "The Arakan Army launched attacks along the Minbu-Ann-Sittwe Highway on June 10-11, advancing to within four miles of Sittwe. By mid-June, fighting near Naryi Kan village reached within two kilometers of the Tatmadaw's Regional Operations Command headquarters, prompting evacuation of military dependents into the city.",
+    "sources": [
+      "BNI — https://www.bnionline.net/en/news/aa-offensive-advances-within-4-miles-arakan-state-capital",
+      "The Irrawaddy — https://www.irrawaddy.com/news/war-against-the-junta/arakan-army-advances-to-edge-of-sittwe-as-fighting-intensifies.html"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "kyauktaw-airstrike-june-2026",
+    "name": "Airstrike on Kyauktaw Town",
+    "lat": 20.85,
+    "lon": 93.07,
+    "type": "airstrike",
+    "date": "2026-06-17T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "Tatmadaw Air Force",
+      "Civilians"
+    ],
+    "target": "Kyauktaw Town, Rakhine State",
+    "casualties": "7 killed",
+    "description": "A junta airstrike on Kyauktaw Town in Rakhine State killed seven civilians. The attack was one of 11 mass-casualty airstrike incidents documented in Rakhine and neighboring Chin State during the first eight months of 2026.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/video/newsfeed/2026/6/18/aje-onl-nf_myanmar-military-airstrike-kills-seven-civilians-180626",
+      "BNI — https://www.bnionline.net/en/news/junta-airstrikes-cause-11-mass-casualty-incidents-myanmars-rakhine-state-year"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "thandwe-airstrikes-july-2026",
+    "name": "Junta Airstrikes Hit Thandwe Township",
+    "lat": 18.46,
+    "lon": 94.37,
+    "type": "airstrike",
+    "date": "2026-07-23T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "Tatmadaw Air Force",
+      "Civilians"
+    ],
+    "target": "Thandwe Town, Rakhine State",
+    "casualties": "Unknown",
+    "description": "Junta fighter jets struck Thandwe Town in consecutive raids on July 23 and 24. Thandwe Township was the hardest-hit location in southern Rakhine, with sustained aerial bombardment throughout the summer causing dozens of civilian casualties.",
+    "sources": [
+      "BNI — https://www.bnionline.net/en/news/junta-airstrikes-cause-11-mass-casualty-incidents-myanmars-rakhine-state-year",
+      "IMNA — https://monnews.org/2026/08/21/junta-continues-airstrikes-on-rakhine-despite-military-setbacks/"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "kyaukphyu-battlefront-2026",
+    "name": "Kyaukphyu Battlefront Intensifies",
+    "lat": 19.426,
+    "lon": 93.548,
+    "type": "ground",
+    "date": "2026-07-28T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "AA",
+      "Tatmadaw"
+    ],
+    "target": "Kyaukphyu Township, Rakhine State",
+    "casualties": "Unknown",
+    "description": "Fighting between the Arakan Army and Myanmar military expanded across Kyaukphyu Township, home to a Chinese-backed deep-sea port and Special Economic Zone. Clashes spread in late July to villages including Minpyin, Yaynantaung, and Zaichaung as the AA advanced toward one of the junta's last coastal positions in Rakhine.",
+    "sources": [
+      "BNI — https://www.bnionline.net/en/news/myanmars-kyaukphyu-battlefront-expands-arakan-army-and-junta-clash-multiple-fronts",
+      "Myanmar Peace Monitor — https://mmpeacemonitor.org/en/eng-cover-story/the-arakan-army-and-the-quest-for-total-control-of-arakan-state-how-close/"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "bhamo-naval-reinforcement-2026",
+    "name": "Junta Reinforces Bhamo by Naval Fleet",
+    "lat": 24.2506,
+    "lon": 97.2333,
+    "type": "ground",
+    "date": "2026-08-01T00:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "Tatmadaw",
+      "KIA"
+    ],
+    "target": "Bhamo Township, Kachin State",
+    "casualties": "Unknown",
+    "description": "A Myanmar Navy fleet delivered troops, artillery, and UAVs to Bhamo as the battle for the Irrawaddy River town continued past its twentieth month. The junta regained control of Artillery Battalion 366 and part of Bhamo Airport, though KIA forces maintained pressure on the township.",
+    "sources": [
+      "DVB — https://english.dvb.no/fight-over-control-of-bhamo-between-kachin-independence-army-and-military-enters-its-second-year/",
+      "Myanmar Now — https://myanmar-now.org/en/news/among-three-kachin-state-battlefronts-clashes-in-bhamo-remain-fiercest/"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "min-aung-hlaing-thailand-2026",
+    "name": "Min Aung Hlaing Visits Thailand",
+    "lat": 13.7563,
+    "lon": 100.5018,
+    "type": "political",
+    "date": "2026-08-06T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "Min Aung Hlaing",
+      "Thailand"
+    ],
+    "target": "Diplomatic normalization and investment",
+    "casualties": "N/A",
+    "description": "President Min Aung Hlaing visited Bangkok in his first official trip since the 2021 coup, meeting Thai Prime Minister Anutin Charnvirakul. The visit focused on ending the civil war, economic cooperation, and normalizing Myanmar's ASEAN relations after five years of post-coup diplomatic isolation.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/8/6/myanmar-leader-visits-thailand-in-bid-to-bolster-international-legitimacy",
+      "ABC News — https://abcnews.com/International/wireStory/leader-myanmars-military-backed-government-arrives-thailand-seeking-135411779"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "kyaukkyi-airstrike-2026",
+    "name": "Airstrike on Kyaukkyi Village, Thandwe",
+    "lat": 18.46,
+    "lon": 94.37,
+    "type": "airstrike",
+    "date": "2026-08-10T13:00:00Z",
+    "operation": "Unnamed",
+    "parties": [
+      "Tatmadaw Air Force",
+      "Civilians"
+    ],
+    "target": "Kyaukkyi Village, Thandwe Township",
+    "casualties": "At least 10 killed, 8 injured, 2 missing",
+    "description": "A junta fighter jet dropped three bombs near Dhamma Yaung Chi monastery in Kyaukkyi village, Thandwe Township, at approximately 1:00 PM, killing at least 10 civilians and injuring eight others. Two additional people were reported missing.",
+    "sources": [
+      "Mizzima — https://eng.mizzima.com/2026/08/12/37402",
+      "Myanmar Now — https://myanmar-now.org/en/news/myanmar-junta-airstrike-kills-14-in-rakhine-states-thandwe-township/"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "iimm-report-2026",
+    "name": "UN Documents Military Attacks on Civilians",
+    "lat": 19.7633,
+    "lon": 96.0785,
+    "type": "political",
+    "date": "2026-08-11T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "UN IIMM",
+      "Tatmadaw"
+    ],
+    "target": "Documentation of military attacks on civilians",
+    "casualties": "N/A",
+    "description": "The UN Independent Investigative Mechanism for Myanmar published its annual report covering July 2025 to June 2026, documenting sustained deliberate airstrikes on homes, schools, hospitals, and displacement camps. The report noted the military's increasing use of motorized paragliders for silent attacks and documented evidence of arbitrary detention, torture, and sexual violence in military facilities.",
+    "sources": [
+      "UN News — https://news.un.org/en/story/2026/08/1168110",
+      "Washington Post — https://www.washingtonpost.com/world/2026/08/11/iimm-myanmar-airstrikes-arrest-civil-war/e110f254-9593-11f1-9ef9-1be722184483_story.html"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "ye-win-oo-bangkok-2026",
+    "name": "Myanmar Military Chief Visits Bangkok",
+    "lat": 13.7563,
+    "lon": 100.5018,
+    "type": "political",
+    "date": "2026-08-20T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "Ye Win Oo",
+      "Thailand"
+    ],
+    "target": "Military-to-military cooperation",
+    "casualties": "N/A",
+    "description": "Commander-in-chief Ye Win Oo visited Bangkok in his first international trip since appointment, meeting Thailand's chief of defence forces Ukrit Boontanondha. The talks covered border security along the 2,400-kilometer frontier, the illicit drug trade, cyberscam networks, and military cooperation on counterterrorism and disaster relief.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/8/20/myanmar-military-chief-visits-bangkok-as-diplomatic-offensive-continues",
+      "Jakarta Post — http://www.thejakartapost.com/world/2026/08/20/thai-myanmar-military-chiefs-meet-as-post-coup-thaw-progresses"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "swel-le-oh-monastery-airstrike-2026",
+    "name": "Airstrike on Swel Le Oh Monastery, Myaung",
+    "lat": 21.8,
+    "lon": 95.4,
+    "type": "airstrike",
+    "date": "2026-08-21T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Myanmar military",
+      "Civilians"
+    ],
+    "target": "Buddhist monastery hosting a meditation retreat, Swel Le Oh village, Myaung Township, Sagaing Region",
+    "casualties": "14 killed (incl. 3 women), 20 wounded per local civil defence (AP); DVB later cites 15",
+    "description": "A military fighter jet dropped two bombs about 15 minutes apart on a monastery in Swel Le Oh village during a Lent meditation retreat, hitting rescuers on the second pass. The strike came days after the UN investigative mechanism accused the military of indiscriminate aerial attacks on civilians. Coordinates approximate (township-level).",
+    "sources": [
+      "AP via Local10 — https://www.local10.com/news/world/2026/08/21/myanmar-military-strike-kills-14-people-at-a-buddhist-monastery-opposition-group-says/",
+      "The Star (AFP) — https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/22/myanmar-airstrike-on-monastery-marking-lent-kills-14-witnesses"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "operation-4926-sittwe-offensive-2026",
+    "name": "Junta Launches Counteroffensive Out of Sittwe",
+    "lat": 20.25,
+    "lon": 92.93,
+    "type": "ground",
+    "date": "2026-09-04T00:00:00Z",
+    "operation": "Operation 4926 (informal name used by pro-military channels)",
+    "parties": [
+      "Myanmar military",
+      "Arakan Army"
+    ],
+    "target": "AA positions on the Sittwe–Ponnagyun front (Minchaung and Ah Myint Kyun bridges); parallel pushes at Kyaukphyu and Gwa",
+    "casualties": "AA claims ~200 junta troops killed near Khamaungtaw and Ywarbo, 4–11 Sep (unverified); junta figures not released",
+    "description": "On 4 September the military launched a multi-front offensive against the Arakan Army, with a column crossing Minchaung Bridge from Sittwe toward Ponnagyun backed by airstrikes and naval shelling of Gwa and Thandwe. Regional outlets reported the push had largely stalled by 9 September; it was described as the first major campaign under new commander-in-chief Ye Win Oo. Sittwe remains in junta hands. Update (Dec 2026): Three months in, Operation 4926 had stalled following the 26 October loss of three navy ships near the Kaladan River mouth, while the Arakan Army denied regime claims of village retakes near Sittwe.",
+    "sources": [
+      "BNI — https://www.bnionline.net/en/node/117184",
+      "DMG — https://dmediag.com/news/jodpf.html",
+      "The Irrawaddy — https://www.irrawaddy.com/news/burma/major-regime-offensive-to-retake-territory-from-aa-stumbles.html",
+      "The Irrawaddy — https://www.irrawaddy.com/news/war-against-the-junta/arakan-army-denies-myanmar-regime-claim-of-gains-on-sittwe-front.html"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "junta-revokes-kyaw-moe-tun-2026",
+    "name": "Naypyitaw Revokes UN Envoy Kyaw Moe Tun's Status",
+    "lat": 19.7633,
+    "lon": 96.0785,
+    "type": "political",
+    "date": "2026-09-13T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Myanmar government",
+      "Kyaw Moe Tun",
+      "National Unity Government"
+    ],
+    "target": "Myanmar's seat at the United Nations",
+    "casualties": "None reported",
+    "description": "Ahead of the UN Credentials Committee review at the 81st General Assembly, the military-backed government declared that Kyaw Moe Tun's status as UN permanent representative was \"revoked and withdrawn\" and said it would seek legal action via INTERPOL and US agencies. The committee had deferred the question in prior years, leaving him seated; no 2026 decision was found by this sweep. Update (Dec 2026): On 2 December the 81st UN General Assembly adopted Credentials Committee report A/81/494 by consensus, keeping Kyaw Moe Tun in Myanmar's UN seat.",
+    "sources": [
+      "ThePrint (Reuters) — https://theprint.in/world/myanmar-government-revokes-status-and-seeks-action-against-un-envoy-kyaw-moe-tun/3041490/",
+      "DVB — https://english.dvb.no/kim-aris-rallies-support-for-ambassador-kyaw-moe-tun-ahead-of-critical-un-credentials-battle/",
+      "DVB — https://english.dvb.no/ambassador-kyaw-moe-tun-retains-myanmars-seat-at-un-thanaka-listed-as-intangible-cultural-heritage/"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "us-myanmar-direct-talks-2026",
+    "name": "US Opens Direct Talks With Myanmar in Naypyitaw",
+    "lat": 19.7633,
+    "lon": 96.0785,
+    "type": "political",
+    "date": "2026-09-15T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "Myanmar government (Min Aung Hlaing)"
+    ],
+    "target": "US–Myanmar diplomatic engagement (scam centres, rare earths, detained American)",
+    "casualties": "N/A",
+    "description": "A US delegation led by State Department intelligence chief Michael Vance held talks in Naypyitaw on 15–16 September with President Min Aung Hlaing, following a June meeting in Tokyo, reversing years of US isolation of the post-coup government. Agenda items included shutting scam centres, access to rare earths and the release of detained American Adam Castillo, who was freed around 17 September. Min Aung Hlaing remains under US sanctions; no formal agreement was reported. Update (Dec 2026): Early November reporting confirmed the US State Department Myanmar strategy sought heavy rare-earth access, prompting junta lobbying even though primary Kachin mines remain under KIO/KIA control.",
+    "sources": [
+      "Times of Israel (AP) — https://www.timesofisrael.com/us-opens-direct-talks-with-myanmar-reversing-years-of-isolation-amid-deadly-civil-war/",
+      "Mining.com — https://www.mining.com/web/myanmar-lobbies-us-to-invest-in-its-rare-earths-sector-dominated-by-china/"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "kyauktaw-market-airstrike-sep-2026",
+    "name": "Airstrike on Kyauktaw Market Kills Dozens",
+    "lat": 20.8406,
+    "lon": 92.9814,
+    "type": "airstrike",
+    "date": "2026-09-28T05:30:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Myanmar military",
+      "Arakan Army",
+      "Civilians"
+    ],
+    "target": "Main wholesale market and adjacent bridge, Kyauktaw town (AA-held), Rakhine State",
+    "casualties": "Initially 33 killed, 36 wounded (AA/AFP); later at least 49 killed, 58 wounded (AP); UN human rights officials: over 50 killed",
+    "description": "Around noon a military jet dropped two bombs near Kyauktaw's main market, burning buildings and damaging a bridge, in what a Rakhine rescue official called one of the most severe airstrikes in the state. The military did not comment. The Philippines publicly voiced concern.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/9/28/myanmar-army-air-strike-kills-dozens-in-rakhine-state",
+      "The Star (AP) — https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/30/market-airstrike-kills-49",
+      "Khaosod English — https://www.khaosodenglish.com/news/international/2026/09/30/myanmar-airstrike-kills-50-at-market-in-rakhine/"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "momeik-mabein-counteroffensive-2026",
+    "name": "Regime Pushes on Momeik–Mabein Axis Toward Kachin",
+    "lat": 23.33,
+    "lon": 96.65,
+    "type": "ground",
+    "date": "2026-10-07T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Myanmar military",
+      "KIA"
+    ],
+    "target": "Momeik–Mabein road (northern Shan) and Momeik–Twinnge road; springboard to Bhamo and Shwegu",
+    "casualties": "None reported",
+    "description": "A regime counteroffensive begun in August along the Momeik–Mabein axis produced fighting with the KIA on the Momeik–Mabein road on 7 October and on the Momeik–Twinnge road on 8–9 October, per a KIA source. Retaking KIA-held Mabein would give the military a springboard into southern Kachin, where the KIA and regime are contesting Bhamo and Shwegu. Coordinates are the midpoint of the axis.",
+    "sources": [
+      "DVB — https://english.dvb.no/fighting-erupts-in-northern-shan-state-as-military-pushes-into-southern-kachin-state/"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "min-aung-hlaing-malaysia-2026",
+    "name": "Min Aung Hlaing Visits Malaysia Amid Mass Returns",
+    "lat": 3.139,
+    "lon": 101.6869,
+    "type": "political",
+    "date": "2026-10-07T04:30:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Min Aung Hlaing",
+      "Malaysia (Anwar Ibrahim)"
+    ],
+    "target": "Bilateral talks; repatriation of Myanmar nationals from Malaysia",
+    "casualties": "N/A",
+    "description": "Min Aung Hlaing arrived in Kuala Lumpur on 7 October for a two-day visit and talks with Prime Minister Anwar Ibrahim, centred on the \"voluntary\" return of Myanmar nationals; a first organised wave began in late September. Anwar said about 10,000 Myanmar nationals had been sent back since January and that Myanmar gave assurances returnees, including Rohingya, would not be harmed; UNHCR and rights groups warned against returns. No signed agreement was reported.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/10/7/myanmars-min-aung-hlaing-visits-malaysia-amid-concerns-over-repatriations",
+      "Al Jazeera — https://aljazeera.com/news/2026/10/6/malaysias-anwar-to-host-myanmar-leader-as-repatriations-surpass-10000",
+      "Arab News — https://www.arabnews.com/world/malaysia-to-invite-myanmar-leader-over-rohingya-repatriation-push-3001949"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "seikkhun-monastery-airstrike-2026",
+    "name": "Airstrikes on Mahasi Monastery, Seikkhun, Shwebo",
+    "lat": 22.5,
+    "lon": 95.73,
+    "type": "airstrike",
+    "date": "2026-10-11T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Myanmar military",
+      "Civilians"
+    ],
+    "target": "Mahasi Buddhist monastery compound, Seikkhun village, Shwebo Township, Sagaing Region",
+    "casualties": "2 killed, 8 injured",
+    "description": "Three rounds of airstrikes hit the Mahasi monastery compound in Seikkhun during a meditation retreat, part of a run of attacks on Sagaing monasteries from 7–11 October (Pyankya, Monywa; Chaung-U) that killed at least two and injured nine. Coordinates approximate.",
+    "sources": [
+      "DVB — https://english.dvb.no/myanmar-air-force-targets-monasteries-in-sagaing-region-killing-civilians-and-destroying-historic-sites/"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "arakan-army-sinks-myanmar-navy-ships-oct-2026",
+    "name": "Arakan Army Sinks Two Myanmar Navy Ships, Wrecks Third Near Sittwe",
+    "lat": 20.175,
+    "lon": 92.95,
+    "type": "naval",
+    "date": "2026-10-26T00:00:00Z",
+    "operation": "Operation 4926",
+    "parties": [
+      "Arakan Army",
+      "Myanmar military"
+    ],
+    "target": "Myanmar Navy flotilla near Kaladan River mouth between Sittwe and Pauktaw",
+    "casualties": "Unknown",
+    "description": "On the evening of October 26, Arakan Army forces attacked a Myanmar Navy flotilla near the mouth of the Kaladan River between Sittwe and Pauktaw townships, sinking two vessels—reportedly including a frigate and support craft—and heavily damaging a third. The ships were supporting the junta's Operation 4926 counteroffensive, supplying encircled units, and firing naval artillery around Ngapyi Island and Shwe Mingan naval base. Coordinates approximate.",
+    "sources": [
+      "The Irrawaddy — https://www.irrawaddy.com/news/war-against-the-junta/myanmar-navy-loses-3-more-ships-as-arakan-army-tightens-sittwe-noose.html",
+      "Narinjara News — https://www.narinjara.com/news/detail/6ae150df062b9c5dcd4c44e8",
+      "Development Media Group — https://www.dmediag.com/news/aastjl.html"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "loikaw-school-idp-airstrike-oct-2026",
+    "name": "Junta Airstrike Hits IDP School in Eastern Loikaw, Killing Three Kids",
+    "lat": 19.6742,
+    "lon": 97.2094,
+    "type": "airstrike",
+    "date": "2026-10-31T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Myanmar military",
+      "Civilians"
+    ],
+    "target": "School sheltering internally displaced families in eastern Loikaw Township",
+    "casualties": "3 children killed, at least 5 injured",
+    "description": "On October 31, a Myanmar military airstrike struck a school sheltering internally displaced families in eastern Loikaw Township, Karenni State, killing three children and injuring at least five others. The attack forced widespread school closures across resistance-held areas and drew condemnation from UNICEF and the Karenni State Interim Executive Council. Coordinates approximate.",
+    "sources": [
+      "Kantarawaddy Times — https://ktnews.org/news/7939/",
+      "Myanmar Peace Monitor — https://mmpeacemonitor.org/en/en-news/unicef-says-children-are-being-killed-in-schools-and-clinics-as-airstrikes-hit-karenni-and-rakhine/",
+      "UN — https://news.un.org/en/story/2026/11/1168729"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "mrauk-u-november-airstrike-campaign-nov-2026",
+    "name": "Junta Jets Bomb Mrauk-U Bridge, Villages, and Residential Ward",
+    "lat": 20.5944,
+    "lon": 93.1939,
+    "type": "airstrike",
+    "date": "2026-11-01T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Myanmar military",
+      "Arakan Army",
+      "Civilians"
+    ],
+    "target": "Ngwe Taung Pauk Bridge, Nankyar village, and Kyet Zay Ward, Mrauk-U",
+    "casualties": "7 killed, 24 injured (Nov 1–12 across three strikes)",
+    "description": "Myanmar Air Force jets mounted repeated strikes across Arakan Army-held Mrauk-U Township in early November, killing four civilians near Ngwe Taung Pauk Bridge on November 1, killing a pregnant woman and wounding 12 in Nankyar village on November 5, and killing two civilians while wounding eight in Kyet Zay Ward on November 12. The raids damaged schools and monasteries and marked a sharp escalation in aerial attacks on Rakhine civilian centers.",
+    "sources": [
+      "Narinjara News — https://www.narinjara.com/news/detail/6ae74fa2062b9c5dcd7bdea8",
+      "Development Media Group — https://www.dmediag.com/news/trksi.html"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "mawlu-kia-pdf-outpost-assault-nov-2026",
+    "name": "KIA and PDF Seize Junta Outposts Along Maw Luu–Indaw Corridor",
+    "lat": 24.765,
+    "lon": 96.265,
+    "type": "ground",
+    "date": "2026-11-04T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Kachin Independence Army",
+      "People's Defense Force",
+      "Myanmar military"
+    ],
+    "target": "Junta outposts at Sipein, Hparpant, and Pinwei along the Sagaing–Kachin road",
+    "casualties": "Dozens of junta troops reported killed (unverified)",
+    "description": "Starting November 4, a Kachin Independence Army and People's Defense Force coalition assaulted and captured Myanmar military outposts at Sipein, Hparpant, and Pinwei south of Maw Luu, severing the strategic Sagaing–Kachin highway between Indaw and Maw Luu. The military responded with 33rd Light Infantry Division deployments, artillery, and heavy fighter-jet airstrikes along the corridor. Coordinates approximate.",
+    "sources": [
+      "Myanmar Now — https://myanmar-now.org/en/news/fighting-intensifies-near-sagaing-kachin-border-as-resistance-forces-capture-three-military-outposts/",
+      "CRPH Support Group — https://www.crphsupportgroup.no/post/myanmar-junta-airstrikes-and-shelling-kill-five-civilians-near-indaw-and-maw-luu"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "byar-la-idp-camp-airstrike-nov-2026",
+    "name": "Junta Drops 500-lb Bombs on Byar La IDP Camp in Ponnagyun",
+    "lat": 20.335,
+    "lon": 93.015,
+    "type": "airstrike",
+    "date": "2026-11-13T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Myanmar military",
+      "Civilians"
+    ],
+    "target": "Byar La internally displaced persons camp, Ponnagyun Township",
+    "casualties": "8–12 displaced civilians killed (including children), ~18 injured",
+    "description": "On November 13, a Myanmar military fighter jet dropped two 500-pound bombs on the Byar La IDP camp in Ponnagyun Township, Rakhine State—the second attack on the shelter since early October. The strike killed between eight and 12 displaced civilians, including children, injured roughly 18, and destroyed family shelters in a non-combat zone. Coordinates approximate.",
+    "sources": [
+      "The Hindu — https://www.thehindu.com/news/international/myanmar-airstrike-on-displaced-persons-camp-kills-12-say-witnesses/article71701720.ece",
+      "Narinjara News — https://www.narinjara.com/news/detail/6af71c833b496a707263dab3",
+      "The Irrawaddy — https://www.irrawaddy.com/news/burma/dozens-of-civilians-killed-in-myanmar-regime-strikes-as-asean-leaders-meet.html"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "sittwe-outskirts-airstrike-surge-nov-2026",
+    "name": "Junta Launches 12-Sortie Air Blitz Around Sittwe and Ngapyi Island",
+    "lat": 20.1462,
+    "lon": 92.8984,
+    "type": "airstrike",
+    "date": "2026-11-15T00:00:00Z",
+    "operation": "Operation 4926",
+    "parties": [
+      "Myanmar military",
+      "Arakan Army"
+    ],
+    "target": "AA positions on Sittwe outskirts, Kaladan River, and Ngapyi Island",
+    "casualties": "Unknown",
+    "description": "Amid fierce Arakan Army pressure on the besieged Rakhine State capital, the Myanmar Air Force carried out at least 12 bombing runs using fighter jets and Y-12 aircraft around Sittwe's outskirts and Ngapyi Island on November 15, backed by naval artillery. The surge underscored the stalemate of the junta's September Operation 4926 counteroffensive, which failed to dislodge AA encirclement lines into early December.",
+    "sources": [
+      "Myanmar Peace Monitor — https://mmpeacemonitor.org/en/en-news/at-least-12-airstrikes-carried-out-in-a-single-day-near-sittwe-amid-intense-fighting/",
+      "Narinjara News — https://www.narinjara.com/news/detail/6b0dbbda269f7506564c720d"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "asean-manila-summit-myanmar-nov-2026",
+    "name": "49th ASEAN Summit Keeps Junta Exclusion, Sets Phased 5PC Path",
+    "lat": 14.5995,
+    "lon": 120.9842,
+    "type": "political",
+    "date": "2026-11-15T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "ASEAN",
+      "Myanmar military"
+    ],
+    "target": "ASEAN diplomatic representation policy on Myanmar",
+    "casualties": "None reported",
+    "description": "At the 49th ASEAN Summit in Manila from November 15 to 17, Southeast Asian leaders reaffirmed the Five-Point Consensus and maintained the exclusion of Myanmar's military leaders from high-level meetings, limiting Naypyitaw to a non-political official. The bloc adopted a 'calibrated, phased, and progress-based approach,' conditioning any gradual restoration of political representation on verifiable reductions in violence and airstrikes.",
+    "sources": [
+      "Philippine Daily Inquirer — https://globalnation.inquirer.net/347982/asean-keeps-myanmar-off-key-meetings-pending-peace-plan-progress",
+      "Security Council Report — https://www.securitycouncilreport.org/whatsinblue/2026/12/myanmar-open-briefing-2.php"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "myawaddy-wawlay-minletpan-clashes-nov-2026",
+    "name": "KNLA Coalition Besieges Wawlay Base, Pins Junta Relief in Minletpan",
+    "lat": 16.585,
+    "lon": 98.54,
+    "type": "ground",
+    "date": "2026-11-19T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Karen National Liberation Army",
+      "Myanmar military"
+    ],
+    "target": "Junta Wawlay tactical command base and relief columns near Minletpan",
+    "casualties": "Heavy regime casualties reported (exact figure unverified)",
+    "description": "Between November 19 and 22, a Karen National Liberation Army-led coalition intensified its siege of the junta's tactical command base at Wawlay in southern Myawaddy Township and pinned down military relief columns near Minletpan and the Hpalu–Wawlay road. The military responded with 500-pound airstrikes, Y-12 ammunition airdrops, and artillery that sent stray shells across the Moei River into Thailand's Mae Ko Kin village. Coordinates approximate.",
+    "sources": [
+      "Karen News — https://karennews.org/2026/12/myanmar-junta-steps-up-airstrikes-as-fighting-intensifies-in-southern-myawaddy/",
+      "Myanmar Peace Monitor — https://mmpeacemonitor.org/en/en-news/myanmar-junta-calls-in-air-support-after-heavy-losses-south-of-myawaddy/",
+      "The Irrawaddy — https://www.irrawaddy.com/news/burma/myanmar-regime-stronghold-teeters-as-karen-forces-launch-waw-lay-assault.html"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "mrauk-u-myothit-market-airstrike-nov-2026",
+    "name": "Double 500-lb Bombing of Mrauk-U Myothit Ward Kills Over 30",
+    "lat": 20.596,
+    "lon": 93.195,
+    "type": "airstrike",
+    "date": "2026-11-28T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Myanmar military",
+      "Civilians"
+    ],
+    "target": "Crowded market and residential area in Myothit (Mro Thit) Ward, Mrauk-U",
+    "casualties": "Over 30 civilians killed (including children), dozens injured",
+    "description": "On November 28, Myanmar military aircraft conducted double bombing runs dropping 500-pound bombs on a crowded market and residential neighborhood in Myothit (Mro Thit) Ward, Mrauk-U. The attack killed more than 30 civilians—including children—and wounded dozens in one of the deadliest Rakhine strikes since September's Kyauktaw market bombing, prompting UN IIMM appeals for war-crimes evidence.",
+    "sources": [
+      "Development Media Group — https://www.dmediag.com/news/skalo.html",
+      "DVB — https://english.dvb.no/myanmar-airstrikes-kill-83-and-injure-153-across-rakhine-and-chin-states-in-november/"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "moebye-wedding-airstrike-nov-2026",
+    "name": "Junta Jets Bomb Displaced Couple's Wedding in Moebye, Killing 21+",
+    "lat": 19.744,
+    "lon": 97.088,
+    "type": "airstrike",
+    "date": "2026-11-28T06:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Myanmar military",
+      "Civilians"
+    ],
+    "target": "Civilian wedding gathering and nearby school, La Kyi Long village, western Moebye",
+    "casualties": "At least 21 civilians killed (including children), 40–60 injured",
+    "description": "Around 12:30 p.m. local time (06:00 UTC) on November 28, Myanmar military fighter jets dropped multiple 500-pound bombs on a wedding for an internally displaced couple in La Kyi Long village in western Moebye (Mong Pai), Pekon Township, along the Shan–Karenni border. A second bomb struck after rescuers arrived, killing at least 21 civilians—including young schoolchildren—wounding 40 to 60 others, and damaging a nearby school. Coordinates approximate.",
+    "sources": [
+      "Shan Herald Agency for News — https://english.shannews.org/archives/30563",
+      "Free Malaysia Today — https://www.freemalaysiatoday.com/category/world/2026/11/28/myanmar-airstrike-on-wedding-house-kills-around-20-say-witnesses",
+      "The Daily Star — https://www.thedailystar.net/news/world/news/airstrikes-wedding-venue-other-sites-kill-least-30-myanmar-4335681"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "un-credentials-retains-kyaw-moe-tun-dec-2026",
+    "name": "UN General Assembly Retains Anti-Junta Envoy Kyaw Moe Tun",
+    "lat": 40.7489,
+    "lon": -73.968,
+    "type": "political",
+    "date": "2026-12-02T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United Nations",
+      "National Unity Government",
+      "Myanmar military"
+    ],
+    "target": "Myanmar's seat at the 81st UN General Assembly",
+    "casualties": "None reported",
+    "description": "On December 2, the 81st UN General Assembly adopted by consensus Credentials Committee report A/81/494, deferring a decision on competing Myanmar credentials and keeping incumbent anti-junta Ambassador Kyaw Moe Tun in the UN seat. The decision rebuffed Naypyitaw's September attempt to revoke his status following its sham elections and Min Aung Hlaing's April assumption of the presidency.",
+    "sources": [
+      "DVB — https://english.dvb.no/ambassador-kyaw-moe-tun-retains-myanmars-seat-at-un-thanaka-listed-as-intangible-cultural-heritage/",
+      "CRPH Support Group — https://www.crphsupportgroup.no/post/kyaw-moe-tun-accepted-to-continue-his-role-as-ambassador-for-myanmar-at-the-un"
+    ],
+    "theater": "myanmar"
+  },
+  {
+    "id": "rakhine-lakka-ponnagyun-dawn-strikes-dec-2026",
+    "name": "Junta Warplanes Bomb Lakka and Ponnagyun Villages as Sittwe Stalls",
+    "lat": 20.53,
+    "lon": 93.13,
+    "type": "airstrike",
+    "date": "2026-12-05T00:00:00Z",
+    "operation": "Operation 4926",
+    "parties": [
+      "Myanmar military",
+      "Arakan Army",
+      "Civilians"
+    ],
+    "target": "Lakka village (Mrauk-U) and Pannila / Kyauk Seik villages (Ponnagyun)",
+    "casualties": "At least 1 civilian killed, several injured",
+    "description": "At dawn on December 5, five Myanmar military fighter jets and a Y-12 aircraft bombed Lakka village in Mrauk-U Township alongside air raids on Pannila and Kyauk Seik in Ponnagyun Township, killing at least one civilian and leaving unexploded ordnance near religious buildings. The strikes coincided with contested frontline claims near Sittwe (Yeyoepyin, Hsartaungboh, Khamaungtaw), which the Arakan Army dismissed as regime propaganda after three months of stalled Operation 4926 advances.",
+    "sources": [
+      "Narinjara News — https://www.narinjara.com/news/detail/6b17009ba21db121e945f533",
+      "Development Media Group — https://www.dmediag.com/news/fdojoa.html",
+      "The Irrawaddy — https://www.irrawaddy.com/news/war-against-the-junta/arakan-army-denies-myanmar-regime-claim-of-gains-on-sittwe-front.html"
+    ],
+    "theater": "myanmar"
+  }
+]

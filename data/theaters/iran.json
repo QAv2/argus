@@ -1,0 +1,3269 @@
+[
+  {
+    "id": "epic-fury-tehran-mod",
+    "name": "Tehran Ministry of Defense Strike",
+    "lat": 35.7219,
+    "lon": 51.3897,
+    "type": "airstrike",
+    "date": "2026-02-28T02:30:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force",
+      "Israel Air Force"
+    ],
+    "target": "Iranian Ministry of Defense HQ",
+    "casualties": "Unknown — building destroyed",
+    "description": "Combined US/Israeli strike on Iran's Ministry of Defense compound in central Tehran as part of opening salvo of Operation Epic Fury.",
+    "sources": [
+      "CENTCOM Statement Feb 28 2026",
+      "CNN Breaking News"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-tehran-mois",
+    "name": "MOIS Headquarters Strike",
+    "lat": 35.6997,
+    "lon": 51.423,
+    "type": "airstrike",
+    "date": "2026-02-28T02:35:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force"
+    ],
+    "target": "Ministry of Intelligence (MOIS) HQ",
+    "casualties": "Ali Shamkhani killed",
+    "description": "Precision strike on Iran's Ministry of Intelligence and Security headquarters in Tehran. Secretary Ali Shamkhani among confirmed killed.",
+    "sources": [
+      "CENTCOM Statement",
+      "PBS NewsHour"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-tehran-aeoi",
+    "name": "AEOI Headquarters Strike",
+    "lat": 35.73,
+    "lon": 51.34,
+    "type": "airstrike",
+    "date": "2026-02-28T02:40:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force",
+      "Israel Air Force"
+    ],
+    "target": "Atomic Energy Organization of Iran HQ",
+    "casualties": "Unknown",
+    "description": "Strike on AEOI headquarters in Tehran, targeting Iran's civilian nuclear administration.",
+    "sources": [
+      "CENTCOM Statement",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-parchin",
+    "name": "Parchin Military Complex Strike",
+    "lat": 35.52,
+    "lon": 51.77,
+    "type": "airstrike",
+    "date": "2026-02-28T02:45:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force",
+      "Israel Air Force"
+    ],
+    "target": "Parchin Military Complex",
+    "casualties": "IRGC Ground Forces Commander Gen. Mohammad Pakpour killed",
+    "description": "Massive strike on Parchin military-industrial complex southeast of Tehran. IRGC Ground Forces Commander-in-Chief among confirmed killed.",
+    "sources": [
+      "CENTCOM Statement",
+      "CBS satellite imagery report"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-tehran-leadership",
+    "name": "Supreme Leader Compound Strike",
+    "lat": 35.705,
+    "lon": 51.418,
+    "type": "airstrike",
+    "date": "2026-02-28T02:30:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force",
+      "Israel Air Force"
+    ],
+    "target": "Supreme Leader compound",
+    "casualties": "Ali Khamenei killed, Abdul Rahim Mousavi killed",
+    "description": "Decapitation strike on the Supreme Leader's compound in Tehran. Ayatollah Ali Khamenei and Armed Forces Chief of Staff Abdul Rahim Mousavi confirmed killed.",
+    "sources": [
+      "CENTCOM Statement",
+      "CNN",
+      "NPR"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-tehran-irgc-hq",
+    "name": "IRGC Headquarters Strike",
+    "lat": 35.715,
+    "lon": 51.405,
+    "type": "airstrike",
+    "date": "2026-02-28T02:35:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force"
+    ],
+    "target": "IRGC Central Command HQ",
+    "casualties": "Multiple senior IRGC commanders",
+    "description": "Strike on IRGC central headquarters in Tehran as part of the systematic targeting of Iran's military command structure.",
+    "sources": [
+      "CENTCOM Statement",
+      "USNI News"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-isfahan",
+    "name": "Isfahan Military Complex Strike",
+    "lat": 32.6546,
+    "lon": 51.668,
+    "type": "airstrike",
+    "date": "2026-02-28T03:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force",
+      "Israel Air Force"
+    ],
+    "target": "Isfahan military-industrial facilities",
+    "casualties": "Unknown",
+    "description": "Strikes on military-industrial targets around Isfahan, Iran's second major defense production hub.",
+    "sources": [
+      "CENTCOM Statement",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-bushehr",
+    "name": "Bushehr Area Strikes",
+    "lat": 28.9234,
+    "lon": 50.8203,
+    "type": "airstrike",
+    "date": "2026-02-28T03:15:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force"
+    ],
+    "target": "Bushehr military installations",
+    "casualties": "Unknown",
+    "description": "Strikes on military installations in the Bushehr province, separate from the civilian nuclear power plant.",
+    "sources": [
+      "CENTCOM Statement",
+      "CSIS analysis"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-konarak",
+    "name": "Konarak Naval Base Strike",
+    "lat": 25.35,
+    "lon": 60.38,
+    "type": "airstrike",
+    "date": "2026-02-28T03:10:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Navy",
+      "US Air Force"
+    ],
+    "target": "Konarak Naval Base",
+    "casualties": "Base largely destroyed, multiple IRIN vessels sunk at berth",
+    "description": "Combined air and naval strike on Konarak Naval Base in southeastern Iran, a key IRIN facility on the Gulf of Oman.",
+    "sources": [
+      "CENTCOM Statement",
+      "USNI News"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-chabahar",
+    "name": "Chabahar Port Military Strike",
+    "lat": 25.2919,
+    "lon": 60.643,
+    "type": "airstrike",
+    "date": "2026-02-28T03:20:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force"
+    ],
+    "target": "Chabahar military port facilities",
+    "casualties": "Unknown",
+    "description": "Strikes on military port infrastructure at Chabahar, Iran's strategic southeastern port near the Pakistan border.",
+    "sources": [
+      "CENTCOM Statement",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-qom",
+    "name": "Qom Military Targets Strike",
+    "lat": 34.6401,
+    "lon": 50.8764,
+    "type": "airstrike",
+    "date": "2026-02-28T03:30:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force"
+    ],
+    "target": "Military command facilities near Qom",
+    "casualties": "Unknown",
+    "description": "Strikes on IRGC command and control facilities in the Qom area.",
+    "sources": [
+      "CENTCOM Statement"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-tabriz",
+    "name": "Tabriz Air Defense Strike",
+    "lat": 38.08,
+    "lon": 46.2919,
+    "type": "airstrike",
+    "date": "2026-02-28T02:45:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force"
+    ],
+    "target": "Tabriz air defense network",
+    "casualties": "Unknown",
+    "description": "SEAD/DEAD strikes on integrated air defense systems around Tabriz in northwestern Iran.",
+    "sources": [
+      "CENTCOM Statement",
+      "Atlantic Council analysis"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-minab-school",
+    "name": "Minab Girls' School Strike (Civilian)",
+    "lat": 27.15,
+    "lon": 57.08,
+    "type": "airstrike",
+    "date": "2026-02-28T04:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force"
+    ],
+    "target": "Reported military target — hit school",
+    "casualties": "175 killed including primary school girls",
+    "description": "US Tomahawk strike on the Shajareh Tayyebeh school in Minab, a converted military facility adjacent to the IRGC Asif Brigade HQ. Pentagon investigation confirmed a US Tomahawk targeting error. Iranian state media reported 175 civilian casualties including primary school girls.",
+    "sources": [
+      "Iranian state media",
+      "CNN",
+      "Al Jazeera",
+      "Pentagon briefing",
+      "NPR",
+      "The Intercept",
+      "PolitiFact"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "b2-natanz-underground",
+    "name": "B-2 Strike on Underground Missile Site (Natanz area)",
+    "lat": 33.725,
+    "lon": 51.727,
+    "type": "airstrike",
+    "date": "2026-02-28T03:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force — B-2 Spirit"
+    ],
+    "target": "Underground missile production facility",
+    "casualties": "Unknown — deeply buried target",
+    "description": "B-2 Spirit stealth bombers flying round-trip from CONUS (Whiteman AFB) delivered GBU-57 Massive Ordnance Penetrators on hardened underground missile production sites. Part of 4-bomber strike package.",
+    "sources": [
+      "CENTCOM Statement",
+      "USNI News",
+      "CSIS analysis"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "b2-fordow-area",
+    "name": "B-2 Strike on Underground Facility (Fordow area)",
+    "lat": 34.882,
+    "lon": 51.259,
+    "type": "airstrike",
+    "date": "2026-02-28T03:15:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force — B-2 Spirit"
+    ],
+    "target": "Hardened underground facility near Fordow",
+    "casualties": "Unknown",
+    "description": "GBU-57 MOP strikes on hardened mountain facilities in the Fordow area by B-2 bombers, targeting suspected missile storage and production infrastructure.",
+    "sources": [
+      "CENTCOM Statement",
+      "CBS satellite imagery report"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "roaring-lion-tehran",
+    "name": "Israeli Strikes on Tehran (Roaring Lion)",
+    "lat": 35.6892,
+    "lon": 51.389,
+    "type": "airstrike",
+    "date": "2026-02-28T02:30:00Z",
+    "operation": "Roaring Lion",
+    "parties": [
+      "Israel Air Force"
+    ],
+    "target": "Multiple Tehran military targets",
+    "casualties": "Unknown",
+    "description": "Israeli Air Force contribution to the combined strike package under Operation Roaring Lion, Israel's parallel codename for the joint operation.",
+    "sources": [
+      "IDF Statement",
+      "CNN"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "roaring-lion-isfahan",
+    "name": "Israeli Strikes on Isfahan",
+    "lat": 32.62,
+    "lon": 51.65,
+    "type": "airstrike",
+    "date": "2026-02-28T03:00:00Z",
+    "operation": "Roaring Lion",
+    "parties": [
+      "Israel Air Force"
+    ],
+    "target": "Isfahan defense facilities",
+    "casualties": "Unknown",
+    "description": "Israeli strikes on defense-industrial targets in the Isfahan area as part of Operation Roaring Lion.",
+    "sources": [
+      "IDF Statement"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "aziz-nasirzadeh-killed",
+    "name": "Defense Minister Aziz Nasirzadeh Killed",
+    "lat": 35.71,
+    "lon": 51.41,
+    "type": "airstrike",
+    "date": "2026-02-28T02:35:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force"
+    ],
+    "target": "Defense Ministry compound",
+    "casualties": "Defense Minister Aziz Nasirzadeh killed",
+    "description": "Iranian Defence Minister Brigadier General Aziz Nasirzadeh confirmed killed in strikes on the Defense Ministry compound in Tehran.",
+    "sources": [
+      "CENTCOM Statement",
+      "NPR",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "jamaran-corvette-sunk",
+    "name": "IRIS Jamaran Corvette Sunk",
+    "lat": 26.55,
+    "lon": 56.25,
+    "type": "naval",
+    "date": "2026-02-28T05:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Navy",
+      "Iranian Navy"
+    ],
+    "target": "IRIS Jamaran (76) — Moudge-class corvette",
+    "casualties": "Crew casualties unknown",
+    "description": "Iranian Navy corvette IRIS Jamaran sunk in the Strait of Hormuz area during engagement with US Navy forces. The Jamaran was Iran's first domestically built warship.",
+    "sources": [
+      "CENTCOM Statement",
+      "USNI News"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "hormuz-closure",
+    "name": "Strait of Hormuz Closure",
+    "lat": 26.5667,
+    "lon": 56.25,
+    "type": "blockade",
+    "date": "2026-02-28T06:00:00Z",
+    "operation": "IRGC Navy",
+    "parties": [
+      "IRGC Navy"
+    ],
+    "target": "Strait of Hormuz shipping lanes",
+    "casualties": "None reported",
+    "description": "IRGC Navy declared closure of the Strait of Hormuz to all shipping following the start of Operation Epic Fury. Mine-laying operations and fast attack craft deployed across the shipping lanes. ~21% of global oil transit affected.",
+    "sources": [
+      "IRGC statement",
+      "Al Jazeera",
+      "USNI News",
+      "CSIS analysis"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "hormuz-minelaying",
+    "name": "Hormuz Mine-Laying Operations",
+    "lat": 26.6,
+    "lon": 56.3,
+    "type": "naval",
+    "date": "2026-02-28T04:30:00Z",
+    "operation": "IRGC Navy",
+    "parties": [
+      "IRGC Navy"
+    ],
+    "target": "Strait of Hormuz shipping lanes",
+    "casualties": "None initial",
+    "description": "IRGC Navy deployed naval mines across the Strait of Hormuz shipping channels as part of the blockade operation.",
+    "sources": [
+      "CENTCOM Statement",
+      "USNI News"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-beit-shemesh",
+    "name": "Iranian Missile Strike on Beit Shemesh, Israel",
+    "lat": 31.7469,
+    "lon": 34.9865,
+    "type": "retaliation",
+    "date": "2026-02-28T08:00:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Beit Shemesh, Israel",
+    "casualties": "Unknown — partially intercepted",
+    "description": "Iranian ballistic missile salvo targeting populated area of Beit Shemesh, Israel. Partially intercepted by Iron Dome and Arrow systems.",
+    "sources": [
+      "IDF Statement",
+      "CNN",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-bahrain-5thfleet",
+    "name": "Iranian Strike on US 5th Fleet HQ, Bahrain",
+    "lat": 26.2285,
+    "lon": 50.49,
+    "type": "retaliation",
+    "date": "2026-02-28T07:30:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "NSA Bahrain / US 5th Fleet HQ",
+    "casualties": "Unknown — defensive systems engaged",
+    "description": "Ballistic missile and drone attack on Naval Support Activity Bahrain, headquarters of US 5th Fleet and US Naval Forces Central Command.",
+    "sources": [
+      "CENTCOM Statement",
+      "USNI News"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-ali-al-salem",
+    "name": "Iranian Strike on Ali al-Salem Air Base, Kuwait",
+    "lat": 29.3467,
+    "lon": 47.5208,
+    "type": "retaliation",
+    "date": "2026-02-28T07:45:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Ali al-Salem Air Base, Kuwait",
+    "casualties": "Unknown",
+    "description": "Iranian missile and drone strikes targeting Ali al-Salem Air Base in Kuwait, a major US Air Force forward operating location.",
+    "sources": [
+      "CENTCOM Statement",
+      "CNN"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-riyadh",
+    "name": "Iranian Missile Strike on Riyadh",
+    "lat": 24.7136,
+    "lon": 46.6753,
+    "type": "retaliation",
+    "date": "2026-02-28T08:15:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Riyadh, Saudi Arabia",
+    "casualties": "Unknown — Saudi defenses engaged",
+    "description": "Iranian ballistic missile strike on Riyadh, targeting Saudi military and government infrastructure. Saudi Patriot systems engaged incoming missiles.",
+    "sources": [
+      "Al Jazeera",
+      "CNN"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-dubai-jebel-ali",
+    "name": "Iranian Strike on Jebel Ali, Dubai",
+    "lat": 25.0223,
+    "lon": 55.0608,
+    "type": "retaliation",
+    "date": "2026-02-28T08:30:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Jebel Ali Port / military facilities, Dubai",
+    "casualties": "Unknown",
+    "description": "Iranian missile strikes targeting the Jebel Ali area in Dubai, which hosts both commercial port infrastructure and US logistics facilities.",
+    "sources": [
+      "Al Jazeera",
+      "CNN"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-duqm-oman",
+    "name": "Iranian Strike on Duqm, Oman",
+    "lat": 19.6667,
+    "lon": 57.7,
+    "type": "retaliation",
+    "date": "2026-02-28T08:00:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Duqm port/airfield, Oman",
+    "casualties": "Unknown",
+    "description": "Iranian strikes on Duqm, Oman, where the US has access agreements for military logistics and staging.",
+    "sources": [
+      "CENTCOM Statement",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-erbil-iraq",
+    "name": "Iranian Strike on Erbil, Iraq",
+    "lat": 36.1912,
+    "lon": 44.0119,
+    "type": "retaliation",
+    "date": "2026-02-28T07:15:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "US facilities near Erbil, Kurdistan Region, Iraq",
+    "casualties": "Unknown",
+    "description": "Iranian missile strikes targeting US military facilities near Erbil International Airport in the Kurdistan Region of Iraq.",
+    "sources": [
+      "CENTCOM Statement",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-qatar",
+    "name": "Iranian Strike on Al Udeid, Qatar",
+    "lat": 25.1174,
+    "lon": 51.3148,
+    "type": "retaliation",
+    "date": "2026-02-28T07:45:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Al Udeid Air Base, Qatar",
+    "casualties": "Unknown — CENTCOM forward HQ engaged defenses",
+    "description": "Iranian strikes targeting Al Udeid Air Base in Qatar, the forward headquarters of US Central Command and Combined Air Operations Center.",
+    "sources": [
+      "CENTCOM Statement",
+      "CNN",
+      "USNI News"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "uss-lincoln-ops",
+    "name": "USS Abraham Lincoln CSG Operations",
+    "lat": 24.5,
+    "lon": 60,
+    "type": "naval",
+    "date": "2026-02-28T00:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Navy — CSG 3"
+    ],
+    "target": "Carrier strike operations",
+    "casualties": "N/A",
+    "description": "USS Abraham Lincoln (CVN-72) Carrier Strike Group operating in the North Arabian Sea, providing air support for Operation Epic Fury and fleet defense.",
+    "sources": [
+      "CENTCOM Statement",
+      "USNI News"
+    ],
+    "theater": "iran",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/U_S_Forces_Launch_Operation_Epic_Fury_%289542614%29.jpg/960px-U_S_Forces_Launch_Operation_Epic_Fury_%289542614%29.jpg"
+  },
+  {
+    "id": "uss-ford-ops",
+    "name": "USS Gerald R. Ford CSG Operations",
+    "lat": 25.5,
+    "lon": 57,
+    "type": "naval",
+    "date": "2026-02-28T00:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Navy — CSG 12"
+    ],
+    "target": "Carrier strike operations",
+    "casualties": "N/A",
+    "description": "USS Gerald R. Ford (CVN-78) Carrier Strike Group positioned in the Gulf of Oman, the largest concentration of American carrier aviation in the region in a generation.",
+    "sources": [
+      "CENTCOM Statement",
+      "USNI News"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "midnight-hammer-natanz",
+    "name": "Operation Midnight Hammer — Natanz",
+    "lat": 33.725,
+    "lon": 51.727,
+    "type": "airstrike",
+    "date": "2025-06-15T00:00:00Z",
+    "operation": "Midnight Hammer",
+    "parties": [
+      "US Air Force",
+      "Israel Air Force"
+    ],
+    "target": "Natanz Nuclear Facility",
+    "casualties": "Unknown",
+    "description": "June 2025 nuclear strikes on Iran's primary uranium enrichment facility at Natanz as part of Operation Midnight Hammer. This earlier operation set the context for the February 2026 escalation.",
+    "sources": [
+      "CENTCOM Statement June 2025",
+      "Britannica",
+      "CSIS"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "midnight-hammer-fordow",
+    "name": "Operation Midnight Hammer — Fordow",
+    "lat": 34.882,
+    "lon": 51.259,
+    "type": "airstrike",
+    "date": "2025-06-15T00:00:00Z",
+    "operation": "Midnight Hammer",
+    "parties": [
+      "US Air Force",
+      "Israel Air Force"
+    ],
+    "target": "Fordow Enrichment Plant",
+    "casualties": "Unknown",
+    "description": "June 2025 strikes on the Fordow Fuel Enrichment Plant, built deep inside a mountain near Qom. Part of Operation Midnight Hammer targeting Iran's nuclear infrastructure.",
+    "sources": [
+      "CENTCOM Statement June 2025",
+      "Britannica"
+    ],
+    "theater": "iran",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/President_Donald_Trump_and_his_national_security_team_meet_in_the_Situation_Room_of_the_White_House_%2854608802661%29.jpg/960px-President_Donald_Trump_and_his_national_security_team_meet_in_the_Situation_Room_of_the_White_House_%2854608802661%29.jpg"
+  },
+  {
+    "id": "midnight-hammer-isfahan-nuc",
+    "name": "Operation Midnight Hammer — Isfahan Nuclear",
+    "lat": 32.73,
+    "lon": 51.68,
+    "type": "airstrike",
+    "date": "2025-06-15T00:00:00Z",
+    "operation": "Midnight Hammer",
+    "parties": [
+      "US Air Force",
+      "Israel Air Force"
+    ],
+    "target": "Isfahan Nuclear Technology Center",
+    "casualties": "Unknown",
+    "description": "June 2025 strikes on Isfahan's Nuclear Technology Center, which housed the uranium conversion facility. Part of Operation Midnight Hammer.",
+    "sources": [
+      "CENTCOM Statement June 2025",
+      "Britannica"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-air-defense-shiraz",
+    "name": "Shiraz Air Defense Suppression",
+    "lat": 29.5918,
+    "lon": 52.5836,
+    "type": "airstrike",
+    "date": "2026-02-28T02:30:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force"
+    ],
+    "target": "Shiraz air defense systems",
+    "casualties": "Unknown",
+    "description": "SEAD operations against integrated air defense systems around Shiraz as part of the opening wave of Epic Fury.",
+    "sources": [
+      "CENTCOM Statement"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-bandar-abbas",
+    "name": "Bandar Abbas Naval/Military Strike",
+    "lat": 27.1865,
+    "lon": 56.2808,
+    "type": "airstrike",
+    "date": "2026-02-28T03:30:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Navy",
+      "US Air Force"
+    ],
+    "target": "IRIN/IRGCN facilities at Bandar Abbas",
+    "casualties": "Unknown",
+    "description": "Strikes on Iranian naval facilities at Bandar Abbas, Iran's primary naval port on the Strait of Hormuz, targeting both regular Navy and IRGC Navy assets.",
+    "sources": [
+      "CENTCOM Statement",
+      "USNI News"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-dezful-missile",
+    "name": "Dezful Missile Base Strike",
+    "lat": 32.3838,
+    "lon": 48.4,
+    "type": "airstrike",
+    "date": "2026-02-28T03:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force"
+    ],
+    "target": "IRGC Aerospace Force missile base",
+    "casualties": "Unknown",
+    "description": "Strikes on IRGC Aerospace Force underground missile storage and launch facilities in the Dezful area of Khuzestan province.",
+    "sources": [
+      "CENTCOM Statement",
+      "CSIS"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-kermanshah",
+    "name": "Kermanshah Military Strikes",
+    "lat": 34.3142,
+    "lon": 47.066,
+    "type": "airstrike",
+    "date": "2026-02-28T03:15:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force"
+    ],
+    "target": "IRGC facilities near Kermanshah",
+    "casualties": "Unknown",
+    "description": "Strikes on IRGC military facilities in western Iran near Kermanshah, a key logistics hub for Iran's western defenses.",
+    "sources": [
+      "CENTCOM Statement"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-jordan-tanf",
+    "name": "Iranian Strike Toward Al-Tanf, Syria/Jordan Border",
+    "lat": 33.51,
+    "lon": 38.97,
+    "type": "retaliation",
+    "date": "2026-02-28T08:00:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "US garrison at Al-Tanf, Syria",
+    "casualties": "Unknown",
+    "description": "Iranian missile and drone strikes targeting the US garrison at Al-Tanf base on the Syria-Jordan border.",
+    "sources": [
+      "CENTCOM Statement",
+      "CNN"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-semnan-space",
+    "name": "Semnan Space/Missile Center Strike",
+    "lat": 35.2346,
+    "lon": 53.921,
+    "type": "airstrike",
+    "date": "2026-02-28T03:30:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force"
+    ],
+    "target": "Semnan Space Launch Center / missile test facility",
+    "casualties": "Unknown",
+    "description": "Strikes on the Semnan Space Launch Center, which also serves as a ballistic missile test and development facility.",
+    "sources": [
+      "CENTCOM Statement",
+      "CSIS"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-khatam-al-anbiya",
+    "name": "Khatam al-Anbiya Air Defense Strike",
+    "lat": 35.745,
+    "lon": 51.35,
+    "type": "airstrike",
+    "date": "2026-02-28T02:30:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force"
+    ],
+    "target": "Khatam al-Anbiya Air Defense HQ, Tehran",
+    "casualties": "Unknown",
+    "description": "Opening strike on Iran's centralized air defense command to degrade coordinated response capability.",
+    "sources": [
+      "CENTCOM Statement",
+      "Atlantic Council"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "houthi-solidarity-redSea",
+    "name": "Houthi Conditional Deterrence — Red Sea",
+    "lat": 14,
+    "lon": 42.5,
+    "type": "blockade",
+    "date": "2026-03-01T00:00:00Z",
+    "operation": "Axis of Resistance",
+    "parties": [
+      "Ansar Allah (Houthis)"
+    ],
+    "target": "Commercial shipping in Red Sea / Bab el-Mandeb",
+    "casualties": "None",
+    "description": "As of Mar 11, Houthis have maintained a conditional deterrence posture in solidarity with Iran but have not launched attacks. Leader Abdul-Malik al-Houthi stated forces had 'hands on the trigger' on Mar 5, with rhetoric and demonstrations but no confirmed kinetic operations in the Red Sea or Bab el-Mandeb strait.",
+    "sources": [
+      "Al Jazeera",
+      "USNI News"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "hezbollah-solidarity",
+    "name": "Hezbollah Rocket Barrage — Northern Israel",
+    "lat": 33.2774,
+    "lon": 35.2035,
+    "type": "retaliation",
+    "date": "2026-03-02T06:00:00Z",
+    "operation": "Axis of Resistance",
+    "parties": [
+      "Hezbollah"
+    ],
+    "target": "Northern Israel",
+    "casualties": "Unknown",
+    "description": "Hezbollah launched rocket and drone barrages against northern Israel in solidarity with Iran following Operation Epic Fury. This was the first Hezbollah rocket fire toward Israel since the November 2024 ceasefire, breaking the truce in response to the killing of Khamenei.",
+    "sources": [
+      "IDF Statement",
+      "Al Jazeera",
+      "CNN"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "cyber-iran-retaliation",
+    "name": "Iranian Cyber Retaliation",
+    "lat": 35.6892,
+    "lon": 51.389,
+    "type": "cyber",
+    "date": "2026-02-28T12:00:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "Iranian cyber units"
+    ],
+    "target": "US/Israeli critical infrastructure",
+    "casualties": "No physical casualties",
+    "description": "Iranian state-sponsored cyber operations targeting US and Israeli critical infrastructure, financial systems, and government networks in retaliation for Operation Epic Fury.",
+    "sources": [
+      "CSIS",
+      "Atlantic Council"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "b2-whiteman-launch",
+    "name": "B-2 Strike Package — Whiteman AFB Launch",
+    "lat": 38.7267,
+    "lon": -93.5479,
+    "type": "airstrike",
+    "date": "2026-02-27T18:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force — 509th Bomb Wing"
+    ],
+    "target": "Launch point for B-2 round-trip mission",
+    "casualties": "N/A",
+    "description": "Four B-2 Spirit stealth bombers launched from Whiteman Air Force Base, Missouri for a round-trip mission to Iran carrying GBU-57 Massive Ordnance Penetrators. Total mission time ~30 hours with aerial refueling.",
+    "sources": [
+      "CENTCOM Statement",
+      "USNI News"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-malek-ashtar",
+    "name": "IRGC Malek-Ashtar Building Destroyed",
+    "lat": 35.71,
+    "lon": 51.42,
+    "type": "airstrike",
+    "date": "2026-03-02T00:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force",
+      "Israel Air Force"
+    ],
+    "target": "IRGC Malek-Ashtar Building, Tehran",
+    "casualties": "Unknown — building completely destroyed",
+    "description": "US/Israeli strike destroyed the IRGC Malek-Ashtar Building in Tehran. Video footage confirmed complete destruction of the structure.",
+    "sources": [
+      "CENTCOM Statement",
+      "CNN",
+      "Video footage"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "roaring-lion-irib",
+    "name": "IRIB State Broadcaster HQ Strike",
+    "lat": 35.7,
+    "lon": 51.41,
+    "type": "airstrike",
+    "date": "2026-03-03T03:00:00Z",
+    "operation": "Roaring Lion",
+    "parties": [
+      "Israel Air Force"
+    ],
+    "target": "IRIB State Broadcaster HQ, Tehran",
+    "casualties": "Unknown",
+    "description": "Israel Air Force conducted a separate operation striking the IRIB (Islamic Republic of Iran Broadcasting) State Broadcaster headquarters in Tehran during early morning hours.",
+    "sources": [
+      "IDF Statement",
+      "CNN",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-tehran-isfahan-day9",
+    "name": "Wide-Scale Tehran + Isfahan Government Strikes",
+    "lat": 35.69,
+    "lon": 51.39,
+    "type": "airstrike",
+    "date": "2026-03-06T00:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force",
+      "Israel Air Force"
+    ],
+    "target": "Iranian government infrastructure, Tehran and Isfahan",
+    "casualties": "Unknown",
+    "description": "Wide-scale US/Israeli strikes targeting infrastructure of the Iranian government across Tehran and Isfahan. IDF confirmed targeting 'infrastructure of the Iranian government' as part of continuing combined operations.",
+    "sources": [
+      "IDF Statement",
+      "CENTCOM Statement",
+      "CNN"
+    ],
+    "theater": "iran",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Airstrike_on_Tehran_areas_this_morning_%28March_6%2C_2026%29_1_Avash.webp/960px-Airstrike_on_Tehran_areas_this_morning_%28March_6%2C_2026%29_1_Avash.webp"
+  },
+  {
+    "id": "roaring-lion-irgc-airforce",
+    "name": "IRGC Air Force HQ Destroyed",
+    "lat": 35.72,
+    "lon": 51.4,
+    "type": "airstrike",
+    "date": "2026-03-09T00:00:00Z",
+    "operation": "Roaring Lion",
+    "parties": [
+      "Israel Air Force"
+    ],
+    "target": "IRGC Air Force Headquarters",
+    "casualties": "Unknown — HQ destroyed",
+    "description": "Israel Defense Forces confirmed the destruction of the IRGC Air Force headquarters in Tehran as part of ongoing Operation Roaring Lion strikes.",
+    "sources": [
+      "IDF Statement",
+      "CNN"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "epic-fury-day12-tehran",
+    "name": "Overnight Strikes — Tehran and Northern Iran",
+    "lat": 35.7,
+    "lon": 51.4,
+    "type": "airstrike",
+    "date": "2026-03-10T22:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force",
+      "Israel Air Force"
+    ],
+    "target": "Tehran and northern Iran targets",
+    "casualties": "Unknown",
+    "description": "Overnight US/Israeli strikes on Tehran and northern Iran as part of the ongoing campaign. By this point, over 5,000 total targets had been struck since the start of Operation Epic Fury.",
+    "sources": [
+      "CENTCOM Statement",
+      "CNN",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-dubai-abudhabi-mar2",
+    "name": "Iranian Strikes on Dubai and Abu Dhabi",
+    "lat": 25.2048,
+    "lon": 55.2708,
+    "type": "retaliation",
+    "date": "2026-03-02T00:00:00Z",
+    "operation": "Iranian Retaliation Wave 2",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "UAE military and infrastructure targets, Dubai and Abu Dhabi",
+    "casualties": "Unknown",
+    "description": "IRGC Aerospace Force launched missile and drone strikes targeting military and infrastructure targets in Dubai and Abu Dhabi as part of the second wave of Iranian retaliation.",
+    "sources": [
+      "IRGC statement",
+      "Al Jazeera",
+      "CNN"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-doha-mar2",
+    "name": "Iranian Strikes on Doha",
+    "lat": 25.2854,
+    "lon": 51.531,
+    "type": "retaliation",
+    "date": "2026-03-02T00:00:00Z",
+    "operation": "Iranian Retaliation Wave 2",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Doha, Qatar",
+    "casualties": "Unknown",
+    "description": "Iranian missile strikes targeting Doha, Qatar as part of the second wave of IRGC retaliatory operations against Gulf states hosting US military assets.",
+    "sources": [
+      "IRGC statement",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-beersheba-mar2",
+    "name": "Iranian Missile Strike on Beersheba",
+    "lat": 31.2518,
+    "lon": 34.7913,
+    "type": "retaliation",
+    "date": "2026-03-02T00:00:00Z",
+    "operation": "Iranian Retaliation Wave 2",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Beersheba, Israel",
+    "casualties": "Unknown",
+    "description": "IRGC Aerospace Force targeted Beersheba in southern Israel with ballistic missiles as part of the second wave of Iranian retaliation.",
+    "sources": [
+      "IDF Statement",
+      "Al Jazeera",
+      "CNN"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-kuwait-embassy",
+    "name": "US Embassy Kuwait Struck",
+    "lat": 29.3759,
+    "lon": 47.9774,
+    "type": "retaliation",
+    "date": "2026-03-02T00:00:00Z",
+    "operation": "Iranian Retaliation Wave 2",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "US Embassy, Kuwait City",
+    "casualties": "Unknown — embassy closed indefinitely",
+    "description": "Iranian strike hit the US Embassy compound in Kuwait City. The embassy was subsequently closed indefinitely.",
+    "sources": [
+      "CENTCOM",
+      "CNN"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-iran-barrage-mar5",
+    "name": "Iran 500+ Missile / 2000 Drone Cumulative Barrage",
+    "lat": 35.6892,
+    "lon": 51.389,
+    "type": "missile",
+    "date": "2026-03-05T00:00:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Israel and US regional targets",
+    "casualties": "Unknown",
+    "description": "Iran fired over 500 ballistic and naval missiles and 2,000 drones cumulatively. Fars News Agency confirmed approximately 40% aimed at Israel and 60% at US regional targets across the Persian Gulf.",
+    "sources": [
+      "Fars News Agency",
+      "Al Jazeera",
+      "CNN"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-tel-aviv-mar5",
+    "name": "Iranian Missiles at Tel Aviv",
+    "lat": 32.0853,
+    "lon": 34.7818,
+    "type": "missile",
+    "date": "2026-03-05T00:00:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Tel Aviv, Israel",
+    "casualties": "No immediate casualties reported",
+    "description": "IRGC Aerospace Force launched ballistic missiles at Tel Aviv, triggering air raid alerts across central Israel. No immediate casualties reported as Israeli defense systems engaged incoming projectiles.",
+    "sources": [
+      "IDF Statement",
+      "CNN",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "retaliation-iran-intense-mar11",
+    "name": "Iran's Most Intense Operation of the War",
+    "lat": 35.6892,
+    "lon": 51.389,
+    "type": "missile",
+    "date": "2026-03-11T00:00:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Israel, Persian Gulf nations, Hormuz shipping",
+    "casualties": "Unknown",
+    "description": "Iran launched what was described as its most intense military operation of the war, simultaneously targeting Israel, Persian Gulf nations, and shipping in the Strait of Hormuz.",
+    "sources": [
+      "IRGC statement",
+      "Al Jazeera",
+      "CNN",
+      "Reuters"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "hormuz-traffic-collapse",
+    "name": "Hormuz Shipping Traffic Drops 70%",
+    "lat": 26.5667,
+    "lon": 56.25,
+    "type": "blockade",
+    "date": "2026-03-01T00:00:00Z",
+    "operation": "Hormuz Crisis",
+    "parties": [
+      "IRGC Navy"
+    ],
+    "target": "Strait of Hormuz commercial shipping",
+    "casualties": "None",
+    "description": "Shipping traffic through the Strait of Hormuz collapsed by 70% as commercial vessels diverted or anchored outside the strait. Over 150 ships were anchoring outside the strait, and by Mar 9 only 2 outbound Iranian-flagged vessels had transited.",
+    "sources": [
+      "Bloomberg",
+      "USNI News",
+      "Lloyd's List"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "hormuz-china-exception",
+    "name": "Iran Allows China-Only Passage Through Hormuz",
+    "lat": 26.5667,
+    "lon": 56.25,
+    "type": "blockade",
+    "date": "2026-03-04T00:00:00Z",
+    "operation": "Hormuz Crisis",
+    "parties": [
+      "Iran",
+      "China"
+    ],
+    "target": "Strait of Hormuz — selective passage",
+    "casualties": "None",
+    "description": "Iran established a selective passage regime through the Strait of Hormuz, allowing Chinese-flagged vessels to transit while blocking others. Iran had shipped 11.7 million barrels of oil to China since the start of the war.",
+    "sources": [
+      "CNBC",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "hormuz-mayuree-naree",
+    "name": "Thai Cargo Ship Mayuree Naree Attacked",
+    "lat": 26.4,
+    "lon": 56.4,
+    "type": "naval",
+    "date": "2026-03-11T00:00:00Z",
+    "operation": "Hormuz Crisis",
+    "parties": [
+      "IRGC Navy"
+    ],
+    "target": "Mayuree Naree — Thai cargo vessel",
+    "casualties": "20 crew rescued, 3 remain aboard",
+    "description": "IRGC Navy attacked the Thai cargo ship Mayuree Naree in the Strait of Hormuz area. Two projectiles hit above the waterline, causing explosions in the stern and engine room. 20 crew members were rescued while 3 remained aboard.",
+    "sources": [
+      "Newsweek",
+      "Bangkok Post",
+      "CNBC"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "hormuz-express-rome",
+    "name": "Liberian-Flag Vessel Express Rome Attacked",
+    "lat": 26.35,
+    "lon": 56.35,
+    "type": "naval",
+    "date": "2026-03-11T00:00:00Z",
+    "operation": "Hormuz Crisis",
+    "parties": [
+      "IRGC Navy"
+    ],
+    "target": "Express Rome — Liberian-flag, Israeli-owned vessel",
+    "casualties": "Unknown",
+    "description": "IRGC Navy fired upon the Israeli-owned, Liberian-flagged vessel Express Rome for allegedly ignoring warnings. The IRGC named the vessel specifically in social media posts justifying the attack.",
+    "sources": [
+      "IRGC statement",
+      "Reuters",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "hormuz-third-vessel",
+    "name": "Third Vessel Struck in Persian Gulf",
+    "lat": 26.5,
+    "lon": 56.1,
+    "type": "naval",
+    "date": "2026-03-11T00:00:00Z",
+    "operation": "Hormuz Crisis",
+    "parties": [
+      "IRGC Navy"
+    ],
+    "target": "Unidentified commercial vessel",
+    "casualties": "Unknown",
+    "description": "A third commercial vessel was struck in the Persian Gulf on March 11, making it one of the heaviest days of maritime attacks since the war began.",
+    "sources": [
+      "Bloomberg",
+      "UK Navy report"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "kuwait-friendly-fire",
+    "name": "Kuwait F/A-18 Shoots Down 3 US F-15Es",
+    "lat": 29.3467,
+    "lon": 47.5208,
+    "type": "airstrike",
+    "date": "2026-03-02T04:03:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "Kuwait Air Force",
+      "US Air Force"
+    ],
+    "target": "Friendly fire — 3 US F-15E Strike Eagles",
+    "casualties": "All 6 aircrew ejected safely",
+    "description": "A Kuwaiti F/A-18 shot down 3 US F-15E Strike Eagles in a friendly fire incident during active Iranian missile and drone attacks. Highly active combat conditions contributed to misidentification. All 6 aircrew ejected safely and were recovered.",
+    "sources": [
+      "CENTCOM",
+      "Military Times",
+      "The War Zone"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-kia-mar1",
+    "name": "3 US Service Members Killed, 5 Seriously Wounded",
+    "lat": 26.2285,
+    "lon": 50.49,
+    "type": "retaliation",
+    "date": "2026-03-01T00:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Military"
+    ],
+    "target": "US forces — casualties from Iranian attacks",
+    "casualties": "3 killed, 5 seriously wounded",
+    "description": "First US combat deaths in Operation Epic Fury. Three service members were killed and five seriously wounded in Iranian retaliatory attacks on US positions.",
+    "sources": [
+      "USNI News",
+      "NPR"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-kia-saudi-mar1",
+    "name": "US Soldier Killed in Saudi Arabia",
+    "lat": 24.7136,
+    "lon": 46.6753,
+    "type": "retaliation",
+    "date": "2026-03-01T00:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Military"
+    ],
+    "target": "US forces — casualty from Iranian attack",
+    "casualties": "1 killed",
+    "description": "A Kentucky-based US soldier died of injuries sustained in an Iranian attack on Saudi Arabia, adding to the first day's combat deaths.",
+    "sources": [
+      "PBS",
+      "NPR"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-casualties-day10",
+    "name": "US Casualties: 7 KIA, ~140 Wounded",
+    "lat": 26.2285,
+    "lon": 50.49,
+    "type": "retaliation",
+    "date": "2026-03-10T00:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Military"
+    ],
+    "target": "US forces — cumulative casualty count",
+    "casualties": "7 KIA, ~140 wounded (8 severe, 108 returned to duty), plus 1 health-related death in Kuwait",
+    "description": "Pentagon confirmed cumulative US casualties as of Mar 10: 7 killed in action plus 1 health-related death in Kuwait, approximately 140 wounded with 8 severe injuries, and 108 who had returned to duty.",
+    "sources": [
+      "PBS",
+      "Al Jazeera",
+      "Pentagon briefing"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "iraq-militia-erbil-mar1",
+    "name": "Iraqi Militia Drone Strikes on Erbil",
+    "lat": 36.1912,
+    "lon": 44.0119,
+    "type": "retaliation",
+    "date": "2026-03-01T00:00:00Z",
+    "operation": "Axis of Resistance",
+    "parties": [
+      "Saraya Awliya Al-Dam",
+      "Islamic Resistance in Iraq"
+    ],
+    "target": "Erbil International Airport area / US assets",
+    "casualties": "Unknown",
+    "description": "Iraqi militia groups launched drone strikes on the Erbil International Airport area, claiming 23+ drone strikes on US assets in coordination with the broader Axis of Resistance response to Operation Epic Fury.",
+    "sources": [
+      "Long War Journal",
+      "ACLED"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "iraq-militia-victory-base",
+    "name": "Victory Base Baghdad Attacked",
+    "lat": 33.26,
+    "lon": 44.23,
+    "type": "retaliation",
+    "date": "2026-03-01T00:00:00Z",
+    "operation": "Axis of Resistance",
+    "parties": [
+      "Guardians of the Blood Brigade"
+    ],
+    "target": "US Victory Base near Baghdad International Airport",
+    "casualties": "Unknown",
+    "description": "Guardians of the Blood Brigade (Saraya Awliya Al-Dam) launched drone and rocket attacks on US Victory Base near Baghdad International Airport.",
+    "sources": [
+      "Long War Journal",
+      "ACLED"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "iraq-militias-join-war",
+    "name": "Kataib Hezbollah and Allies Formally Join Fighting",
+    "lat": 33.3152,
+    "lon": 44.3661,
+    "type": "retaliation",
+    "date": "2026-03-02T00:00:00Z",
+    "operation": "Axis of Resistance",
+    "parties": [
+      "Kataib Hezbollah",
+      "Kataib Sayyid al Shuhada",
+      "Harakat Hezbollah al Nujaba"
+    ],
+    "target": "US and coalition forces in Iraq",
+    "casualties": "N/A",
+    "description": "Kataib Hezbollah and allied Iraqi militia groups formally announced their entry into the war, citing 'attacks on Iran and violations of Iraq's sovereignty' as justification.",
+    "sources": [
+      "Long War Journal",
+      "Al Jazeera",
+      "ACLED"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "iraq-resistance-291-attacks",
+    "name": "Islamic Resistance in Iraq: 291 Total Attacks",
+    "lat": 33.3152,
+    "lon": 44.3661,
+    "type": "retaliation",
+    "date": "2026-03-11T00:00:00Z",
+    "operation": "Axis of Resistance",
+    "parties": [
+      "Islamic Resistance in Iraq"
+    ],
+    "target": "US and coalition forces across Iraq",
+    "casualties": "Unknown",
+    "description": "The Islamic Resistance in Iraq claimed a cumulative total of 291 attacks since the start of the war, including 31 new operations on Mar 10-11.",
+    "sources": [
+      "Islamic Resistance statement",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "hezbollah-breaks-ceasefire",
+    "name": "Hezbollah Formally Breaks November 2024 Ceasefire",
+    "lat": 33.8547,
+    "lon": 35.8623,
+    "type": "missile",
+    "date": "2026-03-02T00:00:00Z",
+    "operation": "Axis of Resistance",
+    "parties": [
+      "Hezbollah"
+    ],
+    "target": "Northern Israel",
+    "casualties": "Unknown",
+    "description": "Hezbollah launched its first rockets from Lebanon toward Israel since the November 27, 2024 ceasefire, formally breaking the truce in response to the killing of Khamenei in Operation Epic Fury.",
+    "sources": [
+      "CNN",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "israel-lebanon-500-strikes",
+    "name": "Israel Strikes 500+ Targets Across Lebanon",
+    "lat": 33.8547,
+    "lon": 35.8623,
+    "type": "airstrike",
+    "date": "2026-03-02T00:00:00Z",
+    "operation": "Roaring Lion",
+    "parties": [
+      "Israel Defense Forces"
+    ],
+    "target": "Hezbollah positions across Lebanon",
+    "casualties": "At least 50 killed, 330+ injured",
+    "description": "Israel struck over 500 targets across Lebanon between Mar 2-6, targeting Hezbollah positions in response to the ceasefire breach. At least 50 people were killed and over 330 injured.",
+    "sources": [
+      "Long War Journal",
+      "CNN",
+      "ACLED"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "israel-litani-evacuation",
+    "name": "Israel Orders Evacuation South of Litani River",
+    "lat": 33.3,
+    "lon": 35.3,
+    "type": "ground",
+    "date": "2026-03-04T00:00:00Z",
+    "operation": "Roaring Lion",
+    "parties": [
+      "Israel Defense Forces"
+    ],
+    "target": "Southern Lebanon — 250-300 settlements",
+    "casualties": "N/A",
+    "description": "Israel ordered evacuation of all areas south of the Litani River, affecting 250-300 settlements including the cities of Tyre and Nabatieh. Widely seen as a precursor to ground invasion.",
+    "sources": [
+      "Washington Post",
+      "HRW",
+      "Amnesty International"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "lebanon-displacement",
+    "name": "500,000+ Displaced in Lebanon",
+    "lat": 33.8938,
+    "lon": 35.5018,
+    "type": "ground",
+    "date": "2026-03-08T00:00:00Z",
+    "operation": "Humanitarian",
+    "parties": [
+      "Lebanon"
+    ],
+    "target": "Civilian population",
+    "casualties": "517,000 registered displaced, 667,831 self-registered",
+    "description": "Lebanese social affairs minister reported 517,000 registered displaced persons, 538 active shelters, 119,700 IDPs in shelters, and 667,831 self-registered displaced people across the country.",
+    "sources": [
+      "Al Jazeera",
+      "ACLED"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "israel-ground-incursion-lebanon",
+    "name": "Israeli Ground Incursion Into Southern Lebanon",
+    "lat": 33.12,
+    "lon": 35.25,
+    "type": "ground",
+    "date": "2026-03-10T00:00:00Z",
+    "operation": "Roaring Lion",
+    "parties": [
+      "Israel Defense Forces"
+    ],
+    "target": "Southern Lebanon — village of Qaouzah",
+    "casualties": "Unknown — intense clashes reported",
+    "description": "IDF ground forces entered the village of Qaouzah, approximately 2.75km north of the Blue Line, marking the furthest verified Israeli ground incursion into Lebanon. Intense clashes with Hezbollah reported.",
+    "sources": [
+      "CGTN",
+      "CNN",
+      "L'Orient Today"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "hezbollah-smotrich-son",
+    "name": "Hezbollah Projectile Wounds 8 IDF Soldiers",
+    "lat": 33.1,
+    "lon": 35.2,
+    "type": "missile",
+    "date": "2026-03-06T00:00:00Z",
+    "operation": "Axis of Resistance",
+    "parties": [
+      "Hezbollah"
+    ],
+    "target": "IDF soldiers near Lebanese border",
+    "casualties": "8 soldiers injured (5 severe), including Finance Minister Smotrich's son",
+    "description": "A Hezbollah projectile wounded 8 IDF soldiers near the Lebanese border, including 5 with severe injuries. Finance Minister Bezalel Smotrich's son was among the wounded.",
+    "sources": [
+      "CNN"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "iran-interim-council",
+    "name": "Interim Leadership Council Formed",
+    "lat": 35.6892,
+    "lon": 51.389,
+    "type": "political",
+    "date": "2026-03-01T00:00:00Z",
+    "operation": "Political",
+    "parties": [
+      "Iran"
+    ],
+    "target": "Iranian governance — interim authority",
+    "casualties": "N/A",
+    "description": "An Interim Leadership Council was established per the Iranian constitution to exercise head of state functions pending the election of a new supreme leader following the killing of Ayatollah Khamenei.",
+    "sources": [
+      "Al Jazeera",
+      "NPR",
+      "BBC"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "mojtaba-khamenei-supreme-leader",
+    "name": "Mojtaba Khamenei Elected Supreme Leader",
+    "lat": 35.6892,
+    "lon": 51.389,
+    "type": "political",
+    "date": "2026-03-08T00:00:00Z",
+    "operation": "Political",
+    "parties": [
+      "Iran",
+      "Assembly of Experts",
+      "IRGC"
+    ],
+    "target": "Iranian supreme leadership succession",
+    "casualties": "N/A",
+    "description": "Mojtaba Khamenei, son of the killed Ali Khamenei, was elected as Iran's new Supreme Leader. The IRGC reportedly pressured the Assembly of Experts. Russia pledged 'unwavering' support while Trump called it 'unacceptable' and Israel vowed to target him.",
+    "sources": [
+      "NBC",
+      "NPR",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "un-security-council-emergency",
+    "name": "UN Security Council Emergency Session",
+    "lat": 40.7489,
+    "lon": -73.968,
+    "type": "political",
+    "date": "2026-03-01T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "UN Security Council",
+      "China",
+      "Russia",
+      "US"
+    ],
+    "target": "International diplomatic response",
+    "casualties": "N/A",
+    "description": "China and Russia requested an emergency UN Security Council session, citing an 'unprovoked and reckless act of military aggression' and calling for an immediate ceasefire. The US and Israel were diplomatically isolated.",
+    "sources": [
+      "UN News",
+      "Democracy Now"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "brent-crude-128",
+    "name": "Brent Crude Hits $128/Barrel",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "type": "economic",
+    "date": "2026-03-08T00:00:00Z",
+    "operation": "Economic",
+    "parties": [
+      "Global Markets"
+    ],
+    "target": "Global oil markets",
+    "casualties": "N/A",
+    "description": "Brent crude oil surged to $128 per barrel, the first time above $100 since 2022. The Hormuz closure was driving one of the biggest oil supply disruptions in history, forcing Gulf states to cut output.",
+    "sources": [
+      "Bloomberg",
+      "CNBC"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "iea-400m-barrel-release",
+    "name": "IEA Agrees to Release Record 400M Barrels",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "type": "economic",
+    "date": "2026-03-11T00:00:00Z",
+    "operation": "Economic",
+    "parties": [
+      "IEA",
+      "G7"
+    ],
+    "target": "Strategic petroleum reserves — global release",
+    "casualties": "N/A",
+    "description": "The International Energy Agency agreed to release a record 400 million barrels from strategic petroleum reserves, the largest reserve release in IEA history — dwarfing the 182 million barrel response during the Ukraine crisis. Contributors included the UK (13.5M barrels), South Korea (22.46M), Germany, Austria, and Japan.",
+    "sources": [
+      "CNBC",
+      "Al Jazeera",
+      "NPR",
+      "Euronews"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "kc135-crash-iraq",
+    "name": "KC-135 Tanker Crash in Western Iraq — 6 Airmen Killed",
+    "lat": 33.5,
+    "lon": 42.5,
+    "type": "airstrike",
+    "date": "2026-03-12T14:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force"
+    ],
+    "target": "N/A — non-hostile aircraft loss",
+    "casualties": "6 airmen killed",
+    "description": "A US Air Force KC-135 Stratotanker crashed in western Iraq while supporting Operation Epic Fury. All six crew members were killed. CENTCOM confirmed the loss was not due to hostile or friendly fire. First loss of a KC-135 in 13 years.",
+    "sources": [
+      "CENTCOM",
+      "Washington Post",
+      "Air & Space Forces Magazine",
+      "CNN"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "bahrain-muharraq-fuel-tanks",
+    "name": "Iranian Drones Hit Bahrain Fuel Tanks at Muharraq",
+    "lat": 26.2667,
+    "lon": 50.6333,
+    "type": "retaliation",
+    "date": "2026-03-12T00:00:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Bahrain International Airport — fuel tanks, Muharraq",
+    "casualties": "Unknown — fire set in fuel tanks",
+    "description": "Iranian drones struck fuel tanks at Muharraq near Bahrain International Airport, setting them ablaze. Bahrain Defense Force reported cumulative interception of 114 missiles and 190 drones since the war began. Residents told to stay inside and close windows.",
+    "sources": [
+      "FDD Long War Journal",
+      "Al Jazeera",
+      "Defense One"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-strikes-pmf-qaim",
+    "name": "US Strikes PMF at Qaim — 99 Killed",
+    "lat": 34.3767,
+    "lon": 41.0728,
+    "type": "airstrike",
+    "date": "2026-03-12T00:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Military",
+      "PMF 19th Brigade"
+    ],
+    "target": "PMF 19th Brigade (Ansar Allah al Awfiya) — HQ, medical unit, logistics",
+    "casualties": "99 killed, 43 missing, 123 wounded",
+    "description": "US airstrikes targeted three PMF 19th Brigade sites in the Qaim border district of Anbar province. PMF reported 32 total US airstrikes on militia HQs across 7 Iraqi governorates since Feb 28.",
+    "sources": [
+      "The National",
+      "FDD Long War Journal",
+      "Iraqi News Agency"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "saudi-intercept-31-drones-mar12",
+    "name": "Saudi Arabia Intercepts 31 Drones and 3 Ballistic Missiles",
+    "lat": 26.42,
+    "lon": 50.1,
+    "type": "retaliation",
+    "date": "2026-03-12T00:00:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC",
+      "Saudi Arabia"
+    ],
+    "target": "Saudi Arabia — Eastern Province, Shaybah oilfield",
+    "casualties": "None reported",
+    "description": "Saudi air defenses intercepted and destroyed 31 drones and three ballistic missiles targeting the kingdom, including waves aimed at the Eastern Province and Shaybah oilfield.",
+    "sources": [
+      "Saudi Ministry of Defense",
+      "Euronews",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "saudi-50-drones-mar13",
+    "name": "Saudi Arabia Targeted With 50 Drones — 2 Killed in al-Kharj",
+    "lat": 24.1489,
+    "lon": 47.3067,
+    "type": "retaliation",
+    "date": "2026-03-13T00:00:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Saudi Arabia — Eastern Province, Riyadh, al-Kharj",
+    "casualties": "2 killed, 12 injured in al-Kharj residential area",
+    "description": "Iran launched 50 drones at Saudi Arabia within hours. Saudi intercepted 51 drones including over Riyadh. A projectile fell in a residential area in al-Kharj governorate, killing 2 and injuring 12.",
+    "sources": [
+      "The National",
+      "Euronews",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-strikes-militias-iraq-mar13",
+    "name": "US Strikes Kataib Hezbollah and Asaib Ahl al Haq",
+    "lat": 34,
+    "lon": 43.5,
+    "type": "airstrike",
+    "date": "2026-03-13T00:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Military"
+    ],
+    "target": "Asaib Ahl al Haq HQ (Salah al Din), Kataib Hezbollah HQ (Fallujah)",
+    "casualties": "Unknown",
+    "description": "US airstrikes targeted an Asaib Ahl al Haq headquarters in Salah al Din province and a Kataib Hezbollah headquarters in Fallujah, continuing the campaign against Iran-backed militias in Iraq.",
+    "sources": [
+      "FDD Long War Journal",
+      "Shafaq News"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "heaviest-bombardment-iran-mar15",
+    "name": "Heaviest Single-Night Bombardment of Iran",
+    "lat": 32.6546,
+    "lon": 51.668,
+    "type": "airstrike",
+    "date": "2026-03-15T03:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Air Force",
+      "Israel Air Force"
+    ],
+    "target": "Isfahan, Shiraz, Dezful, Tehran, Tabriz, Hamedan, Qom, Sirjan, Garmsar",
+    "casualties": "At least 15 killed in Isfahan; 66+ total casualties",
+    "description": "Heaviest single-night bombardment since Epic Fury began. Strikes hit military and state-linked sites across 9+ Iranian cities. Isfahan IRGC airbase, Dezful 4th Tactical Air Base hit. Over 20 explosions heard near Shiraz alone.",
+    "sources": [
+      "Al Jazeera",
+      "NCRI",
+      "Alma Research Center",
+      "Critical Threats"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "iran-rejects-ceasefire-mar15",
+    "name": "Iran FM Rejects Ceasefire: 'We Never Asked'",
+    "lat": 35.6892,
+    "lon": 51.389,
+    "type": "political",
+    "date": "2026-03-15T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "Iran",
+      "US"
+    ],
+    "target": "Ceasefire diplomacy",
+    "casualties": "N/A",
+    "description": "Iranian FM Abbas Araghchi rejected ceasefire talks: 'We never asked for a ceasefire, and we have never asked for negotiation. We are ready to defend ourselves as long as it takes.' Trump had claimed Iran was willing to negotiate.",
+    "sources": [
+      "NPR",
+      "Time",
+      "Iran International",
+      "Times of Israel"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "israel-ground-invasion-lebanon-mar16",
+    "name": "Israel Launches Full Ground Invasion of Southern Lebanon",
+    "lat": 33.27,
+    "lon": 35.2,
+    "type": "ground",
+    "date": "2026-03-16T00:00:00Z",
+    "operation": "Roaring Lion",
+    "parties": [
+      "Israel Defense Forces",
+      "Hezbollah"
+    ],
+    "target": "Southern Lebanon — south of Litani River",
+    "casualties": "1,000+ killed in Lebanon since conflict began",
+    "description": "IDF launched 'limited and targeted ground operations' in southern Lebanon, aiming to seize the entire area south of the Litani River. Heavy fighting around strategic Khiam stronghold. IDF destroyed a bridge over the Litani River.",
+    "sources": [
+      "Al Jazeera",
+      "Time",
+      "Axios",
+      "Antiwar.com"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "dubai-airport-drone-strike",
+    "name": "Iranian Drone Hits Dubai Airport Fuel Tank — 7hr Shutdown",
+    "lat": 25.2532,
+    "lon": 55.3657,
+    "type": "retaliation",
+    "date": "2026-03-16T00:00:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Dubai International Airport — fuel tank",
+    "casualties": "No injuries reported",
+    "description": "An Iranian drone struck a fuel tank at Dubai International Airport, one of the world's busiest hubs, sparking a fire. The airport suspended operations for 7+ hours. UAE intercepted 13 ballistic missiles and 27 drones from Iran during the same period.",
+    "sources": [
+      "Al Jazeera",
+      "Washington Post",
+      "Bloomberg",
+      "CNBC"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "hormuz-zero-transit-mar16",
+    "name": "Hormuz Commercial Transit Collapses to Zero — 300+ Ships Stranded",
+    "lat": 26.5667,
+    "lon": 56.25,
+    "type": "blockade",
+    "date": "2026-03-16T00:00:00Z",
+    "operation": "Hormuz Crisis",
+    "parties": [
+      "IRGC Navy"
+    ],
+    "target": "Strait of Hormuz — all commercial shipping",
+    "casualties": "N/A",
+    "description": "Commercial transit through the Strait of Hormuz collapsed to effectively zero, with over 300 ships stranded inside the Persian Gulf. Only a small number of negotiated safe voyages occurred. Crisis affected ~20% of global daily oil supply.",
+    "sources": [
+      "CNBC",
+      "Bloomberg",
+      "Euronews"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "lebanon-1m-displaced-mar16",
+    "name": "1 Million Displaced in Lebanon — 1/5 of Population",
+    "lat": 33.8938,
+    "lon": 35.5018,
+    "type": "ground",
+    "date": "2026-03-16T00:00:00Z",
+    "operation": "Humanitarian",
+    "parties": [
+      "Lebanon"
+    ],
+    "target": "Civilian population",
+    "casualties": "1M displaced (19% of population), 119K Syrians crossed to Syria",
+    "description": "Lebanon displacement reached 1 million — one-fifth of the country's population. By March 18, 119,000 Syrians crossed back into Syria with 125,000 total crossings. Over 1,000 fatalities in Lebanon since the conflict began.",
+    "sources": [
+      "Time",
+      "Al Jazeera",
+      "Washington Post",
+      "UN DTM"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-casualties-day17",
+    "name": "US Casualties: 13 KIA, 200+ Wounded Across 7 Countries",
+    "lat": 26.2285,
+    "lon": 50.49,
+    "type": "retaliation",
+    "date": "2026-03-16T00:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Military"
+    ],
+    "target": "US forces — cumulative casualty update",
+    "casualties": "13 KIA (7 enemy fire + 6 KC-135 crash), 200+ wounded",
+    "description": "US casualties reached 13 dead and over 200 wounded across 7 countries as confirmed by CENTCOM. Deaths include 7 killed by enemy fire and 6 airmen in the KC-135 crash. Pentagon warned of likely additional losses.",
+    "sources": [
+      "Washington Post",
+      "NPR",
+      "Time",
+      "NBC News"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "larijani-soleimani-killed-mar17",
+    "name": "Israel Kills Ali Larijani and Basij Commander Soleimani",
+    "lat": 35.6892,
+    "lon": 51.389,
+    "type": "airstrike",
+    "date": "2026-03-17T00:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "Israel Air Force"
+    ],
+    "target": "Ali Larijani (SNSC Secretary), Gholamreza Soleimani (Basij Commander)",
+    "casualties": "Larijani + son Morteza + office head + guards; Soleimani killed",
+    "description": "Israeli airstrikes killed Ali Larijani, Secretary of Iran's Supreme National Security Council — the most senior official killed after Khamenei — and Basij paramilitary commander Gholamreza Soleimani. Larijani was a key JCPOA negotiator and former parliament speaker.",
+    "sources": [
+      "Al Jazeera",
+      "Washington Post",
+      "Time",
+      "NBC News",
+      "CBS News"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "israel-strikes-south-pars-mar18",
+    "name": "Israel Strikes South Pars Gas Field at Asaluyeh",
+    "lat": 27.4745,
+    "lon": 52.605,
+    "type": "airstrike",
+    "date": "2026-03-18T00:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "Israel Air Force"
+    ],
+    "target": "South Pars gas field — Asaluyeh processing hub",
+    "casualties": "Unknown",
+    "description": "Israeli drone strike hit Asaluyeh, the onshore processing hub for Iran's South Pars gas field — the world's largest natural gas reserve shared with Qatar. Four treatment plants damaged, ~100M cubic meters/day offline (14% of output). South Pars supplies 70% of Iran's domestic gas. Trump criticized Israel for the strike.",
+    "sources": [
+      "Bloomberg",
+      "CBS News",
+      "CNN",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "iran-strikes-ras-laffan-qatar-mar18",
+    "name": "Iran Strikes Qatar's Ras Laffan LNG — World's Largest",
+    "lat": 25.8925,
+    "lon": 51.535,
+    "type": "retaliation",
+    "date": "2026-03-18T00:00:00Z",
+    "operation": "Iranian Retaliation — Energy Escalation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Ras Laffan Industrial City — world's largest LNG facility",
+    "casualties": "Extensive damage reported",
+    "description": "Iran struck Qatar's Ras Laffan gas-to-liquid facility in retaliation for the South Pars attack, causing 'extensive damage.' Ras Laffan produces ~20% of global LNG supply. Qatar forced to halt all gas production, disrupting global supplies and fertilizer production.",
+    "sources": [
+      "Al Jazeera",
+      "CNBC",
+      "NPR",
+      "QatarEnergy"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "iran-strikes-gulf-energy-mar19",
+    "name": "Iran Strikes Energy Facilities Across UAE and Saudi Arabia",
+    "lat": 25.2048,
+    "lon": 55.2708,
+    "type": "retaliation",
+    "date": "2026-03-19T00:00:00Z",
+    "operation": "Iranian Retaliation — Energy Escalation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "UAE Al Hosn gasfield, Saudi Samref/Jubail refineries, Qatar Mesaieed",
+    "casualties": "Unknown",
+    "description": "Iran launched strikes at five named energy targets across the Gulf: Qatar's Mesaieed Petrochemical, Saudi Samref Refinery and Jubail Petrochemical, UAE's Al Hosn gasfield. Saudi intercepted 4 ballistic missiles toward Riyadh. UAE intercepted 13 missiles and 27 drones.",
+    "sources": [
+      "Al Jazeera",
+      "Irish Times",
+      "CNBC",
+      "The Conversation"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "iran-19-waves-israel-mar19",
+    "name": "Iran Launches 19 Attack Waves at Israel — Record Day",
+    "lat": 32.0853,
+    "lon": 34.7818,
+    "type": "missile",
+    "date": "2026-03-19T00:00:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Israel — multiple targets",
+    "casualties": "Unknown",
+    "description": "Iran launched 19 ballistic missile attack waves at Israel in a single day — an exceptional number far exceeding the daily average. This was one of the most intense days of Iranian attacks on Israel during the entire conflict.",
+    "sources": [
+      "Alma Research Center",
+      "CNN",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "brent-crude-119-mar19",
+    "name": "Brent Crude Touches $119 — Analysts Warn of $200",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "type": "economic",
+    "date": "2026-03-19T00:00:00Z",
+    "operation": "Economic",
+    "parties": [
+      "Global Markets"
+    ],
+    "target": "Global oil and LNG markets",
+    "casualties": "N/A",
+    "description": "Brent crude briefly touched $119/barrel after Iran struck Qatar's Ras Laffan. Analysts raised the prospect of $200/barrel. Oil surged ~80% since the conflict began. Gulf states cut total oil production by at least 10M barrels/day due to the Hormuz closure.",
+    "sources": [
+      "CNBC",
+      "Euronews",
+      "Al Jazeera",
+      "Bloomberg"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "qatar-halts-gas-production-mar19",
+    "name": "Qatar Forced to Halt All Gas Production",
+    "lat": 25.8925,
+    "lon": 51.535,
+    "type": "economic",
+    "date": "2026-03-19T00:00:00Z",
+    "operation": "Economic",
+    "parties": [
+      "Qatar",
+      "Iran"
+    ],
+    "target": "Qatar LNG production — 20% of global supply",
+    "casualties": "N/A",
+    "description": "Qatar, one of the world's biggest LNG producers, halted all gas production after Iranian attacks on Ras Laffan. This disrupted 20% of global LNG supply. Qatar PM: 'This war must be stopped immediately.'",
+    "sources": [
+      "Euronews",
+      "NPR",
+      "CNBC"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "uk-allies-urge-iran-mar19",
+    "name": "UK + 5 Allies Demand Iran Stop Attacks, End Hormuz Blockade",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "type": "political",
+    "date": "2026-03-19T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "UK",
+      "Japan",
+      "Germany",
+      "France",
+      "Italy",
+      "Netherlands"
+    ],
+    "target": "Iran — diplomatic pressure",
+    "casualties": "N/A",
+    "description": "UK PM Starmer joined Japan, Germany, France, Italy, and the Netherlands in calling on Iran to stop attacks on energy sites and civilian infrastructure and end the Hormuz gridlock. Five Western nations condemned Hezbollah's decision to join hostilities.",
+    "sources": [
+      "Bloomberg",
+      "Euronews"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-strikes-pmf-mar19",
+    "name": "US Strikes PMF Across Baghdad, Nineveh, Anbar",
+    "lat": 33.3152,
+    "lon": 44.3661,
+    "type": "airstrike",
+    "date": "2026-03-19T00:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Military"
+    ],
+    "target": "PMF militia bases — Baghdad, Salah al Din, Nineveh, Anbar",
+    "casualties": "At least 2 killed",
+    "description": "US airstrikes targeted Iran-backed militia bases across four Iraqi governorates. PMF condemned targeting of HQs in Anbar and near Mosul. Iraqi PM condemned the attacks. A base at Tuz Khurmatu in central Iraq was also struck.",
+    "sources": [
+      "The National",
+      "FDD Long War Journal",
+      "SyriacPress"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "nowruz-130-targets-mar20",
+    "name": "IDF Strikes 130+ Targets Across Iran on Nowruz",
+    "lat": 35.6892,
+    "lon": 51.389,
+    "type": "airstrike",
+    "date": "2026-03-20T00:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "Israel Air Force",
+      "US Military"
+    ],
+    "target": "Tehran, Parchin, Kerman, Arak, Bandar Lengeh, Yazd, Ahvaz, Karaj",
+    "casualties": "Unknown",
+    "description": "Israel struck 130+ regime infrastructures on Nowruz (Persian New Year) — missile launchers, UAV sites, air defense systems across 8+ cities. CENTCOM struck a missile production facility in Karaj. US has hit 7,000+ total targets since Feb 28.",
+    "sources": [
+      "NPR",
+      "Alma Research Center",
+      "CNN",
+      "CENTCOM"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "kuwait-mina-ahmadi-mar20",
+    "name": "Iranian Drones Hit Kuwait Mina Al-Ahmadi Refinery",
+    "lat": 29.0572,
+    "lon": 48.0972,
+    "type": "retaliation",
+    "date": "2026-03-20T00:00:00Z",
+    "operation": "Iranian Retaliation — Energy Escalation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Mina Al-Ahmadi oil refinery, Kuwait",
+    "casualties": "Unknown — fires reported",
+    "description": "Iranian drones struck Kuwait's Mina Al-Ahmadi oil refinery overnight, sparking fires. Saudi Arabia intercepted a missile over the northern Al Jouf region during the same period.",
+    "sources": [
+      "NPR",
+      "CNN",
+      "Al Jazeera"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "iran-death-toll-1444-mar20",
+    "name": "Iran Death Toll Exceeds 1,444 — 204 Children Killed",
+    "lat": 35.6892,
+    "lon": 51.389,
+    "type": "political",
+    "date": "2026-03-20T00:00:00Z",
+    "operation": "Humanitarian",
+    "parties": [
+      "Iran"
+    ],
+    "target": "Iranian civilian population",
+    "casualties": "1,444+ killed (204 children); Hengaw: 5,300+ dead (511 civilians)",
+    "description": "Iranian Red Crescent reported 204 children killed as overall death toll exceeded 1,444. Independent Hengaw documented 5,300+ dead including 511 civilians in first 18 days. Over 42,000 civilian sites damaged including homes, schools, hospitals.",
+    "sources": [
+      "Al Jazeera",
+      "NPR",
+      "Hengaw",
+      "Gulf News"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "trump-nato-cowards-hormuz-mar20",
+    "name": "Trump Calls NATO Allies 'Cowards' Over Hormuz",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "type": "political",
+    "date": "2026-03-20T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "US",
+      "NATO"
+    ],
+    "target": "NATO alliance — pressure for Hormuz coalition",
+    "casualties": "N/A",
+    "description": "President Trump criticized NATO allies for lacking 'enthusiasm' to help with the Hormuz crisis, calling them 'cowards.' He said 'many countries' would send warships. Netanyahu claimed Israel was helping to open the Strait of Hormuz. Pentagon requested $200B additional war funding.",
+    "sources": [
+      "Al Jazeera",
+      "CNN",
+      "NBC News",
+      "NPR"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "trump-address-nation-apr1",
+    "name": "Trump Addresses Nation: Iran War 'Nearing Completion'",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "type": "political",
+    "date": "2026-04-01T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "US"
+    ],
+    "target": "US public — war update",
+    "casualties": "N/A",
+    "description": "President Trump addressed the nation claiming Iran is no longer a threat and the war is 'nearing completion.' He promised to hit Iran 'extremely hard' over the next two to three weeks. Iran continued launching missiles and drones daily despite the claims. Gas prices had surged over 30% since the war began.",
+    "sources": [
+      "NBC News — https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-war-trump-address-nation-rcna266149",
+      "CNBC — https://www.cnbc.com/2026/04/01/trump-address-nation-iran-live-updates.html"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "karaj-b1-bridge-strike-apr2",
+    "name": "US Strikes Karaj B1 Bridge — 8 Killed, 95 Wounded",
+    "lat": 35.8325,
+    "lon": 50.9915,
+    "type": "airstrike",
+    "date": "2026-04-02T00:00:00Z",
+    "operation": "Epic Fury",
+    "parties": [
+      "US Military"
+    ],
+    "target": "Karaj B1 bridge — civilian infrastructure",
+    "casualties": "8 killed, 95+ wounded",
+    "description": "Two US missiles struck the unfinished B1 bridge in Karaj, described as the tallest overpass in the Middle East, causing partial collapse. The second strike hit after first responders arrived. Victims were civilians celebrating Sizdah Be-dar in the area below the bridge.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/economy/2026/4/6/in-maps-and-photos-five-iranian-civilian-bridges-at-risk-of-us-strikes",
+      "IranWire — https://iranwire.com/en/news/150737-middle-easts-largest-bridge-in-karaj-destroyed-by-airstrikes/"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "pakistan-ceasefire-apr8",
+    "name": "US-Iran Two-Week Ceasefire — Pakistan Mediation",
+    "lat": 33.6844,
+    "lon": 73.0479,
+    "type": "political",
+    "date": "2026-04-08T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "US",
+      "Iran",
+      "Pakistan"
+    ],
+    "target": "Ceasefire agreement — all fronts",
+    "casualties": "N/A",
+    "description": "The US and Iran agreed to a two-week ceasefire brokered by Pakistan after roughly six weeks of combat. Pakistan PM Sharif said the ceasefire covered 'everywhere' including Lebanon, though Israel's Netanyahu said it would not extend to its operations against Hezbollah. Iran had rejected a 45-day framework, proposing its own 10-point plan instead.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next",
+      "Bloomberg — https://www.bloomberg.com/news/articles/2026-04-08/pakistan-s-mediation-of-us-iran-ceasefire-shows-central-role-in-global-politics"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "israel-black-wednesday-lebanon-apr8",
+    "name": "Israel's 'Black Wednesday' Strikes Kill 357 in Lebanon",
+    "lat": 33.8547,
+    "lon": 35.8623,
+    "type": "airstrike",
+    "date": "2026-04-08T00:00:00Z",
+    "operation": "Israel-Lebanon War",
+    "parties": [
+      "Israel Air Force",
+      "Hezbollah"
+    ],
+    "target": "Southern Beirut, southern Lebanon, Beqaa Valley",
+    "casualties": "357 killed (30 children, 71 women), 1,223 wounded",
+    "description": "Hours after the US-Iran ceasefire announcement, Israel launched what it called its 'most powerful attacks' on Lebanon, hitting over 100 targets in ten minutes. Lebanon called it Black Wednesday. Targets spanned southern Beirut, southern Lebanon, and the Beqaa Valley. Israel claimed 250 Hezbollah militants killed; Lebanese authorities reported widespread civilian casualties.",
+    "sources": [
+      "L'Orient Today — https://today.lorientlejour.com/article/1503009/",
+      "Al Jazeera — https://www.aljazeera.com/news/2026/4/30/civilians-or-hezbollah-who-did-israel-hit-on-lebanons-black-wednesday"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "islamabad-talks-collapse-apr12",
+    "name": "Islamabad Talks Collapse After 12-Hour Session",
+    "lat": 33.6844,
+    "lon": 73.0479,
+    "type": "political",
+    "date": "2026-04-12T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "US",
+      "Iran",
+      "Pakistan"
+    ],
+    "target": "US-Iran peace negotiations",
+    "casualties": "N/A",
+    "description": "Twelve hours of face-to-face US-Iran negotiations in Islamabad — the highest-level meeting since the 1979 revolution — ended without agreement. VP Vance led the US delegation. The two sides agreed on most ceasefire points but failed to bridge gaps on the Strait of Hormuz and Iran's nuclear program.",
+    "sources": [
+      "NPR — https://www.npr.org/2026/04/12/nx-s1-5782538/u-s-iran-peace-talks-islamabad-collapse",
+      "Time — https://time.com/article/2026/04/13/iran-US-peace-talks-islamabad-war-nuclear/"
+    ],
+    "theater": "iran",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Sidelines_of_Islamabad_Talks_1.jpg/960px-Sidelines_of_Islamabad_Talks_1.jpg"
+  },
+  {
+    "id": "us-naval-blockade-iran-apr13",
+    "name": "US Imposes Naval Blockade on Iran",
+    "lat": 26.5667,
+    "lon": 56.25,
+    "type": "naval",
+    "date": "2026-04-13T00:00:00Z",
+    "operation": "Project Freedom",
+    "parties": [
+      "US Navy",
+      "Iran"
+    ],
+    "target": "Iranian ports and coastline — all vessel traffic",
+    "casualties": "N/A",
+    "description": "Following the collapse of the Islamabad Talks, the US imposed a naval blockade on all Iranian ports and coastal areas. The blockade encompassed the entirety of Iran's coastline, applying to all vessel traffic regardless of flag. The US estimated the blockade was costing Iran $500 million per day. Iran said it viewed the blockade as a breach of the ceasefire.",
+    "sources": [
+      "USNI News — https://news.usni.org/2026/07/13/u-s-reinstates-naval-blockade-in-strait-of-hormuz",
+      "Al Jazeera — https://www.aljazeera.com/news/2026/4/13/pakistan-eyes-narrow-window-to-resuscitate-us-iran-talks-after-breakdown"
+    ],
+    "theater": "iran",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Pinckney_conducts_blockade_operations_%289629147%29.jpg/960px-Pinckney_conducts_blockade_operations_%289629147%29.jpg"
+  },
+  {
+    "id": "israel-lebanon-ceasefire-apr16",
+    "name": "US-Brokered Israel-Lebanon 10-Day Truce",
+    "lat": 33.8938,
+    "lon": 35.5018,
+    "type": "political",
+    "date": "2026-04-16T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "Israel",
+      "Lebanon",
+      "US"
+    ],
+    "target": "Israel-Lebanon ceasefire",
+    "casualties": "N/A",
+    "description": "A US-brokered 10-day truce was established between Israel and Lebanon. The agreement was extended by three weeks on April 23 and by another 45 days on May 15. However, the ceasefire remained fragile with ongoing violations by both sides.",
+    "sources": [
+      "Axios — https://www.axios.com/2026/06/03/israel-lebanon-ceasefire-hezbollah-us",
+      "NPR — https://www.npr.org/2026/06/04/g-s1-125942/israel-lebanon-ceasefire"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "trump-extends-ceasefire-apr21",
+    "name": "Trump Extends US-Iran Ceasefire Indefinitely",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "type": "political",
+    "date": "2026-04-21T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "US",
+      "Iran"
+    ],
+    "target": "US-Iran ceasefire extension",
+    "casualties": "N/A",
+    "description": "President Trump extended the two-week ceasefire with Iran indefinitely. Both sides continued to violate the ceasefire terms through strikes, mine-laying, and proxy operations, but the overall intensity of combat dropped significantly from the first six weeks of the war.",
+    "sources": [
+      "ABC News — https://abcnews.com/Politics/us-iran-ceasefire-mou-broke-timeline/story?id=134622392",
+      "Al Jazeera — https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "brent-crude-126-peak-apr30",
+    "name": "Brent Crude Hits Post-War Peak of $126/Barrel",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "type": "economic",
+    "date": "2026-04-30T00:00:00Z",
+    "operation": "Economic",
+    "parties": [
+      "Global Markets"
+    ],
+    "target": "Global oil markets",
+    "casualties": "N/A",
+    "description": "Brent crude reached a post-war peak above $126 per barrel as the US naval blockade choked Iranian exports and the Strait of Hormuz remained closed. The price reflected the cumulative impact of lost Iranian and Gulf-state oil production since the war began on February 28.",
+    "sources": [
+      "Seeking Alpha — https://seekingalpha.com/news/4569686",
+      "Al Jazeera — https://www.aljazeera.com/economy/2026/7/2/oil-prices-fall-to-levels-not-seen-since-start-of-us-israel-war-on-iran"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-strikes-iran-may7",
+    "name": "US Strikes Iranian Military Sites in Southern Iran",
+    "lat": 27.1832,
+    "lon": 56.2765,
+    "type": "airstrike",
+    "date": "2026-05-07T00:00:00Z",
+    "operation": "Project Freedom",
+    "parties": [
+      "US Military",
+      "IRGC"
+    ],
+    "target": "Iranian air defenses, coastal radars, anti-ship missiles, drone sites",
+    "casualties": "None reported",
+    "description": "The US conducted airstrikes on Iranian military sites in southern Iran and Tehran in response to Iranian targeting of US warships enforcing the naval blockade. Targets included air defense systems, coastal surveillance, SAM sites, anti-ship cruise missiles, and drone launch facilities.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/5/26/us-strikes-iran-again-what-we-know-and-is-the-ceasefire-over",
+      "The Aviationist — https://theaviationist.com/2026/05/26/u-s-launches-defensive-strikes-in-iran/"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-strikes-bandar-abbas-may25",
+    "name": "US Strikes Mine-Laying Boats and SAM Site at Bandar Abbas",
+    "lat": 27.1832,
+    "lon": 56.2765,
+    "type": "naval",
+    "date": "2026-05-25T00:00:00Z",
+    "operation": "Project Freedom",
+    "parties": [
+      "US Military",
+      "IRGC Navy"
+    ],
+    "target": "IRGC mine-laying boats, Bandar Abbas SAM site",
+    "casualties": "None reported",
+    "description": "US forces struck two IRGC boats laying mines in the Strait of Hormuz and a surface-to-air missile site in Bandar Abbas that was targeting US aircraft. CENTCOM described the action as self-defense. The strikes underscored the fragility of the ceasefire.",
+    "sources": [
+      "The Aviationist — https://theaviationist.com/2026/05/26/u-s-launches-defensive-strikes-in-iran/",
+      "Fox News — https://www.foxnews.com/world/fires-rage-irans-bandar-abbas-naval-headquarters-strait-of-hormuz-traffic-stalled"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "israel-beirut-strike-jun7",
+    "name": "Israel Strikes Southern Beirut — Iran Retaliates",
+    "lat": 33.8547,
+    "lon": 35.5018,
+    "type": "airstrike",
+    "date": "2026-06-07T00:00:00Z",
+    "operation": "Israel-Lebanon War",
+    "parties": [
+      "Israel Air Force",
+      "IRGC Aerospace Force"
+    ],
+    "target": "Hezbollah command center, Dahieh, Beirut",
+    "casualties": "2+ killed, 11 wounded",
+    "description": "Israel struck Beirut's southern suburbs days after a US-backed ceasefire, killing at least two and wounding eleven. Iran launched waves of ballistic missiles at Israel in response — the first direct Iran-Israel exchange since the April ceasefire. The brief escalation raised fears of the ceasefire's total collapse.",
+    "sources": [
+      "NPR — https://www.npr.org/2026/06/07/nx-s1-5849220/israel-lebanon-beirut-airstrike-ceasefire",
+      "Axios — https://www.axios.com/2026/06/07/israel-strikes-lebanon-beirut-iran-response-trump"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "islamabad-mou-signed-jun17",
+    "name": "US-Iran Islamabad MOU Signed to End War",
+    "lat": 33.6844,
+    "lon": 73.0479,
+    "type": "political",
+    "date": "2026-06-17T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "US",
+      "Iran",
+      "Pakistan",
+      "Qatar",
+      "Saudi Arabia",
+      "Turkey",
+      "Egypt"
+    ],
+    "target": "Permanent end to hostilities, Hormuz transit, sanctions relief",
+    "casualties": "N/A",
+    "description": "President Trump and Iranian President Pezeshkian signed the Islamabad Memorandum of Understanding remotely — Trump at Versailles after the G7 summit, Pezeshkian in Tehran. The MOU called for cessation of military operations, restoration of commercial navigation through Hormuz, and sanctions relief on Iranian oil exports within a 60-day framework.",
+    "sources": [
+      "NPR — https://www.npr.org/2026/06/18/nx-s1-5863027/us-iran-trump-memorandum-of-understanding-full-text",
+      "Gibson Dunn — https://www.gibsondunn.com/us-iran-memorandum-of-understanding-prospective-sanctions-relief-commercial-opportunities-and-legal-risks/"
+    ],
+    "theater": "iran",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Donald_Trump_signs_Islamabad_Memorandum_of_Understanding_%28P20260617DT-4952%29.jpg/960px-Donald_Trump_signs_Islamabad_Memorandum_of_Understanding_%28P20260617DT-4952%29.jpg"
+  },
+  {
+    "id": "brent-crude-69-low-jul2",
+    "name": "Brent Crude Falls to $69 — Pre-War Levels",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "type": "economic",
+    "date": "2026-07-02T00:00:00Z",
+    "operation": "Economic",
+    "parties": [
+      "Global Markets"
+    ],
+    "target": "Global oil markets",
+    "casualties": "N/A",
+    "description": "Following the June MOU signing, Brent crude fell to $69 per barrel — its lowest since the war began on February 28. Markets priced in the end of the conflict and the reopening of the Strait of Hormuz. The relief proved short-lived.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/economy/2026/7/2/oil-prices-fall-to-levels-not-seen-since-start-of-us-israel-war-on-iran",
+      "Al Jazeera — https://www.aljazeera.com/news/2026/7/8/oil-prices-surge-as-us-strikes-iran-reversing-fall-to-pre-war-levels"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "iran-attacks-tankers-hormuz-jul7",
+    "name": "Iran Attacks 3 Tankers in Hormuz — MOU Collapses",
+    "lat": 26.35,
+    "lon": 56.45,
+    "type": "naval",
+    "date": "2026-07-07T00:00:00Z",
+    "operation": "Hormuz Crisis",
+    "parties": [
+      "IRGC Navy",
+      "US Navy"
+    ],
+    "target": "Commercial shipping — Strait of Hormuz",
+    "casualties": "None reported",
+    "description": "Iran fired missiles at three commercial vessels transiting the Strait of Hormuz within 24 hours, causing fires and significant damage. The attacks unraveled the June MOU. Trump declared the truce over. The US launched strikes on 80+ Iranian targets the same night and reimposed oil sanctions effective immediately.",
+    "sources": [
+      "Axios — https://www.axios.com/2026/07/07/iran-resumes-hormuz-attacks-us-officials",
+      "CNN — https://www.cnn.com/2026/07/07/politics/iran-sanctions-trump-strait-hormuz-attack"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-80-targets-sanctions-jul7",
+    "name": "US Hits 80+ Iranian Targets, Reimposes Oil Sanctions",
+    "lat": 27.1832,
+    "lon": 56.2765,
+    "type": "airstrike",
+    "date": "2026-07-07T00:00:00Z",
+    "operation": "Project Freedom",
+    "parties": [
+      "US Military"
+    ],
+    "target": "Iranian air defenses, C2, coastal radars, 60+ IRGC small boats",
+    "casualties": "None reported",
+    "description": "CENTCOM struck 80+ targets across Iran including air defense systems, command-and-control networks, coastal radar sites, anti-ship missile capabilities, and over 60 IRGC small boats. Treasury reimposed sanctions on all new Iranian oil sales effective immediately, with a July 17 wind-down deadline for existing transactions.",
+    "sources": [
+      "CNN — https://www.cnn.com/2026/07/07/world/live-news/nato-summit-trump",
+      "Bloomberg — https://www.bloomberg.com/news/articles/2026-07-07/us-revokes-waiver-allowing-iran-oil-sales-after-tanker-attacks"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "iran-attacks-five-gulf-states-jul12",
+    "name": "Iran Attacks 5 Gulf States, Shuts Hormuz Again",
+    "lat": 26.2285,
+    "lon": 50.49,
+    "type": "retaliation",
+    "date": "2026-07-12T00:00:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC Aerospace Force"
+    ],
+    "target": "Bahrain, Kuwait, Jordan, Qatar, Oman — US-allied military sites",
+    "casualties": "1 crew member missing (commercial vessel)",
+    "description": "Iran claimed strikes on five Gulf nations hosting US forces, calling them a response to renewed US bombings. Iran simultaneously shut the Strait of Hormuz and opened fire on commercial vessels, announcing the waterway closed until further notice. The US reimposed its naval blockade the following day.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/7/12/iran-attacks-five-gulf-nations-shuts-hormuz-after-us-bombing-all-to-know",
+      "CNN — https://www.cnn.com/2026/07/13/world/live-news/iran-war-trump"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-strikes-darkhovin-nuclear-jul19",
+    "name": "US Strikes Darkhovin Nuclear Plant Site",
+    "lat": 31.38,
+    "lon": 48.56,
+    "type": "nuclear",
+    "date": "2026-07-19T00:00:00Z",
+    "operation": "Project Freedom",
+    "parties": [
+      "US Military"
+    ],
+    "target": "Darkhovin nuclear power plant construction site",
+    "casualties": "None reported",
+    "description": "Iran's atomic energy agency said US strikes targeted the construction site of the planned Darkhovin nuclear power plant in southwestern Iran. Satellite imagery showed the strike hit mostly undeveloped terrain. The escalation moved the conflict closer to all-out war.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/liveblog/2026/7/19/iran-war-live-us-launches-new-strikes-trump-mourns-killed-soldiers",
+      "Fortune — https://fortune.com/2026/07/19/us-iran-all-out-war-missiles-jordan-israel-territory/"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "irgc-strikes-us-gulf-bases-jul21",
+    "name": "IRGC Strikes US Bases in Kuwait, Bahrain, and Jordan",
+    "lat": 29.0572,
+    "lon": 47.6581,
+    "type": "retaliation",
+    "date": "2026-07-21T00:00:00Z",
+    "operation": "Iranian Retaliation",
+    "parties": [
+      "IRGC",
+      "Iranian Army"
+    ],
+    "target": "Ahmad al-Jaber Air Base (Kuwait), Sakhir airbase (Bahrain), US sites in Jordan",
+    "casualties": "None reported",
+    "description": "The IRGC and Iranian Army launched coordinated missile and drone strikes against US positions in Kuwait, Bahrain, and Jordan. Targets included early-warning radars, Patriot air defense systems, HIMARS launchers, and US helicopters and reconnaissance aircraft at Bahrain's Sakhir airbase.",
+    "sources": [
+      "IranWire — https://iranwire.com/en/news/155256-irgc-attacks-us-bases-in-bahrain-kuwait-and-jordan/",
+      "PressTV — https://www.presstv.ir/Detail/2026/07/20/772662/Iran-IRGC-US-positions-Bahrain-Kuwait"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "mou-deadline-expires-trump-oman-aug17",
+    "name": "MOU 60-Day Deadline Expires — Trump Threatens Oman",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "type": "political",
+    "date": "2026-08-17T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "US",
+      "Iran",
+      "Oman"
+    ],
+    "target": "US-Iran peace framework",
+    "casualties": "N/A",
+    "description": "The 60-day window under the Islamabad MOU to reach a comprehensive peace deal expired with no agreement. Trump refused to extend, telling Iran to 'put up the white flag of surrender.' He threatened to bomb Oman if it 'gets in the way' of US efforts in the Strait of Hormuz. Trump claimed a direct backchannel to the IRGC, which Iran denied.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/8/17/trump-demands-iran-put-up-the-white-flag-of-surrender-as-mou-expires",
+      "CNBC — https://www.cnbc.com/2026/08/17/us-iran-war-trump-hormuz.html"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "iran-oman-hormuz-corridor-aug25",
+    "name": "Iran-Oman Propose Temporary Hormuz Shipping Corridor",
+    "lat": 26.5667,
+    "lon": 56.25,
+    "type": "political",
+    "date": "2026-08-25T00:00:00Z",
+    "operation": "Diplomatic",
+    "parties": [
+      "Iran",
+      "Oman"
+    ],
+    "target": "Strait of Hormuz — commercial shipping",
+    "casualties": "N/A",
+    "description": "Iran and Oman outlined a phased framework for a temporary two-way shipping corridor through the Strait of Hormuz, approximately seven nautical miles wide. The inbound lane would pass through Iranian waters; outbound through both Iranian and Omani waters. The proposal included joint mine-clearing. Further talks were planned over 30 to 60 days.",
+    "sources": [
+      "Euronews — https://www.euronews.com/2026/08/26/iran-and-oman-discuss-temporary-corridor-in-strait-or-hormuz",
+      "CNBC — https://www.cnbc.com/2026/08/25/iran-oman-strait-hormuz-oil.html"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "brent-crude-100-jul23",
+    "name": "Brent Crude Back Above $100 on Hormuz Tanker Attacks",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "type": "economic",
+    "date": "2026-07-23T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Oil markets",
+      "Iran",
+      "United States"
+    ],
+    "target": "Global crude benchmark",
+    "casualties": "N/A",
+    "description": "Brent crude crossed $100 a barrel ($101.04) on 23 July as tanker attacks and the renewed Hormuz closure put traders on edge, three weeks after prices had fallen back to pre-war levels around $69. It would cross $100 again on 9 September after the US destroyed five Iranian tankers.",
+    "sources": [
+      "Business Today — https://www.businesstoday.in/world/story/brent-hits-100-as-tanker-attacks-hormuz-risks-put-crude-traders-on-edge-amid-us-iran-tensions-544913-2026-07-23"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-strikes-larak-island-aug30",
+    "name": "US Strikes IRGC Mine-Rocket Launchers on Larak Island",
+    "lat": 26.859,
+    "lon": 56.356,
+    "type": "airstrike",
+    "date": "2026-08-30T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "IRGC"
+    ],
+    "target": "Two IRGC launchers preparing to fire mine-carrying rockets into Hormuz",
+    "casualties": "IRGC: several soldiers and civilians killed or wounded; Tasnim: at least 2 killed, 2 injured (unverified)",
+    "description": "US forces struck two Iranian launchers on Larak Island after IRGC forces were seen preparing to fire rockets carrying sea mines into the Strait of Hormuz, a US official said. It was the first known US strike on Iran since late July and came days after CENTCOM finished clearing mines from the international shipping lanes. The IRGC vowed a response.",
+    "sources": [
+      "Irish Times (Reuters) — https://www.irishtimes.com/world/middle-east/2026/08/30/us-forces-strike-two-iranian-launchers-on-larak-island-us-official-says/",
+      "KEYT (CNN) — https://keyt.com/politics/cnn-us-politics/2026/08/30/us-strikes-iranian-island-where-forces-were-preparing-to-launch-mines-official-says/"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-strike-kuhestak-wedding-sep1",
+    "name": "US Strike Near Hormuz Hits Wedding in Kuhestak, Iran Says",
+    "lat": 26.79,
+    "lon": 57.03,
+    "type": "airstrike",
+    "date": "2026-09-01T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "Iran"
+    ],
+    "target": "Wedding gathering in Kuhestak, Sirik County, Hormozgan (per Iranian officials)",
+    "casualties": "4-5 killed incl. a child, 68 wounded (Iranian officials; unverified)",
+    "description": "Iranian officials said a US strike on Tuesday night hit a wedding in the coastal town of Kuhestak on the Strait of Hormuz, part of a wider round of US strikes on southern Iran that resumed open hostilities in early September. A US official said American forces had been striking in the vicinity and CENTCOM would investigate; CENTCOM said US forces do not target civilians. The IRGC chief vowed revenge.",
+    "sources": [
+      "bne IntelliNews — https://www.intellinews.com/iran-says-us-strike-on-sirik-wedding-killed-five-wounded-68-465205/",
+      "KATV (Sinclair) — https://katv.com/news/nation-world/iran-vows-revenge-after-wedding-strike-kills-4-wounds-68-blames-us-war-crime-tehran-child-killed"
+    ],
+    "theater": "iran",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Kuhestak_wedding_attack.jpg/960px-Kuhestak_wedding_attack.jpg"
+  },
+  {
+    "id": "us-destroys-five-iranian-tankers-sep8",
+    "name": "US Destroys Five Iranian Oil Tankers, Sinking at Least One",
+    "lat": 25.64,
+    "lon": 57.77,
+    "type": "naval",
+    "date": "2026-09-08T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "Iran",
+      "IRGC"
+    ],
+    "target": "Iranian crude tankers Kivik, Charminar, Horizon 1, Riesco, Derya (Gulf of Oman and off Kharg Island)",
+    "casualties": "None reported (crews told to abandon ship, per CENTCOM)",
+    "description": "CENTCOM struck five Iranian crude carriers, four in the Gulf of Oman and one off Kharg Island, after the IRGC twice in two days fired ballistic missiles at a US Navy warship, which evaded them. At least one tanker sank. Euronews called it one of the sharpest escalations since the June framework broke down. Location pinned near Jask (approximate, inference from Iranian reports).",
+    "sources": [
+      "Euronews — https://www.euronews.com/2026/09/09/us-destroys-five-iranian-tankers-as-tehran-launches-retaliatory-strikes-on-jordan",
+      "NEPM (NPR) — https://www.nepm.org/2026-09-09/u-s-military-destroys-5-iranian-oil-tankers-as-back-and-forth-strikes-continue"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "iran-missiles-jordan-muwaffaq-salti-sep9",
+    "name": "Iran Fires 20 Ballistic Missiles at Jordan's Muwaffaq Salti Base",
+    "lat": 31.8267,
+    "lon": 36.7822,
+    "type": "retaliation",
+    "date": "2026-09-09T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Iran",
+      "Jordan",
+      "United States"
+    ],
+    "target": "Muwaffaq Salti Air Base, Jordan (hosts US air operations)",
+    "casualties": "None reported by Jordan",
+    "description": "Iran retaliated for the tanker strikes by firing missiles at Jordan aimed at Muwaffaq Salti Air Base. Jordan said it intercepted 18 of 20 ballistic missiles and two fell in uninhabited areas. Jordan has been repeatedly targeted since the war began on February 28.",
+    "sources": [
+      "Euronews — https://www.euronews.com/2026/09/09/us-destroys-five-iranian-tankers-as-tehran-launches-retaliatory-strikes-on-jordan",
+      "NEPM (NPR) — https://www.nepm.org/2026-09-09/u-s-military-destroys-5-iranian-oil-tankers-as-back-and-forth-strikes-continue"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "brent-tops-100-tanker-war-sep9",
+    "name": "Brent Crude Back Above $100 as Hormuz Tanker War Escalates",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "type": "economic",
+    "date": "2026-09-09T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Global oil markets"
+    ],
+    "target": "Brent crude benchmark",
+    "casualties": "None reported",
+    "description": "Brent crude rose above $100 a barrel after the US sank Iranian tankers and Iran said it attacked 10 ships in the Strait of Hormuz, the highest level since late July. Prices have stayed well above the roughly $72 pre-war level. Update (Dec 2026): After peaking near $120/bbl in late October, Brent crude dropped 20–24% to $89–$91 by early December due to bypass pipelines, ship-to-ship transfer workarounds, and rising global oil inventories.",
+    "sources": [
+      "WBUR Here & Now — https://www.wbur.org/hereandnow/2026/09/09/oil-prices-strait-of-hormuz",
+      "Washington Examiner — https://www.washingtonexaminer.com/?p=4718111",
+      "Business Insider — https://www.businessinsider.com/why-oil-prices-have-plunged-strait-of-hormuz-closed-2026-12"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "east-west-pipeline-drones-from-iraq-sep11",
+    "name": "Drones From Iraq Hit Saudi East-West Pipeline; Line Shut",
+    "lat": 24.7136,
+    "lon": 46.6753,
+    "type": "retaliation",
+    "date": "2026-09-11T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Iraqi militias (unattributed)",
+      "Saudi Arabia",
+      "Iraq"
+    ],
+    "target": "East-West oil pipeline pumping stations in Riyadh and Medina regions",
+    "casualties": "Injuries reported (Saudi foreign ministry; no figure)",
+    "description": "Saudi Arabia said drones launched from Iraq hit the East-West pipeline, its main bypass route around Hormuz, and shut it as a precaution. Riyadh held off retaliating at Baghdad's request; Iraq's PM Ali al-Zaidi dismissed the Maysan operations commander after finding the drones came from that province. Pin placed at Riyadh (approximate; exact stations not published).",
+    "sources": [
+      "Al Jazeera — https://aljazeera.com/news/2026/9/11/saudi-arabia-says-east-west-pipeline-hit-by-drones-launched-from-iraq",
+      "Khaleej Times — https://www.khaleejtimes.com/world/gulf/saudi-arabia-east-west-pipeline-closure-iraqi-drones-cause-injuries"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "trump-rejects-iran-seven-day-plan-sep26",
+    "name": "Trump Rejects Iran's Seven-Day Hormuz Reopening Plan",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "type": "political",
+    "date": "2026-09-26T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "Iran",
+      "Qatar"
+    ],
+    "target": "Iranian ceasefire proposal conveyed via Qatar",
+    "casualties": "None reported",
+    "description": "Iran offered via Qatar to reopen the Strait of Hormuz and restart nuclear talks within seven days if the US lifted its naval blockade, waived oil sanctions and agreed a ceasefire covering Lebanon. Trump said on 26 September 'I've rejected their deal'; the WSJ reported he told aides he expects renewed bombing after the November midterms.",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/9/26/trump-reportedly-rejects-irans-seven-day-ceasefire-proposal-whats-next",
+      "Boston Globe — https://www.bostonglobe.com/2026/09/26/world/trump-rejects-iranian-proposal-ceasefire/"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "hormuz-record-week-tanker-attacks-oct7",
+    "name": "Hormuz Tanker Attacks Hit Wartime Weekly Record (12+)",
+    "lat": 26.5667,
+    "lon": 56.25,
+    "type": "naval",
+    "date": "2026-10-07T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "IRGC",
+      "Commercial shipping"
+    ],
+    "target": "Oil, LNG and LPG tankers in the Strait of Hormuz",
+    "casualties": "Unknown",
+    "description": "Maritime security sources told Reuters there were at least 12 attacks on oil, LNG and LPG tankers between 28 September and 5 October, the most in any week since the war began (IMO data showed nine). The IRGC said vessels on 'unauthorized routes' would be pursued and later claimed setting the LPG tanker NV Sunshine ablaze.",
+    "sources": [
+      "gCaptain (Reuters) — https://gcaptain.com/attacks-on-tankers-in-hormuz-hit-highest-of-any-week-since-start-of-iran-war-sources-say/",
+      "Zawya (Reuters) — https://www.zawya.com/en/world/attacks-on-tankers-in-hormuz-hit-highest-of-any-week-since-start-of-iran-war-sources-say-1551651"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "trump-no-iran-strikes-before-midterms-oct8",
+    "name": "Trump: No US Strikes on Iran Before Nov. 3 Midterms",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "type": "political",
+    "date": "2026-10-08T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "Iran",
+      "Qatar"
+    ],
+    "target": "US military posture toward Iran",
+    "casualties": "None reported",
+    "description": "Trump posted that the US would not resume strikes on Iran before the 3 November midterms, citing productive indirect talks mediated by Qatar. The naval blockade of Iranian ports stays in force, and a third carrier, USS Theodore Roosevelt, could arrive by late October. The Atlantic reported he had asked the Pentagon for pre-election strike options. Update (Dec 2026): USS Theodore Roosevelt entered CENTCOM on 15 November (relieving USS George Washington). Qatar-mediated indirect talks stalled after the 3 November midterms, with President Trump stating on 12 November that Washington no longer needed a deal and pivoting to blockade-and-sanctions attrition.",
+    "sources": [
+      "WOWT (AP) — https://www.wowt.com/2026/10/08/trump-says-us-will-not-resume-military-strikes-iran-before-midterm-elections/",
+      "Al-Monitor — https://www.al-monitor.com/originals/2026/10/trump-says-no-iran-strikes-midterms-amid-productive-talks",
+      "AP News — https://apnews.com/article/us-iran-war-aircraft-carrier-middle-east-9858fc82c61c7a1d159e7bba72afe99a",
+      "The Guardian — https://www.theguardian.com/us-news/2026/nov/12/trump-jd-vance-iran-war"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "pgsa-blacklists-sinokor-fleet-oct27",
+    "name": "Iran Blacklists Sinokor Tanker Fleet Over Hormuz Transits",
+    "lat": 26.5667,
+    "lon": 56.25,
+    "type": "blockade",
+    "date": "2026-10-27T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Iran",
+      "Persian Gulf Strait Authority",
+      "Sinokor"
+    ],
+    "target": "Sinokor VLCC supertanker fleet transiting the Strait of Hormuz",
+    "casualties": "None reported",
+    "description": "Iran's Persian Gulf Strait Authority issued a blanket warning placing South Korean shipping giant Sinokor under threat of legal and enforcement action effective 1 November, alleging its fleet accumulated the most transit violations over three months. Sinokor accounted for roughly 37% to 40% of crude flowing out of the Strait of Hormuz, making the blacklist a direct threat to remaining Gulf oil exports.",
+    "sources": [
+      "gCaptain — https://gcaptain.com/iran-says-it-will-take-action-against-sinokor-ships-in-hormuz/",
+      "Riviera Maritime Media — https://www.rivieramm.com/news-content-hub/three-sinokor-vlccs-hit-in-latest-strait-of-hormuz-attacks-90677"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "hormuz-ukmto-record-month-oct31",
+    "name": "Hormuz Shipping Attacks Surge to Wartime Record 35+ in October",
+    "lat": 26.25,
+    "lon": 56.4,
+    "type": "naval",
+    "date": "2026-10-31T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "IRGC",
+      "Commercial shipping",
+      "United Kingdom Maritime Trade Operations"
+    ],
+    "target": "Commercial oil, LNG, and LPG tankers in the Strait of Hormuz",
+    "casualties": "Unknown",
+    "description": "Reports to the United Kingdom Maritime Trade Operations (UKMTO) surpassed 35 incidents in October—more than triple the prior ~10-per-month wartime average—marking the most intense month of maritime attacks since the US-Iran war began in February. Many commercial vessels turned off AIS transponders and under-reported strikes as war-risk insurance climbed to 7–10% of hull value per transit.",
+    "sources": [
+      "CNN — https://www.cnn.com/2026/11/22/middleeast/hormuz-attacks-highest-levels-iran-war-intl",
+      "The Defense Post — https://thedefensepost.com/2026/12/08/lng-tanker-ablaze-hormuz/"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "trump-no-need-for-iran-deal-nov12",
+    "name": "Trump Says US No Longer Needs Iran Deal, Pivots to Attrition",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "type": "political",
+    "date": "2026-11-12T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "Iran"
+    ],
+    "target": "US-Iran ceasefire and diplomatic track",
+    "casualties": "None reported",
+    "description": "Following the 3 November US midterm elections, President Donald Trump publicly stated that Washington no longer needed a formal deal with Tehran and instructed Vice President JD Vance to scale back his focus on the Iran negotiating track. The White House pivoted toward 'strategic patience,' relying on the naval blockade and Operation Economic Outcast to exhaust Iranian state revenue.",
+    "sources": [
+      "The Guardian — https://www.theguardian.com/us-news/2026/nov/12/trump-jd-vance-iran-war",
+      "CBS News — https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "uss-theodore-roosevelt-three-carriers-nov15",
+    "name": "USS Theodore Roosevelt Enters CENTCOM, Putting 3 US Carriers in Area",
+    "lat": 24.5,
+    "lon": 58.5,
+    "type": "naval",
+    "date": "2026-11-15T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "CENTCOM",
+      "Iran"
+    ],
+    "target": "US 5th Fleet naval blockade and deterrence posture",
+    "casualties": "None reported",
+    "description": "The aircraft carrier USS Theodore Roosevelt (CVN-71) entered the CENTCOM / US 5th Fleet area of operations on 15 November (confirmed by CENTCOM on 16 November), joining USS George H.W. Bush and USS George Washington. The three-carrier buildup reinforced the maritime blockade that UANI and US Treasury data showed held Iranian seaborne crude exports at zero barrels through October and November.",
+    "sources": [
+      "Associated Press — https://apnews.com/article/us-iran-war-aircraft-carrier-middle-east-9858fc82c61c7a1d159e7bba72afe99a",
+      "The War Zone — https://www.twz.com/sea/theodore-roosevelt-strike-group-arrives-in-the-middle-east-relieving-uss-george-washington"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "irgc-drones-sheikh-isa-bahrain-nov17",
+    "name": "IRGC Drones Target US Radar at Bahrain's Sheikh Isa Air Base",
+    "lat": 25.9183,
+    "lon": 50.5906,
+    "type": "retaliation",
+    "date": "2026-11-17T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "IRGC",
+      "United States",
+      "Bahrain"
+    ],
+    "target": "US early-warning radar facility at Sheikh Isa Air Base, Bahrain",
+    "casualties": "None reported",
+    "description": "Iran's IRGC launched one-way attack drones at US military radar infrastructure at Bahrain's Sheikh Isa Air Base, claiming retaliation for US drone incursions into Iranian airspace. While the IRGC claimed it destroyed the radar, CENTCOM said US forces intercepted and downed the incoming drones with no injuries or equipment damage; Bahrain's Interior Ministry issued emergency safety alerts.",
+    "sources": [
+      "Anadolu Agency — https://www.aa.com.tr/en/americas/centcom-denies-iranian-claim-of-attack-on-us-radar-in-bahrain-says-2-drones-shot-down/4124158",
+      "Shafaq News — https://shafaq.com/en/Middle-East/IRGC-reports-new-attack-on-US-radar-in-Bahrain"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-airstrikes-qeshm-island-nov17",
+    "name": "US Fighter Jets Strike IRGC Launch Site on Qeshm Island",
+    "lat": 26.8,
+    "lon": 55.9,
+    "type": "airstrike",
+    "date": "2026-11-17T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "CENTCOM",
+      "IRGC"
+    ],
+    "target": "IRGC missile and drone launch site on Qeshm Island",
+    "casualties": "None reported",
+    "description": "Hours after the IRGC drone attack toward Bahrain, US fighter aircraft conducted self-defense precision airstrikes against an IRGC missile and drone launch site on Qeshm Island in the Strait of Hormuz. Iranian provincial authorities confirmed strikes in the Nariman area of Qeshm while stating there was no major infrastructure or residential damage.",
+    "sources": [
+      "Times of Israel — https://www.timesofisrael.com/us-strikes-irans-qeshm-island-after-tehran-attacks-american-radar-site-in-bahrain/",
+      "Iran International — https://www.iranintl.com/en/202611177708"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "three-sinokor-vlccs-struck-hormuz-nov23",
+    "name": "Three Sinokor VLCC Supertankers Struck in Strait of Hormuz",
+    "lat": 26.45,
+    "lon": 56.55,
+    "type": "naval",
+    "date": "2026-11-23T20:25:00Z",
+    "operation": "N/A",
+    "parties": [
+      "IRGC",
+      "Sinokor",
+      "Commercial shipping"
+    ],
+    "target": "VLCCs Bahrain Prosperity, Cameroon Prosperity, and Romania Prosperity",
+    "casualties": "None reported",
+    "description": "Three Liberia-flagged, Sinokor-managed very large crude carriers—Bahrain Prosperity, Cameroon Prosperity, and Romania Prosperity—were struck by projectiles around 20:25 UTC during eastbound transits through the Strait of Hormuz. All three vessels continued their voyages with crews reported safe; the coordinated hits followed Iran's 1 November fleet-wide blacklist of Sinokor.",
+    "sources": [
+      "Riviera Maritime Media — https://www.rivieramm.com/news-content-hub/three-sinokor-vlccs-hit-in-latest-strait-of-hormuz-attacks-90677",
+      "Lloyd's List — https://www.lloydslist.com/LL1159000/Sinokor-tanker-hit-in-Middle-East-Gulf-as-Iran-makes-good-on-threat"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "lng-carrier-glasgow-struck-hormuz-dec2",
+    "name": "LNG Carrier Glasgow Struck by Projectile in Strait of Hormuz",
+    "lat": 26.38,
+    "lon": 56.45,
+    "type": "naval",
+    "date": "2026-12-02T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "IRGC",
+      "Commercial shipping"
+    ],
+    "target": "Liberia-flagged LNG carrier Glasgow (ADNOC L&S / GasLog)",
+    "casualties": "None reported",
+    "description": "The Liberia-flagged liquefied natural gas carrier Glasgow was struck by an unknown projectile while transiting outbound through the Strait of Hormuz, sustaining hull damage though its crew was reported safe. Coming a day after a drone targeted the crude tanker MT Leader, it opened a week of strikes on Gulf gas carriers that rattled winter European LNG markets.",
+    "sources": [
+      "gCaptain — https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/",
+      "Marine Insight — https://www.marineinsight.com/lng-tanker-mt-glasgow-projectile-strait-of-hormuz-mt-glasgow-lng-tanker-hormuz-i/"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-f16-incorrect-targeting-crash-hormuz-dec4",
+    "name": "US F-16 Downed by Friendly Fire Off Oman; Drone Boat Reaches Pilot",
+    "lat": 25.85,
+    "lon": 56.8,
+    "type": "airstrike",
+    "date": "2026-12-04T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "CENTCOM"
+    ],
+    "target": "US Air Force F-16 Fighting Falcon",
+    "casualties": "None reported (pilot ejected safely)",
+    "description": "A US Air Force F-16 crashed into the sea near the Strait of Hormuz off Oman after being mistakenly targeted by another US aircraft amid active IRGC drone and missile threats, CENTCOM confirmed. The pilot ejected safely and was reached first by a US Navy Saronic Corsair uncrewed surface vessel before Air Force pararescuemen recovered him; the Pentagon subsequently moved to replace 'friendly fire' with 'incorrect targeting.'",
+    "sources": [
+      "The Guardian — https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+      "Aviation Week — https://aviationweek.com/defense/friendly-fire-caused-us-air-force-f-16-crash-near-iran-centcom"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "vance-qatar-uae-iran-backchannel-meeting-dec4",
+    "name": "Vance Hosts Qatari and Emirati Officials to Align Iran Backchannels",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "type": "political",
+    "date": "2026-12-04T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "Qatar",
+      "United Arab Emirates",
+      "Iran"
+    ],
+    "target": "US-Iran indirect diplomatic channels",
+    "casualties": "None reported",
+    "description": "Vice President JD Vance convened senior Qatari and Emirati officials at the White House alongside Treasury Secretary Scott Bessent, Steve Witkoff, and Jared Kushner to unify backchannel messaging to Tehran. The meeting sought to coordinate Doha's contacts with Iranian political leaders and Abu Dhabi's channels with the IRGC even as formal talks remained frozen.",
+    "sources": [
+      "Axios — https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war",
+      "Iran International — https://www.iranintl.com/en/202612047974"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "irgc-strikes-five-tankers-fujairah-dec5",
+    "name": "Five Oil Tankers Struck at UAE's Fujairah Anchorage in 48 Hours",
+    "lat": 25.16,
+    "lon": 56.45,
+    "type": "naval",
+    "date": "2026-12-05T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "IRGC",
+      "Commercial shipping",
+      "United Arab Emirates"
+    ],
+    "target": "Commercial tankers at Fujairah trans-shipment hub (incl. Nave Andromeda, Vista III, Desh Viraat, Alexandra)",
+    "casualties": "Several crew casualties reported",
+    "description": "Between 4 and 6 December, five commercial crude and product tankers anchored off Fujairah and Dibba on the UAE's Gulf of Oman coast—including Nave Andromeda, Vista III, Desh Viraat, and Alexandra—were struck by projectiles, sparking fires and injuring crew. The strikes expanded the tanker war beyond the Strait of Hormuz into the main Gulf bypass hub, prompting monitors to raise the Gulf of Oman threat level to 'substantial.'",
+    "sources": [
+      "Al Jazeera — https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+      "Seatrade Maritime — https://www.seatrade-maritime.com/security/iran-hits-five-ships-in-gulf-of-oman-targeting-sts-operations"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-disables-lpg-carrier-fogas-gulf-of-oman-dec6",
+    "name": "US Aircraft Disables Blockade-Running LPG Carrier Fogas",
+    "lat": 24.8,
+    "lon": 57.5,
+    "type": "blockade",
+    "date": "2026-12-06T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "United States",
+      "CENTCOM",
+      "Iran"
+    ],
+    "target": "Angola-flagged sanctioned LPG carrier M/T Fogas",
+    "casualties": "None reported (crew warned to evacuate engine room)",
+    "description": "A US military aircraft struck and disabled the US-sanctioned, 50,000-dwt LPG carrier M/T Fogas in the Gulf of Oman after it departed an Iranian port in violation of the US naval blockade and ignored repeated warnings. CENTCOM said warnings allowed the crew to clear the engine room with no injuries; it was the seventh vessel disabled by US forces since blockade enforcement resumed in July.",
+    "sources": [
+      "The Maritime Executive — https://maritime-executive.com/article/u-s-forces-disable-iran-linked-tanker-in-gulf-of-oman",
+      "Marine Insight — https://www.marineinsight.com/us-disables-tanker-fogas-iran-blockade-gulf-oman/"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "qatari-lng-carrier-umm-slal-struck-hormuz-dec7",
+    "name": "Qatari LNG Carrier Umm Slal Struck Off Khasab; Doha Blames Iran",
+    "lat": 26.33,
+    "lon": 56.37,
+    "type": "naval",
+    "date": "2026-12-07T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Iran",
+      "Qatar",
+      "Gulf Cooperation Council"
+    ],
+    "target": "Qatari Q-Max LNG carrier Umm Slal (Nakilat)",
+    "casualties": "None reported (all crew safe)",
+    "description": "The 345-meter Qatari Q-Max LNG carrier Umm Slal was struck by a projectile 9–10 nautical miles northeast of Khasab, Oman while transiting outbound through the Strait of Hormuz, igniting an onboard fire and damaging the vessel. Qatar's Foreign Ministry formally blamed Iran, called the attack a hostile act and flagrant violation of international law, and raised the strike at the UN Security Council with GCC backing.",
+    "sources": [
+      "Seatrade Maritime — https://www.seatrade-maritime.com/security/qatar-calls-attack-on-lng-carrier-umm-slal-a-dangerous-escalation-",
+      "Anadolu Agency — https://www.aa.com.tr/en/middle-east/qatar-sends-letters-to-un-security-council-over-lng-tanker-strike-it-blames-on-iran/4152559"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "eslami-mojtaba-khamenei-no-nuclear-talks-dec7",
+    "name": "AEOI Chief: Mojtaba Khamenei Has Not Authorized Nuclear Talks",
+    "lat": 35.6892,
+    "lon": 51.389,
+    "type": "nuclear",
+    "date": "2026-12-07T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Iran",
+      "United States",
+      "IAEA"
+    ],
+    "target": "Iranian nuclear diplomacy and IAEA inspection access",
+    "casualties": "None reported",
+    "description": "Atomic Energy Organization of Iran chief Mohammad Eslami stated that Supreme Leader Ayatollah Mojtaba Khamenei has not granted permission for any nuclear negotiations with the United States. Tehran continued barring IAEA inspectors from damaged nuclear sites until the war ends and sanctions are lifted, leaving both nuclear oversight and diplomacy deadlocked.",
+    "sources": [
+      "Jerusalem Post — https://www.jpost.com/middle-east/iran-news/article-917420",
+      "Anadolu Agency — https://www.aa.com.tr/en/middle-east/iran-s-supreme-leader-has-not-authorized-nuclear-talks-with-us-nuclear-chief/4151206"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "us-sanctions-baranskyi-iran-oil-network-dec8",
+    "name": "US Sanctions Baranskyi Network at 100 Days of Economic Outcast",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "type": "economic",
+    "date": "2026-12-08T00:00:00Z",
+    "operation": "Operation Economic Outcast",
+    "parties": [
+      "United States",
+      "Iran",
+      "IRGC"
+    ],
+    "target": "Viktor Baranskyi transnational Iranian oil shipping network",
+    "casualties": "None reported",
+    "description": "Marking 100 days of Operation Economic Outcast, the US Treasury and State Department sanctioned a transnational shipping network led by Russia-based Viktor Baranskyi that moved hundreds of millions of dollars in IRGC-linked Iranian petroleum via European, Middle Eastern, and Asian fronts. Treasury Secretary Scott Bessent said the campaign and naval blockade had effectively halted Iran's ability to load crude onto vessels.",
+    "sources": [
+      "US Department of State — https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-the-baranskyi-iranian-oil-network-and-an-iranian-prison-responsible-for-human-rights-abuses/",
+      "Iran International — https://www.iranintl.com/en/202612091119"
+    ],
+    "theater": "iran"
+  },
+  {
+    "id": "brent-crude-drops-to-90-hormuz-workarounds-dec8",
+    "name": "Brent Crude Drops ~24% From Oct Peak to ~$90 Despite Hormuz Strikes",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "type": "economic",
+    "date": "2026-12-08T00:00:00Z",
+    "operation": "N/A",
+    "parties": [
+      "Global oil markets",
+      "OPEC+",
+      "Iran"
+    ],
+    "target": "Brent crude benchmark",
+    "casualties": "None reported",
+    "description": "Despite record Hormuz tanker strikes and the Fujairah anchorage attacks, Brent crude fell 20–24% from its late-October peak near $120 a barrel to hover around $89–$91 by early December. Analysts attributed the retreat to bypass pipelines, ship-to-ship transfer workarounds keeping Middle East exports near 75–85% of pre-war volume, and rising global oil inventories.",
+    "sources": [
+      "Business Insider — https://www.businessinsider.com/why-oil-prices-have-plunged-strait-of-hormuz-closed-2026-12",
+      "Arab News — https://www.arabnews.com/energy/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-3015608"
+    ],
+    "theater": "iran"
+  }
+]

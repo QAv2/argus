@@ -229,5 +229,15 @@
     "key": "8",
     "description": "Yemen — truce collapsed July 2026, Houthi–government ground war, Bab al-Mandab, Houthi–Saudi strikes",
     "layer": "conflicts"
+  },
+  {
+    "id": "haiti-theater",
+    "name": "Haiti Theater",
+    "lat": 18.55,
+    "lon": -72.35,
+    "altitude": 350000,
+    "key": "9",
+    "description": "Haiti — Viv Ansanm gang insurgency, Salvadoran troop intervention, Port-au-Prince & Carrefour offensives",
+    "layer": "conflicts"
   }
 ]

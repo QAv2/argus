@@ -30,6 +30,7 @@ THEATERS = [
     ('israel-palestine', 'Israel–Palestine', '#6366f1', '6'),
     ('ethiopia-eritrea', 'Ethiopia–Eritrea', '#d4a373', '7'),
     ('yemen', 'Yemen', '#5eead4', '8'),
+    ('haiti', 'Haiti', '#fb7185', '9'),
 ]
 
 TYPE_COLORS = {

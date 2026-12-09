@@ -34,6 +34,7 @@ const Conflicts = (() => {
     { id: 'israel-palestine', name: 'Israel–Palestine', color: '#6366f1' },
     { id: 'ethiopia-eritrea', name: 'Ethiopia–Eritrea', color: '#d4a373' },
     { id: 'yemen', name: 'Yemen', color: '#5eead4' },
+    { id: 'haiti', name: 'Haiti', color: '#fb7185' },
   ];
 
   const activeTheaters = new Set(THEATERS.map(t => t.id));
